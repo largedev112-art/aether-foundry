@@ -1,0 +1,91 @@
+AETHER FOUNDRY — STORY ADD-ON part 3 of 3 (continuation; replace, do not append; mechanics/numbers unchanged; Barnaby prop law as in part 1)
+
+REPLACE INSTRUCTION: Ending variations — replace the old '## Ending variations (Chapter 40)' section (to '## Name and taglines') with this.
+=== BEGIN REPLACEMENT SECTION ===
+## Ending variations (Chapter 40)
+
+One finale, three flavors — chosen by how the player played, never by a menu at the end. All three end on the tap-back and open Sovereign Shifts; none is the "bad" ending.
+
+- **The Circle (default):** all twenty shells lit by many hands — Lyra, Echo-7, Vex, Marta's bakery light, Tower Four's signal — the Crown held as a circle exactly as Vex designed it, timed by signal line from the reactor hall. Final line, Lyra, in the hall afterward, looking at the painted smile and MANAGEMENT nameplate: "It kept time. We just had to show up."
+- **The Keeper (story/completion-leaning players — deterministic thresholds below):** Vex formally hands Lyra the master key and his soup ladle; Echo-7 files Rule #2: *Protect the crew. Feed the crew. In that order, mostly.* The cactus flowers. Tower Four sends one last invoice, stamped paid in full — with interest (a recipe).
+- **The Knock (active-play-leaning players — deterministic thresholds below):** the final shell lights on the reactor's tempo, every tower pulsing on its cycle, Supernova as the knock amplified valley-wide. Below, in the reactor hall, the cycle knocks twice. Lyra, already reaching for the crowbar, to the crew: "Our turn." — the endless-mode door opens on screen.
+- **Shared beats in every version:** the reactor is not moved, plugged in, or used up — it stays in its hall; the sky is blue; the Crown is a circle, never a throne; post-credits crew photo for the Story Archive (in the reactor hall, nameplate in frame); hook: *Below, in the reactor hall, the cycle knocks twice. This time, you tap back first.*
+=== END REPLACEMENT SECTION ===
+
+REPLACE INSTRUCTION: Crew moments (short list) — replace the old '## Crew moments (rotating lines from Act II, continuing into endless)' section (to '## Challenge Shifts') with this.
+=== BEGIN REPLACEMENT SECTION ===
+## Crew moments (rotating lines from Act II, continuing into endless)
+
+- Vex's soup of the day: "Today: whatever the black hole gave back. It has notes of spoon."
+- Echo-7's rule of the week: "Rule #47: property first. …Amended: crew first, property second, soup third."
+- A new plaque joins the nameplate wall in the reactor hall each Sovereign rank.
+- Marta's bakery window: a new pastry named after the player's latest Core shell.
+- Tower Four's signal-light mood: annoyed → tolerant → almost fond, by rank.
+- Gerald the wrench orbits with a tiny flag for every Challenge Shift cleared.
+=== END REPLACEMENT SECTION ===
+
+REPLACE INSTRUCTION: Story payoffs — replace the old '## Story payoffs (locked)' section (to '## Research flavor text') with this.
+=== BEGIN REPLACEMENT SECTION ===
+## Story payoffs (locked)
+
+The story runs on one question — *what is still knocking, and what happens if we finish what they started?* — and twenty pieces of backstory, each revealed at the chapter whose unlock causes it. Nothing essential is front-loaded; the cold open withholds all of it. Side-gags stay inside chapters as texture and are never closing hooks.
+
+| # | Backstory piece | Revealed | Caused by |
+|---|---|---|---|
+| 1 | The valley once ran on piped starlight; Foundry the heart, Sister Towers the veins | Ch. 2 | Bakery window lights; Marta's note |
+| 2 | Twenty Core shells, meant to wake in stages | Ch. 3 | Hatch mural; Cores #2–3 blueprints |
+| 3 | Someone ordered this power three hundred years ago and never got it | Ch. 5 | First Fever shakes Surge Orbs loose |
+| 4 | The Vault and Relics were left ready, waiting | Ch. 6 | Vault opens; one slot warm |
+| 5 | Vex recorded guidance and apologized in advance | Ch. 9 | Flux Loom tunes in the cassette |
+| 6 | The Sister Towers kept the emergency lights burning all three hundred years | Ch. 12 | First Sister Tower signal answers |
+| 7 | Painted stars are a children's tradition; real stars are gone | Ch. 15–16 | Roof shutter cracks; one star appears |
+| 8 | The “star” is Tower Four's beacon, answering on the reactor's timing cycle | Ch. 16 hook, named Ch. 32 | Roof observatory; timing sync pays it off |
+| 9 | Ascension is a designed, staged restart — Vex's safety cycle | Ch. 17–19 | Astral Condenser, the Arch, first Ascension |
+| 10 | Vex shut the Spire down himself to stop the Council lighting all twenty at once | Ch. 19 | First Ascension powers the live intercom |
+| 11 | The governor: Vex welded a limiter so nobody can light all twenty alone | Ch. 20 hook, paid Ch. 21 | Core #11; Singularity Array strains against it |
+| 12 | The Council's order and final warning, dated the night the sky went out | Ch. 22 | Quantum Forge; gravity mail |
+| 13 | Echo-7's Rule #1 was written by Vex; Rule #2 is Vex's own, freely given | Ch. 24 | Fever mastery; the manual page |
+| 14 | Tower Four's grudge: she kept the lights on, was blamed by association, never thanked | Ch. 25–26 | Valley network opens; her invoice, paid in full by Lyra |
+| 15 | Ash is burnt aether; it can rise and clear | Ch. 27 | Fifth Ascension; the blue hole |
+| 16 | Vex froze himself in Cryo-Bay B to guard the restart | Ch. 28–29 | Blue sky warms the bay; he joins in person |
+| 17 | The Crown blueprint has crew-shaped slots; it was always a circle | Ch. 29–31 | Antimatter Vault; the final blueprint changes |
+| 18 | The reactor's timing cycle is the Crown's missing reference; the unit must not be moved | Ch. 31–34 | Celestial Crown tier; the Metronome; the timing slot |
+| 19 | The apology was to Tower Four; delivered and accepted in person | Ch. 37–38 | Crown built; letter sent; reconciliation |
+| 20 | The knock was the reactor's governor cycle keeping time for three hundred years | Ch. 39–40 | The timing slot; the twentieth shell; the tap-back |
+
+Texture, not threads: the fresher-ink sticky notes (Vex sleep-writing from cryo, confessed in person), the smudged postmark and the Chrono soup timer, Gerald, the cactus's seniority, and the soup spoon are inside-chapter colour. They reward attention; the story never depends on them. Lyra's grandmother is planted in the cold open and Marta's note so that blue sky and real stars pay off for her in Chapters 27 and 37. The Crown is a circle, never a throne, in every drawing except the Council's.
+=== END REPLACEMENT SECTION ===
+
+REPLACE INSTRUCTION: Crew Moments (24) table — replace the old '## Crew Moments (24)' section (to '## Scope status') with this; gates unchanged, Tower Four lines are no longer all-caps.
+=== BEGIN REPLACEMENT SECTION ===
+## Crew Moments (24)
+
+Pre-finale pool, rotating one per session from Chapter 10; 20 collectible before Chapter 40 for the Keeper ending. Barnaby is a prop and never speaks — its moments are timing-cycle states in the reactor hall, with no speaker. Vex is cassette-only in Act II, intercom in Act III, and in person in Act IV. **Every moment carries `minChapter` + `stateGate`:** eligible only when the current chapter is at least `minChapter` AND its `stateGate` holds (character phase, sky state, prop/continuity state, and any eligible chapter window named in the gate); Era is a display grouping only and never overrides the gate. All 24 follow continuity/sky/phase: Gerald named Ch22 (unnamed Ch21), Tower signal Ch12, apology draft/letter received Ch37, account settled Ch38, real stars Ch37, Vex slippers in person Ch29, last-shell pastry Ch34 (one shell remaining, pre-finale, collectible before Ch40 — not Ch40). JSON: `crewMoments.gatingRule` + each pool entry.
+
+| # | Character | Era | Min chapter | State gate | Line |
+|---:|---|---|---:|---|---|
+| 1 | Lyra | Act II+ (Ch. 10-40, night) | 10 | Night/rest scene only; reactor shown only in its hall if shown at all. | The painted smile is crooked again. Leave it. It has seniority. |
+| 2 | Echo-7 | Act II (Ch. 10-18) | 10 | Act II foundry running; Echo-7 antenna straight (pre-Ch23) if shown. | Rule of the week: if it hums in tune, do not tap it to check. |
+| 3 | Marta | Act II (Ch. 10-18) | 10 | Bakery lit and Marta in contact (from Ch2); ash sky era, lamplight window. | Bread is on the sill. Whoever fixed the oven light gets the first slice. That was you. |
+| 4 | Vex (cassette) | Act II (Ch. 10-17, cassette) | 10 | Vex phase = cassette only (Ch9-17); never intercom or in-person Vex. Eligible Ch10-17 only. | If the soup timer rings twice, ignore the second one. It lies when it is lonely. |
+| 5 | Sister Tower #4 (signal) | Ch. 12-37 (Tower signal) | 12 | Sister Tower #4 faint signal known (Ch12 unlock); Tower face annoyed, apology not accepted. Eligible Ch12-37 only. | Light received. Windows open. Do not make it a habit. |
+| 6 | Lyra | Ch. 22-40 (Gerald named) | 22 | Gerald named with paper flag (orbits unnamed Ch21, named Ch22); never named Gerald before Ch22. | Gerald is orbiting the kettle again. I am choosing to call that supervision. |
+| 7 | Echo-7 | Ch. 10-38 (cactus helmeted) | 10 | Desk cactus helmeted and unflowered (Ch1-38 state; budding Ch39, flowers Ch40). Eligible Ch10-38 only. | The cactus has been issued a helmet. It has not filed a complaint. |
+| 8 | — (reactor prop, no speaker) | Act II (Ch. 10-18) | 10 | Reactor pulse-ring state in its hall; no sky/phase constraint beyond pool start. | Two soft pulses, then a third half a beat late. The whole row answers in time. |
+| 9 | Vex (intercom) | Act III (Ch. 19-27, intercom) | 19 | Vex phase = live intercom / cryo silhouette (Ch19-27), after the first Ascension. Eligible Ch19-27 only. | You Ascended. Good. I built the Arch for restarts, not surrender. There is a difference. |
+| 10 | Lyra | Act IV (Ch. 37-40, clear stars) | 37 | Clear sky with real stars (clear-stars, Ch37-40) only; never under ash, one-star, arch-band, blue-punch or blue-spread sky. | The stars are not painted up here. I checked twice. Still not used to it. |
+| 11 | Echo-7 | Ch. 24-40 (Rule #1) | 24 | Echo-7 manual Rule #1 rewritten to 'protect the crew' (Ch24); Gerald named (Ch22+) if shown. | Manual correction, page forty-one: crew first, property second. Initialled. |
+| 12 | Marta | Act IV (Ch. 28-40, blue sky) | 28 | Blue-spread sky Ch28-36 (0 stars), clear sky with real stars only Ch37-40; greenhouse producing after the ash — never under the ash sky it owed them for. | Greenhouse tomatoes this week. The ash sky owed us a few. |
+| 13 | Sister Tower #4 (signal) | Ch. 37 only (letter received) | 37 | Apology letter sent and received in Ch37, Tower reading, no smile and not accepted yet. Eligible in Ch37 only. | Apology received. Spelling acceptable. Continue. |
+| 14 | Vex (intercom) | Act III (Ch. 19-27, intercom) | 19 | Vex phase = live intercom (Ch19-27) only; soup pot present. Eligible Ch19-27 only. | Soup report: edible. Morale report: also edible, apparently. |
+| 15 | Lyra | Act III (Ch. 19-27) | 19 | Act III Lyra; no sky/phase constraint beyond Act III start. | I used to fix things by hitting them. Now I ask first. Progress, probably. |
+| 16 | — (reactor prop, no speaker) | Act III (Ch. 19-27) | 19 | Act III reactor hall; pulse-ring state, newest machine in step. | Its pulse-ring widens until the newest machine falls into step. Nobody taught the row. The cycle did. |
+| 17 | Vex | Act IV (Ch. 29-40, Vex in person) | 29 | Vex in person wearing bunny slippers (physically joins Ch29; slippers revealed Ch29, tour Ch30); never cassette/intercom/approach Vex. | Bunny slippers are formal wear if you have been frozen for three centuries. I will not be taking questions. |
+| 18 | Echo-7 | Act IV (Ch. 28-40) | 28 | Rule #1 final wording after Ch24, Act IV; Echo-7 antenna curled (Ch23+). | Rule #1, final wording: protect the crew. The manual agrees with me now. |
+| 19 | Lyra | Act IV (Ch. 28-40, blue sky) | 28 | Blue sky returned (blue-spread Ch28-36 or clear-stars Ch37-40); never ash/arch-band sky. | Blue sky again today. Grandmother would have pretended not to cry, then cried. |
+| 20 | Sister Tower #4 (signal) | Act IV (Ch. 38-40, account settled) | 38 | Apology accepted Ch38 and soup recipe received; Tower Four smiling (gold). Never before Ch38. | Account settled. Recipe interest accepted. Visit soon. |
+| 21 | Marta | Ch. 34-39 (last shell remaining) | 34 | Nineteen shells owned, one shell left to forge (Ch34): pastry named after the last remaining shell, pre-finale. Not the Ch40 twentieth shell; eligible Ch34-39 so it stays collectible before Chapter 40. | Named a pastry after the last shell. It is mostly air and confidence, like the rest of us. |
+| 22 | Vex | Act IV (Ch. 33-40, Crown as circle) | 33 | Vex in person (Ch29+) and Crown-as-circle stated aloud (Ch33); never cassette/intercom Vex. | I kept the Crown as a circle in every drawing. Took me three hundred years to say why out loud. |
+| 23 | — (reactor prop, no speaker) | Act IV (Ch. 28-40) | 28 | Act IV reactor hall; MANAGEMENT nameplate state (Ch4+). | The MANAGEMENT nameplate hangs slightly crooked. The cycle pulses once, exact as ever. |
+| 24 | Lyra | Act IV (Ch. 28-39, pre-finale) | 28 | Pre-finale Act IV (Ch28-39): evenings still ahead, story not yet complete. Eligible Ch28-39 only. | When this is done, we are having evenings again. Actual ones. With chairs. |
+=== END REPLACEMENT SECTION ===

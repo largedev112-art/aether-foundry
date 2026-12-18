@@ -1,0 +1,4912 @@
+{
+ "style": "detailed pixel art (Tyler-approved Dec 17, 2026); PNG only, no SVG",
+ "consistencyLaw": "Every generated version compared side-by-side vs its single reference sprite; reject/regenerate on drift. Thumbnails/headshots cropped from full sprite, never separately generated.",
+ "phase": "final-package",
+ "counts": {
+  "backgrounds": 41,
+  "barnaby": 8,
+  "buildings": 24,
+  "characters": 11,
+  "cores": 20,
+  "furniture": 33,
+  "generators": 9,
+  "headshots": 8,
+  "icons": 5,
+  "location": 40,
+  "panel": 49,
+  "poses": 16,
+  "props": 12,
+  "tabs": 7,
+  "thumbnails": 19
+ },
+ "totalAssets": 302,
+ "placementTable": {
+  "panel": "Story panel screen / Story Archive: finished flattened image at its chapter reveal beat (layered-panels.json), 1080x1440 3:4",
+  "characters": "REFERENCE-ONLY DO-NOT-RENDER in gameplay/dialogue (identity anchor), except characters/echo-7 which renders only as the tutorial guide beside its bubble",
+  "poses": "Story/dialogue moment illustration beside dialogue text only; poses/echo-7-* are tutorial-guide only, never gameplay/idle scene decoration",
+  "headshots": "Dialogue avatar only, via PixelAvatar (shipped circle, object-fit: contain, no cover crop); speaking roles only",
+  "thumbnails": "Archive/roster tile only; NEVER a dialogue avatar. Non-speaker thumbnails (barnaby/*, council, gerald, desk-cactus) must not be used as avatars; barnaby thumbnails are reference-only DO-NOT-RENDER (Barnaby appears only in its reactor-hall spot)",
+  "barnaby": "Foundry UI B tap box only: Barnaby hero-sized filling the whole gold-framed tap box in its reactor-hall spot (tight reactor-hall backdrop inside box), whole box = tap target; in story panels centre circular plinth of reactor hall only (tap-screen spot); nowhere else",
+  "buildings": "Ops Valley Board and building cards",
+  "generators": "Foundry generator cards",
+  "cores": "Research Core armory cards",
+  "icons": "HUD readouts / Fever bar (icon + value + unit)",
+  "props": "Story/dialogue prop inset and Story Archive",
+  "tabs": "Bottom-nav distinct BUTTON, icon only (no name text); locked button greyed lock icon only, tap toast \"Unlocks at Chapter N\"",
+  "location": "Story/chapter location header plate only; never a gameplay background behind UI",
+  "backgrounds": "REFERENCE-ONLY DO-NOT-RENDER except backgrounds/reactor-hall-tap-strip (tap-box backdrop only)",
+  "furniture": "REFERENCE-ONLY DO-NOT-RENDER: Muse production premade furniture/fixtures; already inside finished panels/locations. Gemini never assembles art. Note furniture/vault-door shows 7 decorative gem insets on the door itself; the nine Relic slots (two glowing, seven in silhouette, Ch6) are story/UI state, not this sprite's insets"
+ },
+ "barnabyPropLaw": "Tyler Dec 17: Barnaby is not a character; it is the fixed main reactor prop in its one reactor-hall / Foundry tap spot, pronoun it/its, never anywhere else, never speaker/avatar/cast, nobody talks with it; painted smile + nameplate (MANAGEMENT Ch4+) decoration only, no hats/crowns/nightcaps; timing cycle not heartbeat; never moved/plugged in/cradled/sacrificed.",
+ "barnabyPlacement": {
+  "ui": "Direction B tap box: hero-sized filling whole gold-framed box, whole box tap target",
+  "panels": "reactor hall centre circular plinth only",
+  "elsewhere": "never"
+ },
+ "thumbnailCircle": {
+  "law": "Thumbnails/headshots cropped from full sprite, resized to fit inside the pre-existing gold circle frame, centred, masked to the circle border; no art overlaps the ring.",
+  "size": [
+   512,
+   512
+  ],
+  "ringColor": [
+   200,
+   170,
+   90
+  ],
+  "ringWidth": 10,
+  "outerRadius": 248,
+  "innerRadius": 238,
+  "discColor": [
+   30,
+   34,
+   62
+  ]
+ },
+ "headshots": {
+  "ids": [
+   "characters/child-lyra/headshot",
+   "characters/echo-7/headshot",
+   "characters/lyra/headshot",
+   "characters/marta/headshot",
+   "characters/sister-tower-4/headshot",
+   "characters/vex-cassette/headshot",
+   "characters/vex-cryo/headshot",
+   "characters/vex-in-person/headshot"
+  ],
+  "usage": "Dialogue avatars only via PixelAvatar; shipped 512x512 circle, render object-fit: contain, never cover-crop. Thumbnails are archive/roster tiles, never avatars; non-speakers (Barnaby, Gerald, desk cactus, Council) have no headshot/avatar."
+ },
+ "layeredLaw": "Muse production only: empty-shell backgrounds + premade furniture/fixtures layered by Muse into finished flattened panels/locations. Gemini receives finished images only and never assembles, crops or recomposes art; backgrounds/* and furniture/* are reference-only DO-NOT-RENDER for Gemini.",
+ "panelLaw": "People/Echo-7 generated into premade background plates fresh per panel from premade character reference sprites, depicting chapter story moment like picture-book pages; Barnaby reactor prop identical and only in reactor-hall panels (absent elsewhere, timing signal only); finished panel ONE flattened image; intermediates not kept.",
+ "vaultDoorNote": "furniture/vault-door has 7 decorative gem insets; the nine Relic slots (two glowing, seven in silhouette) are Ch6 story/UI state shown in panel-ch06, not a count of this sprite's insets.",
+ "assets": [
+  {
+   "id": "backgrounds/antimatter-chamber-shell",
+   "file": "pixel-sprites/backgrounds/antimatter-chamber-shell.png",
+   "category": "backgrounds",
+   "size": [
+    1012,
+    2042
+   ],
+   "transparent": false,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER: Muse production empty shells; finished panels/locations already contain them. Gemini never assembles art",
+   "render": false,
+   "reference": "backgrounds/antimatter-chamber-shell"
+  },
+  {
+   "id": "backgrounds/armory-spiral-shell",
+   "file": "pixel-sprites/backgrounds/armory-spiral-shell.png",
+   "category": "backgrounds",
+   "size": [
+    1012,
+    2042
+   ],
+   "transparent": false,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER: Muse production empty shells; finished panels/locations already contain them. Gemini never assembles art",
+   "render": false,
+   "reference": "backgrounds/armory-spiral-shell"
+  },
+  {
+   "id": "backgrounds/bakery-exterior-street-shell",
+   "file": "pixel-sprites/backgrounds/bakery-exterior-street-shell.png",
+   "category": "backgrounds",
+   "size": [
+    1012,
+    2042
+   ],
+   "transparent": false,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER: Muse production empty shells; finished panels/locations already contain them. Gemini never assembles art",
+   "render": false,
+   "reference": "reference/furniture/ (empty-shell sheets) + Phase 1 location plate"
+  },
+  {
+   "id": "backgrounds/bakery-interior-shell",
+   "file": "pixel-sprites/backgrounds/bakery-interior-shell.png",
+   "category": "backgrounds",
+   "size": [
+    1012,
+    2042
+   ],
+   "transparent": false,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER: Muse production empty shells; finished panels/locations already contain them. Gemini never assembles art",
+   "render": false,
+   "reference": "reference/furniture/ (empty-shell sheets) + Phase 1 location plate"
+  },
+  {
+   "id": "backgrounds/bunker-approach-shell",
+   "file": "pixel-sprites/backgrounds/bunker-approach-shell.png",
+   "category": "backgrounds",
+   "size": [
+    1012,
+    2042
+   ],
+   "transparent": false,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER: Muse production empty shells; finished panels/locations already contain them. Gemini never assembles art",
+   "render": false,
+   "reference": "reference/furniture/ (empty-shell sheets) + Phase 1 location plate"
+  },
+  {
+   "id": "backgrounds/canyon-mine-shell",
+   "file": "pixel-sprites/backgrounds/canyon-mine-shell.png",
+   "category": "backgrounds",
+   "size": [
+    1012,
+    2042
+   ],
+   "transparent": false,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER: Muse production empty shells; finished panels/locations already contain them. Gemini never assembles art",
+   "render": false,
+   "reference": "backgrounds/canyon-mine-shell"
+  },
+  {
+   "id": "backgrounds/catwalk-shell",
+   "file": "pixel-sprites/backgrounds/catwalk-shell.png",
+   "category": "backgrounds",
+   "size": [
+    1012,
+    2042
+   ],
+   "transparent": false,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER: Muse production empty shells; finished panels/locations already contain them. Gemini never assembles art",
+   "render": false,
+   "reference": "backgrounds/catwalk-shell"
+  },
+  {
+   "id": "backgrounds/childhood-home-exterior-shell",
+   "file": "pixel-sprites/backgrounds/childhood-home-exterior-shell.png",
+   "category": "backgrounds",
+   "size": [
+    1012,
+    2042
+   ],
+   "transparent": false,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER: Muse production empty shells; finished panels/locations already contain them. Gemini never assembles art",
+   "render": false,
+   "reference": "backgrounds/childhood-home-exterior-shell"
+  },
+  {
+   "id": "backgrounds/council-chamber-shell",
+   "file": "pixel-sprites/backgrounds/council-chamber-shell.png",
+   "category": "backgrounds",
+   "size": [
+    1012,
+    2042
+   ],
+   "transparent": false,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER: Muse production empty shells; finished panels/locations already contain them. Gemini never assembles art",
+   "render": false,
+   "reference": "reference/furniture/ (empty-shell sheets) + Phase 1 location plate"
+  },
+  {
+   "id": "backgrounds/crown-sky-circle-shell",
+   "file": "pixel-sprites/backgrounds/crown-sky-circle-shell.png",
+   "category": "backgrounds",
+   "size": [
+    1012,
+    2042
+   ],
+   "transparent": false,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER: Muse production empty shells; finished panels/locations already contain them. Gemini never assembles art",
+   "render": false,
+   "reference": "backgrounds/crown-sky-circle-shell"
+  },
+  {
+   "id": "backgrounds/cryo-bay-interior-shell",
+   "file": "pixel-sprites/backgrounds/cryo-bay-interior-shell.png",
+   "category": "backgrounds",
+   "size": [
+    1012,
+    2042
+   ],
+   "transparent": false,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER: Muse production empty shells; finished panels/locations already contain them. Gemini never assembles art",
+   "render": false,
+   "reference": "reference/furniture/ (empty-shell sheets) + Phase 1 location plate"
+  },
+  {
+   "id": "backgrounds/dispatch-room-shell",
+   "file": "pixel-sprites/backgrounds/dispatch-room-shell.png",
+   "category": "backgrounds",
+   "size": [
+    1012,
+    2042
+   ],
+   "transparent": false,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER: Muse production empty shells; finished panels/locations already contain them. Gemini never assembles art",
+   "render": false,
+   "reference": "backgrounds/dispatch-room-shell"
+  },
+  {
+   "id": "backgrounds/foundry-spire-ash-valley-shell",
+   "file": "pixel-sprites/backgrounds/foundry-spire-ash-valley-shell.png",
+   "category": "backgrounds",
+   "size": [
+    1012,
+    2042
+   ],
+   "transparent": false,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER: Muse production empty shells; finished panels/locations already contain them. Gemini never assembles art",
+   "render": false,
+   "reference": "reference/furniture/ (empty-shell sheets) + Phase 1 location plate"
+  },
+  {
+   "id": "backgrounds/foundry-spire-blue-valley-shell",
+   "file": "pixel-sprites/backgrounds/foundry-spire-blue-valley-shell.png",
+   "category": "backgrounds",
+   "size": [
+    1012,
+    2042
+   ],
+   "transparent": false,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER: Muse production empty shells; finished panels/locations already contain them. Gemini never assembles art",
+   "render": false,
+   "reference": "backgrounds/foundry-spire-blue-valley-shell"
+  },
+  {
+   "id": "backgrounds/foundry-spire-lit-valley-shell",
+   "file": "pixel-sprites/backgrounds/foundry-spire-lit-valley-shell.png",
+   "category": "backgrounds",
+   "size": [
+    1012,
+    2042
+   ],
+   "transparent": false,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER: Muse production empty shells; finished panels/locations already contain them. Gemini never assembles art",
+   "render": false,
+   "reference": "reference/furniture/ (empty-shell sheets) + Phase 1 location plate"
+  },
+  {
+   "id": "backgrounds/future-spire-vision-shell",
+   "file": "pixel-sprites/backgrounds/future-spire-vision-shell.png",
+   "category": "backgrounds",
+   "size": [
+    1012,
+    2042
+   ],
+   "transparent": false,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER: Muse production empty shells; finished panels/locations already contain them. Gemini never assembles art",
+   "render": false,
+   "reference": "backgrounds/future-spire-vision-shell"
+  },
+  {
+   "id": "backgrounds/gauge-room-shell",
+   "file": "pixel-sprites/backgrounds/gauge-room-shell.png",
+   "category": "backgrounds",
+   "size": [
+    1012,
+    2042
+   ],
+   "transparent": false,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER: Muse production empty shells; finished panels/locations already contain them. Gemini never assembles art",
+   "render": false,
+   "reference": "backgrounds/gauge-room-shell"
+  },
+  {
+   "id": "backgrounds/generator-hall-shell",
+   "file": "pixel-sprites/backgrounds/generator-hall-shell.png",
+   "category": "backgrounds",
+   "size": [
+    1012,
+    2042
+   ],
+   "transparent": false,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER: Muse production empty shells; finished panels/locations already contain them. Gemini never assembles art",
+   "render": false,
+   "reference": "backgrounds/generator-hall-shell"
+  },
+  {
+   "id": "backgrounds/greenhouse-garden-shell",
+   "file": "pixel-sprites/backgrounds/greenhouse-garden-shell.png",
+   "category": "backgrounds",
+   "size": [
+    1012,
+    2042
+   ],
+   "transparent": false,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER: Muse production empty shells; finished panels/locations already contain them. Gemini never assembles art",
+   "render": false,
+   "reference": "reference/furniture/ (empty-shell sheets) + Phase 1 location plate"
+  },
+  {
+   "id": "backgrounds/greenhouse-interior-shell",
+   "file": "pixel-sprites/backgrounds/greenhouse-interior-shell.png",
+   "category": "backgrounds",
+   "size": [
+    1012,
+    2042
+   ],
+   "transparent": false,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER: Muse production empty shells; finished panels/locations already contain them. Gemini never assembles art",
+   "render": false,
+   "reference": "backgrounds/greenhouse-interior-shell"
+  },
+  {
+   "id": "backgrounds/historical-controls-shell",
+   "file": "pixel-sprites/backgrounds/historical-controls-shell.png",
+   "category": "backgrounds",
+   "size": [
+    1012,
+    2042
+   ],
+   "transparent": false,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER: Muse production empty shells; finished panels/locations already contain them. Gemini never assembles art",
+   "render": false,
+   "reference": "backgrounds/historical-controls-shell"
+  },
+  {
+   "id": "backgrounds/historical-workshop-kitchen-shell",
+   "file": "pixel-sprites/backgrounds/historical-workshop-kitchen-shell.png",
+   "category": "backgrounds",
+   "size": [
+    1012,
+    2042
+   ],
+   "transparent": false,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER: Muse production empty shells; finished panels/locations already contain them. Gemini never assembles art",
+   "render": false,
+   "reference": "backgrounds/historical-workshop-kitchen-shell"
+  },
+  {
+   "id": "backgrounds/kitchen-evening-room-shell",
+   "file": "pixel-sprites/backgrounds/kitchen-evening-room-shell.png",
+   "category": "backgrounds",
+   "size": [
+    1012,
+    2042
+   ],
+   "transparent": false,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER: Muse production empty shells; finished panels/locations already contain them. Gemini never assembles art",
+   "render": false,
+   "reference": "backgrounds/kitchen-evening-room-shell"
+  },
+  {
+   "id": "backgrounds/observatory-underside-shell",
+   "file": "pixel-sprites/backgrounds/observatory-underside-shell.png",
+   "category": "backgrounds",
+   "size": [
+    1012,
+    2042
+   ],
+   "transparent": false,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER: Muse production empty shells; finished panels/locations already contain them. Gemini never assembles art",
+   "render": false,
+   "reference": "backgrounds/observatory-underside-shell"
+  },
+  {
+   "id": "backgrounds/painted-stars-room-shell",
+   "file": "pixel-sprites/backgrounds/painted-stars-room-shell.png",
+   "category": "backgrounds",
+   "size": [
+    1012,
+    2042
+   ],
+   "transparent": false,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER: Muse production empty shells; finished panels/locations already contain them. Gemini never assembles art",
+   "render": false,
+   "reference": "reference/furniture/ (empty-shell sheets) + Phase 1 location plate"
+  },
+  {
+   "id": "backgrounds/reactor-hall-shell",
+   "file": "pixel-sprites/backgrounds/reactor-hall-shell.png",
+   "category": "backgrounds",
+   "size": [
+    1012,
+    2042
+   ],
+   "transparent": false,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER: Muse production empty shells; finished panels/locations already contain them. Gemini never assembles art",
+   "render": false,
+   "reference": "reference/furniture/ (empty-shell sheets) + Phase 1 location plate"
+  },
+  {
+   "id": "backgrounds/reactor-hall-tap-strip",
+   "file": "pixel-sprites/backgrounds/reactor-hall-tap-strip.png",
+   "category": "backgrounds",
+   "size": [
+    1448,
+    760
+   ],
+   "transparent": false,
+   "placement": "Foundry UI B tap box backdrop only (tight reactor-hall strip inside gold-framed tap box, Barnaby hero in front); never a gameplay background elsewhere",
+   "render": true,
+   "reference": "backgrounds/reactor-hall-tap-strip"
+  },
+  {
+   "id": "backgrounds/research-archive-shell",
+   "file": "pixel-sprites/backgrounds/research-archive-shell.png",
+   "category": "backgrounds",
+   "size": [
+    1012,
+    2042
+   ],
+   "transparent": false,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER: Muse production empty shells; finished panels/locations already contain them. Gemini never assembles art",
+   "render": false,
+   "reference": "backgrounds/research-archive-shell"
+  },
+  {
+   "id": "backgrounds/roof-arch-shell",
+   "file": "pixel-sprites/backgrounds/roof-arch-shell.png",
+   "category": "backgrounds",
+   "size": [
+    1012,
+    2042
+   ],
+   "transparent": false,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER: Muse production empty shells; finished panels/locations already contain them. Gemini never assembles art",
+   "render": false,
+   "reference": "reference/furniture/ (empty-shell sheets) + Phase 1 location plate"
+  },
+  {
+   "id": "backgrounds/sister-towers-valley-shell",
+   "file": "pixel-sprites/backgrounds/sister-towers-valley-shell.png",
+   "category": "backgrounds",
+   "size": [
+    1012,
+    2042
+   ],
+   "transparent": false,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER: Muse production empty shells; finished panels/locations already contain them. Gemini never assembles art",
+   "render": false,
+   "reference": "reference/furniture/ (empty-shell sheets) + Phase 1 location plate"
+  },
+  {
+   "id": "backgrounds/stardust-sky-shell",
+   "file": "pixel-sprites/backgrounds/stardust-sky-shell.png",
+   "category": "backgrounds",
+   "size": [
+    1012,
+    2042
+   ],
+   "transparent": false,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER: Muse production empty shells; finished panels/locations already contain them. Gemini never assembles art",
+   "render": false,
+   "reference": "backgrounds/stardust-sky-shell"
+  },
+  {
+   "id": "backgrounds/tower-4-interior-shell",
+   "file": "pixel-sprites/backgrounds/tower-4-interior-shell.png",
+   "category": "backgrounds",
+   "size": [
+    1012,
+    2042
+   ],
+   "transparent": false,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER: Muse production empty shells; finished panels/locations already contain them. Gemini never assembles art",
+   "render": false,
+   "reference": "backgrounds/tower-4-interior-shell"
+  },
+  {
+   "id": "backgrounds/tower-4-signal-yard-shell",
+   "file": "pixel-sprites/backgrounds/tower-4-signal-yard-shell.png",
+   "category": "backgrounds",
+   "size": [
+    1012,
+    2042
+   ],
+   "transparent": false,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER: Muse production empty shells; finished panels/locations already contain them. Gemini never assembles art",
+   "render": false,
+   "reference": "reference/furniture/ (empty-shell sheets) + Phase 1 location plate"
+  },
+  {
+   "id": "backgrounds/valley-house-ash-garden-shell",
+   "file": "pixel-sprites/backgrounds/valley-house-ash-garden-shell.png",
+   "category": "backgrounds",
+   "size": [
+    1012,
+    2042
+   ],
+   "transparent": false,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER: Muse production empty shells; finished panels/locations already contain them. Gemini never assembles art",
+   "render": false,
+   "reference": "reference/furniture/ (empty-shell sheets) + Phase 1 location plate"
+  },
+  {
+   "id": "backgrounds/valley-house-lit-garden-shell",
+   "file": "pixel-sprites/backgrounds/valley-house-lit-garden-shell.png",
+   "category": "backgrounds",
+   "size": [
+    1012,
+    2042
+   ],
+   "transparent": false,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER: Muse production empty shells; finished panels/locations already contain them. Gemini never assembles art",
+   "render": false,
+   "reference": "reference/furniture/ (empty-shell sheets) + Phase 1 location plate"
+  },
+  {
+   "id": "backgrounds/valley-village-street-shell",
+   "file": "pixel-sprites/backgrounds/valley-village-street-shell.png",
+   "category": "backgrounds",
+   "size": [
+    1012,
+    2042
+   ],
+   "transparent": false,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER: Muse production empty shells; finished panels/locations already contain them. Gemini never assembles art",
+   "render": false,
+   "reference": "backgrounds/valley-village-street-shell"
+  },
+  {
+   "id": "backgrounds/vault-antechamber-shell",
+   "file": "pixel-sprites/backgrounds/vault-antechamber-shell.png",
+   "category": "backgrounds",
+   "size": [
+    1012,
+    2042
+   ],
+   "transparent": false,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER: Muse production empty shells; finished panels/locations already contain them. Gemini never assembles art",
+   "render": false,
+   "reference": "backgrounds/vault-antechamber-shell"
+  },
+  {
+   "id": "backgrounds/vault-interior-shell",
+   "file": "pixel-sprites/backgrounds/vault-interior-shell.png",
+   "category": "backgrounds",
+   "size": [
+    1012,
+    2042
+   ],
+   "transparent": false,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER: Muse production empty shells; finished panels/locations already contain them. Gemini never assembles art",
+   "render": false,
+   "reference": "backgrounds/vault-interior-shell"
+  },
+  {
+   "id": "backgrounds/vent-room-shell",
+   "file": "pixel-sprites/backgrounds/vent-room-shell.png",
+   "category": "backgrounds",
+   "size": [
+    1012,
+    2042
+   ],
+   "transparent": false,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER: Muse production empty shells; finished panels/locations already contain them. Gemini never assembles art",
+   "render": false,
+   "reference": "backgrounds/vent-room-shell"
+  },
+  {
+   "id": "backgrounds/vex-cryo-quarters-shell",
+   "file": "pixel-sprites/backgrounds/vex-cryo-quarters-shell.png",
+   "category": "backgrounds",
+   "size": [
+    1012,
+    2042
+   ],
+   "transparent": false,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER: Muse production empty shells; finished panels/locations already contain them. Gemini never assembles art",
+   "render": false,
+   "reference": "backgrounds/vex-cryo-quarters-shell"
+  },
+  {
+   "id": "backgrounds/workshop-interior-shell",
+   "file": "pixel-sprites/backgrounds/workshop-interior-shell.png",
+   "category": "backgrounds",
+   "size": [
+    1012,
+    2042
+   ],
+   "transparent": false,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER: Muse production empty shells; finished panels/locations already contain them. Gemini never assembles art",
+   "render": false,
+   "reference": "reference/furniture/ (empty-shell sheets) + Phase 1 location plate"
+  },
+  {
+   "id": "barnaby/stage-1",
+   "file": "pixel-sprites/barnaby/stage-1.png",
+   "category": "barnaby",
+   "size": [
+    832,
+    1024
+   ],
+   "transparent": true,
+   "placement": "Foundry tap scene only, centre on circular plinth filling tap box, tap area = whole box; panels same centre-plinth spot; nowhere else",
+   "render": true,
+   "reference": "reference/barnaby/stage-1-reference.png",
+   "thumbnail": {
+    "file": "pixel-sprites/thumbnails/barnaby-stage-1-thumbnail.png",
+    "cropBox": [
+     0,
+     0,
+     832,
+     1024
+    ],
+    "derived": "crop of full sprite, resized to fit inside circle frame (art max radius <=226px, clear of ring), centred, masked to circle border",
+    "size": [
+     512,
+     512
+    ],
+    "frame": {
+     "shape": "circle",
+     "ringColor": [
+      200,
+      170,
+      90
+     ],
+     "ringWidth": 10,
+     "outerRadius": 248,
+     "innerRadius": 238,
+     "discColor": [
+      30,
+      34,
+      62
+     ],
+     "outside": "transparent"
+    }
+   },
+   "barnabyPlacement": {
+    "surface": "Foundry tap scene (reactor hall) only",
+    "position": "centre circular plinth spot, base on plinth, hero scale, reactor-hall backdrop",
+    "tapArea": "exactly the same rectangle as the sprite (x 2%-32%, bottom 87%, height 30%); no other Barnaby tap target anywhere",
+    "pronoun": "it/its",
+    "role": "fixed main reactor prop, never a character/speaker/avatar/cast member"
+   }
+  },
+  {
+   "id": "barnaby/stage-1/thumbnail",
+   "file": "pixel-sprites/thumbnails/barnaby-stage-1-thumbnail.png",
+   "category": "thumbnails",
+   "size": [
+    512,
+    512
+   ],
+   "transparent": true,
+   "placement": "Archive/roster tile only; NEVER a dialogue avatar. Non-speaker thumbnails (barnaby/*, council, gerald, desk-cactus) must not be used as avatars; barnaby thumbnails are reference-only DO-NOT-RENDER (Barnaby appears only in its reactor-hall spot)",
+   "render": false,
+   "reference": "barnaby/stage-1"
+  },
+  {
+   "id": "barnaby/stage-2",
+   "file": "pixel-sprites/barnaby/stage-2.png",
+   "category": "barnaby",
+   "size": [
+    832,
+    1024
+   ],
+   "transparent": true,
+   "placement": "Foundry tap scene only, centre on circular plinth filling tap box, tap area = whole box; panels same centre-plinth spot; nowhere else",
+   "render": true,
+   "reference": "reference/barnaby/stage-2-reference.png",
+   "thumbnail": {
+    "file": "pixel-sprites/thumbnails/barnaby-stage-2-thumbnail.png",
+    "cropBox": [
+     0,
+     0,
+     832,
+     1024
+    ],
+    "derived": "crop of full sprite, resized to fit inside circle frame (art max radius <=226px, clear of ring), centred, masked to circle border",
+    "size": [
+     512,
+     512
+    ],
+    "frame": {
+     "shape": "circle",
+     "ringColor": [
+      200,
+      170,
+      90
+     ],
+     "ringWidth": 10,
+     "outerRadius": 248,
+     "innerRadius": 238,
+     "discColor": [
+      30,
+      34,
+      62
+     ],
+     "outside": "transparent"
+    }
+   },
+   "barnabyPlacement": {
+    "surface": "Foundry tap scene (reactor hall) only",
+    "position": "centre circular plinth spot, base on plinth, hero scale, reactor-hall backdrop",
+    "tapArea": "exactly the same rectangle as the sprite (x 2%-32%, bottom 87%, height 30%); no other Barnaby tap target anywhere",
+    "pronoun": "it/its",
+    "role": "fixed main reactor prop, never a character/speaker/avatar/cast member"
+   }
+  },
+  {
+   "id": "barnaby/stage-2/thumbnail",
+   "file": "pixel-sprites/thumbnails/barnaby-stage-2-thumbnail.png",
+   "category": "thumbnails",
+   "size": [
+    512,
+    512
+   ],
+   "transparent": true,
+   "placement": "Archive/roster tile only; NEVER a dialogue avatar. Non-speaker thumbnails (barnaby/*, council, gerald, desk-cactus) must not be used as avatars; barnaby thumbnails are reference-only DO-NOT-RENDER (Barnaby appears only in its reactor-hall spot)",
+   "render": false,
+   "reference": "barnaby/stage-2"
+  },
+  {
+   "id": "barnaby/stage-3",
+   "file": "pixel-sprites/barnaby/stage-3.png",
+   "category": "barnaby",
+   "size": [
+    832,
+    1024
+   ],
+   "transparent": true,
+   "placement": "Foundry tap scene only, centre on circular plinth filling tap box, tap area = whole box; panels same centre-plinth spot; nowhere else",
+   "render": true,
+   "reference": "reference/barnaby/stage-3-reference.png",
+   "thumbnail": {
+    "file": "pixel-sprites/thumbnails/barnaby-stage-3-thumbnail.png",
+    "cropBox": [
+     0,
+     0,
+     832,
+     1024
+    ],
+    "derived": "crop of full sprite, resized to fit inside circle frame (art max radius <=226px, clear of ring), centred, masked to circle border",
+    "size": [
+     512,
+     512
+    ],
+    "frame": {
+     "shape": "circle",
+     "ringColor": [
+      200,
+      170,
+      90
+     ],
+     "ringWidth": 10,
+     "outerRadius": 248,
+     "innerRadius": 238,
+     "discColor": [
+      30,
+      34,
+      62
+     ],
+     "outside": "transparent"
+    }
+   },
+   "barnabyPlacement": {
+    "surface": "Foundry tap scene (reactor hall) only",
+    "position": "centre circular plinth spot, base on plinth, hero scale, reactor-hall backdrop",
+    "tapArea": "exactly the same rectangle as the sprite (x 2%-32%, bottom 87%, height 30%); no other Barnaby tap target anywhere",
+    "pronoun": "it/its",
+    "role": "fixed main reactor prop, never a character/speaker/avatar/cast member"
+   }
+  },
+  {
+   "id": "barnaby/stage-3/thumbnail",
+   "file": "pixel-sprites/thumbnails/barnaby-stage-3-thumbnail.png",
+   "category": "thumbnails",
+   "size": [
+    512,
+    512
+   ],
+   "transparent": true,
+   "placement": "Archive/roster tile only; NEVER a dialogue avatar. Non-speaker thumbnails (barnaby/*, council, gerald, desk-cactus) must not be used as avatars; barnaby thumbnails are reference-only DO-NOT-RENDER (Barnaby appears only in its reactor-hall spot)",
+   "render": false,
+   "reference": "barnaby/stage-3"
+  },
+  {
+   "id": "barnaby/stage-4",
+   "file": "pixel-sprites/barnaby/stage-4.png",
+   "category": "barnaby",
+   "size": [
+    832,
+    1024
+   ],
+   "transparent": true,
+   "placement": "Foundry tap scene only, centre on circular plinth filling tap box, tap area = whole box; panels same centre-plinth spot; nowhere else",
+   "render": true,
+   "reference": "reference/barnaby/stage-4-reference.png",
+   "thumbnail": {
+    "file": "pixel-sprites/thumbnails/barnaby-stage-4-thumbnail.png",
+    "cropBox": [
+     0,
+     0,
+     832,
+     1024
+    ],
+    "derived": "crop of full sprite, resized to fit inside circle frame (art max radius <=226px, clear of ring), centred, masked to circle border",
+    "size": [
+     512,
+     512
+    ],
+    "frame": {
+     "shape": "circle",
+     "ringColor": [
+      200,
+      170,
+      90
+     ],
+     "ringWidth": 10,
+     "outerRadius": 248,
+     "innerRadius": 238,
+     "discColor": [
+      30,
+      34,
+      62
+     ],
+     "outside": "transparent"
+    }
+   },
+   "barnabyPlacement": {
+    "surface": "Foundry tap scene (reactor hall) only",
+    "position": "centre circular plinth spot, base on plinth, hero scale, reactor-hall backdrop",
+    "tapArea": "exactly the same rectangle as the sprite (x 2%-32%, bottom 87%, height 30%); no other Barnaby tap target anywhere",
+    "pronoun": "it/its",
+    "role": "fixed main reactor prop, never a character/speaker/avatar/cast member"
+   }
+  },
+  {
+   "id": "barnaby/stage-4/thumbnail",
+   "file": "pixel-sprites/thumbnails/barnaby-stage-4-thumbnail.png",
+   "category": "thumbnails",
+   "size": [
+    512,
+    512
+   ],
+   "transparent": true,
+   "placement": "Archive/roster tile only; NEVER a dialogue avatar. Non-speaker thumbnails (barnaby/*, council, gerald, desk-cactus) must not be used as avatars; barnaby thumbnails are reference-only DO-NOT-RENDER (Barnaby appears only in its reactor-hall spot)",
+   "render": false,
+   "reference": "barnaby/stage-4"
+  },
+  {
+   "id": "barnaby/stage-5",
+   "file": "pixel-sprites/barnaby/stage-5.png",
+   "category": "barnaby",
+   "size": [
+    832,
+    1024
+   ],
+   "transparent": true,
+   "placement": "Foundry tap scene only, centre on circular plinth filling tap box, tap area = whole box; panels same centre-plinth spot; nowhere else",
+   "render": true,
+   "reference": "reference/barnaby/stage-5-reference.png",
+   "thumbnail": {
+    "file": "pixel-sprites/thumbnails/barnaby-stage-5-thumbnail.png",
+    "cropBox": [
+     0,
+     0,
+     832,
+     1024
+    ],
+    "derived": "crop of full sprite, resized to fit inside circle frame (art max radius <=226px, clear of ring), centred, masked to circle border",
+    "size": [
+     512,
+     512
+    ],
+    "frame": {
+     "shape": "circle",
+     "ringColor": [
+      200,
+      170,
+      90
+     ],
+     "ringWidth": 10,
+     "outerRadius": 248,
+     "innerRadius": 238,
+     "discColor": [
+      30,
+      34,
+      62
+     ],
+     "outside": "transparent"
+    }
+   },
+   "barnabyPlacement": {
+    "surface": "Foundry tap scene (reactor hall) only",
+    "position": "centre circular plinth spot, base on plinth, hero scale, reactor-hall backdrop",
+    "tapArea": "exactly the same rectangle as the sprite (x 2%-32%, bottom 87%, height 30%); no other Barnaby tap target anywhere",
+    "pronoun": "it/its",
+    "role": "fixed main reactor prop, never a character/speaker/avatar/cast member"
+   }
+  },
+  {
+   "id": "barnaby/stage-5/thumbnail",
+   "file": "pixel-sprites/thumbnails/barnaby-stage-5-thumbnail.png",
+   "category": "thumbnails",
+   "size": [
+    512,
+    512
+   ],
+   "transparent": true,
+   "placement": "Archive/roster tile only; NEVER a dialogue avatar. Non-speaker thumbnails (barnaby/*, council, gerald, desk-cactus) must not be used as avatars; barnaby thumbnails are reference-only DO-NOT-RENDER (Barnaby appears only in its reactor-hall spot)",
+   "render": false,
+   "reference": "barnaby/stage-5"
+  },
+  {
+   "id": "barnaby/stage-6",
+   "file": "pixel-sprites/barnaby/stage-6.png",
+   "category": "barnaby",
+   "size": [
+    832,
+    1024
+   ],
+   "transparent": true,
+   "placement": "Foundry tap scene only, centre on circular plinth filling tap box, tap area = whole box; panels same centre-plinth spot; nowhere else",
+   "render": true,
+   "reference": "reference/barnaby/stage-6-reference.png",
+   "thumbnail": {
+    "file": "pixel-sprites/thumbnails/barnaby-stage-6-thumbnail.png",
+    "cropBox": [
+     0,
+     0,
+     832,
+     1024
+    ],
+    "derived": "crop of full sprite, resized to fit inside circle frame (art max radius <=226px, clear of ring), centred, masked to circle border",
+    "size": [
+     512,
+     512
+    ],
+    "frame": {
+     "shape": "circle",
+     "ringColor": [
+      200,
+      170,
+      90
+     ],
+     "ringWidth": 10,
+     "outerRadius": 248,
+     "innerRadius": 238,
+     "discColor": [
+      30,
+      34,
+      62
+     ],
+     "outside": "transparent"
+    }
+   },
+   "barnabyPlacement": {
+    "surface": "Foundry tap scene (reactor hall) only",
+    "position": "centre circular plinth spot, base on plinth, hero scale, reactor-hall backdrop",
+    "tapArea": "exactly the same rectangle as the sprite (x 2%-32%, bottom 87%, height 30%); no other Barnaby tap target anywhere",
+    "pronoun": "it/its",
+    "role": "fixed main reactor prop, never a character/speaker/avatar/cast member"
+   }
+  },
+  {
+   "id": "barnaby/stage-6/thumbnail",
+   "file": "pixel-sprites/thumbnails/barnaby-stage-6-thumbnail.png",
+   "category": "thumbnails",
+   "size": [
+    512,
+    512
+   ],
+   "transparent": true,
+   "placement": "Archive/roster tile only; NEVER a dialogue avatar. Non-speaker thumbnails (barnaby/*, council, gerald, desk-cactus) must not be used as avatars; barnaby thumbnails are reference-only DO-NOT-RENDER (Barnaby appears only in its reactor-hall spot)",
+   "render": false,
+   "reference": "barnaby/stage-6"
+  },
+  {
+   "id": "barnaby/stage-7",
+   "file": "pixel-sprites/barnaby/stage-7.png",
+   "category": "barnaby",
+   "size": [
+    832,
+    1024
+   ],
+   "transparent": true,
+   "placement": "Foundry tap scene only, centre on circular plinth filling tap box, tap area = whole box; panels same centre-plinth spot; nowhere else",
+   "render": true,
+   "reference": "reference/barnaby/stage-7-reference.png",
+   "thumbnail": {
+    "file": "pixel-sprites/thumbnails/barnaby-stage-7-thumbnail.png",
+    "cropBox": [
+     0,
+     0,
+     832,
+     1024
+    ],
+    "derived": "crop of full sprite, resized to fit inside circle frame (art max radius <=226px, clear of ring), centred, masked to circle border",
+    "size": [
+     512,
+     512
+    ],
+    "frame": {
+     "shape": "circle",
+     "ringColor": [
+      200,
+      170,
+      90
+     ],
+     "ringWidth": 10,
+     "outerRadius": 248,
+     "innerRadius": 238,
+     "discColor": [
+      30,
+      34,
+      62
+     ],
+     "outside": "transparent"
+    }
+   },
+   "barnabyPlacement": {
+    "surface": "Foundry tap scene (reactor hall) only",
+    "position": "centre circular plinth spot, base on plinth, hero scale, reactor-hall backdrop",
+    "tapArea": "exactly the same rectangle as the sprite (x 2%-32%, bottom 87%, height 30%); no other Barnaby tap target anywhere",
+    "pronoun": "it/its",
+    "role": "fixed main reactor prop, never a character/speaker/avatar/cast member"
+   }
+  },
+  {
+   "id": "barnaby/stage-7/thumbnail",
+   "file": "pixel-sprites/thumbnails/barnaby-stage-7-thumbnail.png",
+   "category": "thumbnails",
+   "size": [
+    512,
+    512
+   ],
+   "transparent": true,
+   "placement": "Archive/roster tile only; NEVER a dialogue avatar. Non-speaker thumbnails (barnaby/*, council, gerald, desk-cactus) must not be used as avatars; barnaby thumbnails are reference-only DO-NOT-RENDER (Barnaby appears only in its reactor-hall spot)",
+   "render": false,
+   "reference": "barnaby/stage-7"
+  },
+  {
+   "id": "barnaby/stage-8",
+   "file": "pixel-sprites/barnaby/stage-8.png",
+   "category": "barnaby",
+   "size": [
+    832,
+    1024
+   ],
+   "transparent": true,
+   "placement": "Foundry tap scene only, centre on circular plinth filling tap box, tap area = whole box; panels same centre-plinth spot; nowhere else",
+   "render": true,
+   "reference": "reference/barnaby/stage-8-reference.png",
+   "thumbnail": {
+    "file": "pixel-sprites/thumbnails/barnaby-stage-8-thumbnail.png",
+    "cropBox": [
+     0,
+     0,
+     832,
+     1024
+    ],
+    "derived": "crop of full sprite, resized to fit inside circle frame (art max radius <=226px, clear of ring), centred, masked to circle border",
+    "size": [
+     512,
+     512
+    ],
+    "frame": {
+     "shape": "circle",
+     "ringColor": [
+      200,
+      170,
+      90
+     ],
+     "ringWidth": 10,
+     "outerRadius": 248,
+     "innerRadius": 238,
+     "discColor": [
+      30,
+      34,
+      62
+     ],
+     "outside": "transparent"
+    }
+   },
+   "barnabyPlacement": {
+    "surface": "Foundry tap scene (reactor hall) only",
+    "position": "centre circular plinth spot, base on plinth, hero scale, reactor-hall backdrop",
+    "tapArea": "exactly the same rectangle as the sprite (x 2%-32%, bottom 87%, height 30%); no other Barnaby tap target anywhere",
+    "pronoun": "it/its",
+    "role": "fixed main reactor prop, never a character/speaker/avatar/cast member"
+   }
+  },
+  {
+   "id": "barnaby/stage-8/thumbnail",
+   "file": "pixel-sprites/thumbnails/barnaby-stage-8-thumbnail.png",
+   "category": "thumbnails",
+   "size": [
+    512,
+    512
+   ],
+   "transparent": true,
+   "placement": "Archive/roster tile only; NEVER a dialogue avatar. Non-speaker thumbnails (barnaby/*, council, gerald, desk-cactus) must not be used as avatars; barnaby thumbnails are reference-only DO-NOT-RENDER (Barnaby appears only in its reactor-hall spot)",
+   "render": false,
+   "reference": "barnaby/stage-8"
+  },
+  {
+   "id": "buildings/armory",
+   "file": "pixel-sprites/buildings/armory.png",
+   "category": "buildings",
+   "size": [
+    512,
+    512
+   ],
+   "transparent": true,
+   "placement": "Ops Valley Board and building cards",
+   "render": true,
+   "reference": "reference/buildings/armory-reference.png"
+  },
+  {
+   "id": "buildings/bakery",
+   "file": "pixel-sprites/buildings/bakery.png",
+   "category": "buildings",
+   "size": [
+    941,
+    1035
+   ],
+   "transparent": false,
+   "placement": "Ops Valley Board and building cards",
+   "render": true,
+   "reference": "reference/buildings/bakery-reference.png"
+  },
+  {
+   "id": "buildings/bunker-door",
+   "file": "pixel-sprites/buildings/bunker-door.png",
+   "category": "buildings",
+   "size": [
+    979,
+    869
+   ],
+   "transparent": false,
+   "placement": "Ops Valley Board and building cards",
+   "render": true,
+   "reference": "reference/buildings/bunker-door-reference.png"
+  },
+  {
+   "id": "buildings/canyon-mine",
+   "file": "pixel-sprites/buildings/canyon-mine.png",
+   "category": "buildings",
+   "size": [
+    512,
+    512
+   ],
+   "transparent": true,
+   "placement": "Ops Valley Board and building cards",
+   "render": true,
+   "reference": "reference/buildings/canyon-mine-reference.png"
+  },
+  {
+   "id": "buildings/catwalk",
+   "file": "pixel-sprites/buildings/catwalk.png",
+   "category": "buildings",
+   "size": [
+    512,
+    512
+   ],
+   "transparent": true,
+   "placement": "Ops Valley Board and building cards",
+   "render": true,
+   "reference": "reference/buildings/catwalk-reference.png"
+  },
+  {
+   "id": "buildings/council-chamber",
+   "file": "pixel-sprites/buildings/council-chamber.png",
+   "category": "buildings",
+   "size": [
+    512,
+    512
+   ],
+   "transparent": true,
+   "placement": "Ops Valley Board and building cards",
+   "render": true,
+   "reference": "reference/buildings/council-chamber-reference.png"
+  },
+  {
+   "id": "buildings/cryo-bay",
+   "file": "pixel-sprites/buildings/cryo-bay.png",
+   "category": "buildings",
+   "size": [
+    937,
+    891
+   ],
+   "transparent": false,
+   "placement": "Ops Valley Board and building cards",
+   "render": true,
+   "reference": "reference/buildings/cryo-bay-reference.png"
+  },
+  {
+   "id": "buildings/dispatch-room",
+   "file": "pixel-sprites/buildings/dispatch-room.png",
+   "category": "buildings",
+   "size": [
+    512,
+    512
+   ],
+   "transparent": true,
+   "placement": "Ops Valley Board and building cards",
+   "render": true,
+   "reference": "reference/buildings/dispatch-room-reference.png"
+  },
+  {
+   "id": "buildings/foundry-spire-ash",
+   "file": "pixel-sprites/buildings/foundry-spire-ash.png",
+   "category": "buildings",
+   "size": [
+    684,
+    1042
+   ],
+   "transparent": true,
+   "placement": "Ops Valley Board and building cards",
+   "render": true,
+   "reference": "reference/buildings/foundry-spire-ash-reference.png"
+  },
+  {
+   "id": "buildings/foundry-spire-lit",
+   "file": "pixel-sprites/buildings/foundry-spire-lit.png",
+   "category": "buildings",
+   "size": [
+    686,
+    1042
+   ],
+   "transparent": true,
+   "placement": "Ops Valley Board and building cards",
+   "render": true,
+   "reference": "reference/buildings/foundry-spire-lit-reference.png"
+  },
+  {
+   "id": "buildings/gauge-room",
+   "file": "pixel-sprites/buildings/gauge-room.png",
+   "category": "buildings",
+   "size": [
+    512,
+    512
+   ],
+   "transparent": true,
+   "placement": "Ops Valley Board and building cards",
+   "render": true,
+   "reference": "reference/buildings/gauge-room-reference.png"
+  },
+  {
+   "id": "buildings/generator-hall",
+   "file": "pixel-sprites/buildings/generator-hall.png",
+   "category": "buildings",
+   "size": [
+    512,
+    512
+   ],
+   "transparent": true,
+   "placement": "Ops Valley Board and building cards",
+   "render": true,
+   "reference": "reference/buildings/generator-hall-reference.png"
+  },
+  {
+   "id": "buildings/greenhouse",
+   "file": "pixel-sprites/buildings/greenhouse.png",
+   "category": "buildings",
+   "size": [
+    953,
+    837
+   ],
+   "transparent": false,
+   "placement": "Ops Valley Board and building cards",
+   "render": true,
+   "reference": "reference/buildings/greenhouse-reference.png"
+  },
+  {
+   "id": "buildings/kitchen-evening-room",
+   "file": "pixel-sprites/buildings/kitchen-evening-room.png",
+   "category": "buildings",
+   "size": [
+    512,
+    512
+   ],
+   "transparent": true,
+   "placement": "Ops Valley Board and building cards",
+   "render": true,
+   "reference": "reference/buildings/kitchen-evening-room-reference.png"
+  },
+  {
+   "id": "buildings/research-archive",
+   "file": "pixel-sprites/buildings/research-archive.png",
+   "category": "buildings",
+   "size": [
+    512,
+    512
+   ],
+   "transparent": true,
+   "placement": "Ops Valley Board and building cards",
+   "render": true,
+   "reference": "reference/buildings/research-archive-reference.png"
+  },
+  {
+   "id": "buildings/roof-arch",
+   "file": "pixel-sprites/buildings/roof-arch.png",
+   "category": "buildings",
+   "size": [
+    931,
+    847
+   ],
+   "transparent": false,
+   "placement": "Ops Valley Board and building cards",
+   "render": true,
+   "reference": "reference/buildings/roof-arch-reference.png"
+  },
+  {
+   "id": "buildings/sister-tower",
+   "file": "pixel-sprites/buildings/sister-tower.png",
+   "category": "buildings",
+   "size": [
+    439,
+    986
+   ],
+   "transparent": true,
+   "placement": "Ops Valley Board and building cards",
+   "render": true,
+   "reference": "reference/buildings/sister-tower-reference.png"
+  },
+  {
+   "id": "buildings/sister-tower-4",
+   "file": "pixel-sprites/buildings/sister-tower-4.png",
+   "category": "buildings",
+   "size": [
+    726,
+    1060
+   ],
+   "transparent": true,
+   "placement": "Ops Valley Board and building cards",
+   "render": true,
+   "reference": "reference/buildings/sister-tower-4-reference.png"
+  },
+  {
+   "id": "buildings/tower-4-interior",
+   "file": "pixel-sprites/buildings/tower-4-interior.png",
+   "category": "buildings",
+   "size": [
+    512,
+    512
+   ],
+   "transparent": true,
+   "placement": "Ops Valley Board and building cards",
+   "render": true,
+   "reference": "reference/buildings/tower-4-interior-reference.png"
+  },
+  {
+   "id": "buildings/valley-house-ash",
+   "file": "pixel-sprites/buildings/valley-house-ash.png",
+   "category": "buildings",
+   "size": [
+    942,
+    778
+   ],
+   "transparent": false,
+   "placement": "Ops Valley Board and building cards",
+   "render": true,
+   "reference": "reference/buildings/valley-house-ash-reference.png"
+  },
+  {
+   "id": "buildings/valley-house-lit",
+   "file": "pixel-sprites/buildings/valley-house-lit.png",
+   "category": "buildings",
+   "size": [
+    942,
+    912
+   ],
+   "transparent": false,
+   "placement": "Ops Valley Board and building cards",
+   "render": true,
+   "reference": "reference/buildings/valley-house-lit-reference.png"
+  },
+  {
+   "id": "buildings/vault",
+   "file": "pixel-sprites/buildings/vault.png",
+   "category": "buildings",
+   "size": [
+    512,
+    512
+   ],
+   "transparent": true,
+   "placement": "Ops Valley Board and building cards",
+   "render": true,
+   "reference": "reference/buildings/vault-reference.png"
+  },
+  {
+   "id": "buildings/vent-room",
+   "file": "pixel-sprites/buildings/vent-room.png",
+   "category": "buildings",
+   "size": [
+    512,
+    512
+   ],
+   "transparent": true,
+   "placement": "Ops Valley Board and building cards",
+   "render": true,
+   "reference": "reference/buildings/vent-room-reference.png"
+  },
+  {
+   "id": "buildings/workshop",
+   "file": "pixel-sprites/buildings/workshop.png",
+   "category": "buildings",
+   "size": [
+    957,
+    935
+   ],
+   "transparent": false,
+   "placement": "Ops Valley Board and building cards",
+   "render": true,
+   "reference": "reference/buildings/workshop-reference.png"
+  },
+  {
+   "id": "characters/child-lyra",
+   "file": "pixel-sprites/characters/child-lyra.png",
+   "category": "characters",
+   "size": [
+    392,
+    611
+   ],
+   "transparent": true,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER in gameplay/dialogue (identity anchor), except characters/echo-7 which renders only as the tutorial guide beside its bubble",
+   "render": false,
+   "reference": "reference/characters/child-lyra-reference.png",
+   "thumbnail": {
+    "file": "pixel-sprites/thumbnails/characters-child-lyra-thumbnail.png",
+    "cropBox": [
+     35,
+     28,
+     365,
+     315
+    ],
+    "derived": "crop of full sprite, resized to fit inside circle frame (art max radius <=226px, clear of ring), centred, masked to circle border",
+    "size": [
+     512,
+     512
+    ],
+    "frame": {
+     "shape": "circle",
+     "ringColor": [
+      200,
+      170,
+      90
+     ],
+     "ringWidth": 10,
+     "outerRadius": 248,
+     "innerRadius": 238,
+     "discColor": [
+      30,
+      34,
+      62
+     ],
+     "outside": "transparent"
+    }
+   },
+   "headshot": {
+    "file": "pixel-sprites/headshots/child-lyra-headshot.png",
+    "cropBox": [
+     40,
+     28,
+     360,
+     290
+    ],
+    "derived": "crop of full sprite, resized to fit inside circle frame (art max radius <=226px, clear of ring), centred, masked to circle border",
+    "size": [
+     512,
+     512
+    ],
+    "frame": {
+     "shape": "circle",
+     "ringColor": [
+      200,
+      170,
+      90
+     ],
+     "ringWidth": 10,
+     "outerRadius": 248,
+     "innerRadius": 238,
+     "discColor": [
+      30,
+      34,
+      62
+     ],
+     "outside": "transparent"
+    }
+   }
+  },
+  {
+   "id": "characters/child-lyra/headshot",
+   "file": "pixel-sprites/headshots/child-lyra-headshot.png",
+   "category": "headshots",
+   "size": [
+    512,
+    512
+   ],
+   "transparent": true,
+   "placement": "Dialogue avatar only, via PixelAvatar (shipped circle, object-fit: contain, no cover crop); speaking roles only",
+   "render": true,
+   "reference": "characters/child-lyra"
+  },
+  {
+   "id": "characters/child-lyra/thumbnail",
+   "file": "pixel-sprites/thumbnails/characters-child-lyra-thumbnail.png",
+   "category": "thumbnails",
+   "size": [
+    512,
+    512
+   ],
+   "transparent": true,
+   "placement": "Archive/roster tile only; NEVER a dialogue avatar. Non-speaker thumbnails (barnaby/*, council, gerald, desk-cactus) must not be used as avatars; barnaby thumbnails are reference-only DO-NOT-RENDER (Barnaby appears only in its reactor-hall spot)",
+   "render": true,
+   "reference": "characters/child-lyra"
+  },
+  {
+   "id": "characters/council",
+   "file": "pixel-sprites/characters/council.png",
+   "category": "characters",
+   "size": [
+    608,
+    971
+   ],
+   "transparent": true,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER in gameplay/dialogue (identity anchor), except characters/echo-7 which renders only as the tutorial guide beside its bubble",
+   "render": false,
+   "reference": "reference/characters/council-reference.png",
+   "thumbnail": {
+    "file": "pixel-sprites/thumbnails/characters-council-thumbnail.png",
+    "cropBox": [
+     135,
+     28,
+     485,
+     445
+    ],
+    "derived": "crop of full sprite, resized to fit inside circle frame (art max radius <=226px, clear of ring), centred, masked to circle border",
+    "size": [
+     512,
+     512
+    ],
+    "frame": {
+     "shape": "circle",
+     "ringColor": [
+      200,
+      170,
+      90
+     ],
+     "ringWidth": 10,
+     "outerRadius": 248,
+     "innerRadius": 238,
+     "discColor": [
+      30,
+      34,
+      62
+     ],
+     "outside": "transparent"
+    }
+   }
+  },
+  {
+   "id": "characters/council/thumbnail",
+   "file": "pixel-sprites/thumbnails/characters-council-thumbnail.png",
+   "category": "thumbnails",
+   "size": [
+    512,
+    512
+   ],
+   "transparent": true,
+   "placement": "Archive/roster tile only; NEVER a dialogue avatar. Non-speaker thumbnails (barnaby/*, council, gerald, desk-cactus) must not be used as avatars; barnaby thumbnails are reference-only DO-NOT-RENDER (Barnaby appears only in its reactor-hall spot)",
+   "render": true,
+   "reference": "characters/council"
+  },
+  {
+   "id": "characters/desk-cactus",
+   "file": "pixel-sprites/characters/desk-cactus.png",
+   "category": "characters",
+   "size": [
+    471,
+    611
+   ],
+   "transparent": true,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER in gameplay/dialogue (identity anchor), except characters/echo-7 which renders only as the tutorial guide beside its bubble",
+   "render": false,
+   "reference": "reference/characters/desk-cactus-reference.png",
+   "thumbnail": {
+    "file": "pixel-sprites/thumbnails/characters-desk-cactus-thumbnail.png",
+    "cropBox": [
+     28,
+     28,
+     443,
+     400
+    ],
+    "derived": "crop of full sprite, resized to fit inside circle frame (art max radius <=226px, clear of ring), centred, masked to circle border",
+    "size": [
+     512,
+     512
+    ],
+    "frame": {
+     "shape": "circle",
+     "ringColor": [
+      200,
+      170,
+      90
+     ],
+     "ringWidth": 10,
+     "outerRadius": 248,
+     "innerRadius": 238,
+     "discColor": [
+      30,
+      34,
+      62
+     ],
+     "outside": "transparent"
+    }
+   }
+  },
+  {
+   "id": "characters/desk-cactus/thumbnail",
+   "file": "pixel-sprites/thumbnails/characters-desk-cactus-thumbnail.png",
+   "category": "thumbnails",
+   "size": [
+    512,
+    512
+   ],
+   "transparent": true,
+   "placement": "Archive/roster tile only; NEVER a dialogue avatar. Non-speaker thumbnails (barnaby/*, council, gerald, desk-cactus) must not be used as avatars; barnaby thumbnails are reference-only DO-NOT-RENDER (Barnaby appears only in its reactor-hall spot)",
+   "render": true,
+   "reference": "characters/desk-cactus"
+  },
+  {
+   "id": "characters/echo-7",
+   "file": "pixel-sprites/characters/echo-7.png",
+   "category": "characters",
+   "size": [
+    399,
+    582
+   ],
+   "transparent": true,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER in gameplay/dialogue (identity anchor), except characters/echo-7 which renders only as the tutorial guide beside its bubble",
+   "render": false,
+   "reference": "reference/characters/echo-7-reference.png",
+   "thumbnail": {
+    "file": "pixel-sprites/thumbnails/characters-echo-7-thumbnail.png",
+    "cropBox": [
+     28,
+     28,
+     371,
+     330
+    ],
+    "derived": "crop of full sprite, resized to fit inside circle frame (art max radius <=226px, clear of ring), centred, masked to circle border",
+    "size": [
+     512,
+     512
+    ],
+    "frame": {
+     "shape": "circle",
+     "ringColor": [
+      200,
+      170,
+      90
+     ],
+     "ringWidth": 10,
+     "outerRadius": 248,
+     "innerRadius": 238,
+     "discColor": [
+      30,
+      34,
+      62
+     ],
+     "outside": "transparent"
+    }
+   },
+   "headshot": {
+    "file": "pixel-sprites/headshots/echo-7-headshot.png",
+    "cropBox": [
+     28,
+     28,
+     371,
+     320
+    ],
+    "derived": "crop of full sprite, resized to fit inside circle frame (art max radius <=226px, clear of ring), centred, masked to circle border",
+    "size": [
+     512,
+     512
+    ],
+    "frame": {
+     "shape": "circle",
+     "ringColor": [
+      200,
+      170,
+      90
+     ],
+     "ringWidth": 10,
+     "outerRadius": 248,
+     "innerRadius": 238,
+     "discColor": [
+      30,
+      34,
+      62
+     ],
+     "outside": "transparent"
+    }
+   }
+  },
+  {
+   "id": "characters/echo-7/headshot",
+   "file": "pixel-sprites/headshots/echo-7-headshot.png",
+   "category": "headshots",
+   "size": [
+    512,
+    512
+   ],
+   "transparent": true,
+   "placement": "Dialogue avatar only, via PixelAvatar (shipped circle, object-fit: contain, no cover crop); speaking roles only",
+   "render": true,
+   "reference": "characters/echo-7"
+  },
+  {
+   "id": "characters/echo-7/thumbnail",
+   "file": "pixel-sprites/thumbnails/characters-echo-7-thumbnail.png",
+   "category": "thumbnails",
+   "size": [
+    512,
+    512
+   ],
+   "transparent": true,
+   "placement": "Archive/roster tile only; NEVER a dialogue avatar. Non-speaker thumbnails (barnaby/*, council, gerald, desk-cactus) must not be used as avatars; barnaby thumbnails are reference-only DO-NOT-RENDER (Barnaby appears only in its reactor-hall spot)",
+   "render": true,
+   "reference": "characters/echo-7"
+  },
+  {
+   "id": "characters/gerald",
+   "file": "pixel-sprites/characters/gerald.png",
+   "category": "characters",
+   "size": [
+    580,
+    810
+   ],
+   "transparent": true,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER in gameplay/dialogue (identity anchor), except characters/echo-7 which renders only as the tutorial guide beside its bubble",
+   "render": false,
+   "reference": "reference/characters/gerald-reference.png",
+   "thumbnail": {
+    "file": "pixel-sprites/thumbnails/characters-gerald-thumbnail.png",
+    "cropBox": [
+     28,
+     28,
+     552,
+     445
+    ],
+    "derived": "crop of full sprite, resized to fit inside circle frame (art max radius <=226px, clear of ring), centred, masked to circle border",
+    "size": [
+     512,
+     512
+    ],
+    "frame": {
+     "shape": "circle",
+     "ringColor": [
+      200,
+      170,
+      90
+     ],
+     "ringWidth": 10,
+     "outerRadius": 248,
+     "innerRadius": 238,
+     "discColor": [
+      30,
+      34,
+      62
+     ],
+     "outside": "transparent"
+    }
+   }
+  },
+  {
+   "id": "characters/gerald/thumbnail",
+   "file": "pixel-sprites/thumbnails/characters-gerald-thumbnail.png",
+   "category": "thumbnails",
+   "size": [
+    512,
+    512
+   ],
+   "transparent": true,
+   "placement": "Archive/roster tile only; NEVER a dialogue avatar. Non-speaker thumbnails (barnaby/*, council, gerald, desk-cactus) must not be used as avatars; barnaby thumbnails are reference-only DO-NOT-RENDER (Barnaby appears only in its reactor-hall spot)",
+   "render": true,
+   "reference": "characters/gerald"
+  },
+  {
+   "id": "characters/lyra",
+   "file": "pixel-sprites/characters/lyra.png",
+   "category": "characters",
+   "size": [
+    520,
+    1024
+   ],
+   "transparent": true,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER in gameplay/dialogue (identity anchor), except characters/echo-7 which renders only as the tutorial guide beside its bubble",
+   "render": false,
+   "reference": "reference/characters/lyra-reference.png",
+   "thumbnail": {
+    "file": "pixel-sprites/thumbnails/characters-lyra-thumbnail.png",
+    "cropBox": [
+     95,
+     28,
+     435,
+     445
+    ],
+    "derived": "crop of full sprite, resized to fit inside circle frame (art max radius <=226px, clear of ring), centred, masked to circle border",
+    "size": [
+     512,
+     512
+    ],
+    "frame": {
+     "shape": "circle",
+     "ringColor": [
+      200,
+      170,
+      90
+     ],
+     "ringWidth": 10,
+     "outerRadius": 248,
+     "innerRadius": 238,
+     "discColor": [
+      30,
+      34,
+      62
+     ],
+     "outside": "transparent"
+    }
+   },
+   "headshot": {
+    "file": "pixel-sprites/headshots/lyra-headshot.png",
+    "cropBox": [
+     105,
+     28,
+     425,
+     360
+    ],
+    "derived": "crop of full sprite, resized to fit inside circle frame (art max radius <=226px, clear of ring), centred, masked to circle border",
+    "size": [
+     512,
+     512
+    ],
+    "frame": {
+     "shape": "circle",
+     "ringColor": [
+      200,
+      170,
+      90
+     ],
+     "ringWidth": 10,
+     "outerRadius": 248,
+     "innerRadius": 238,
+     "discColor": [
+      30,
+      34,
+      62
+     ],
+     "outside": "transparent"
+    }
+   }
+  },
+  {
+   "id": "characters/lyra/headshot",
+   "file": "pixel-sprites/headshots/lyra-headshot.png",
+   "category": "headshots",
+   "size": [
+    512,
+    512
+   ],
+   "transparent": true,
+   "placement": "Dialogue avatar only, via PixelAvatar (shipped circle, object-fit: contain, no cover crop); speaking roles only",
+   "render": true,
+   "reference": "characters/lyra"
+  },
+  {
+   "id": "characters/lyra/thumbnail",
+   "file": "pixel-sprites/thumbnails/characters-lyra-thumbnail.png",
+   "category": "thumbnails",
+   "size": [
+    512,
+    512
+   ],
+   "transparent": true,
+   "placement": "Archive/roster tile only; NEVER a dialogue avatar. Non-speaker thumbnails (barnaby/*, council, gerald, desk-cactus) must not be used as avatars; barnaby thumbnails are reference-only DO-NOT-RENDER (Barnaby appears only in its reactor-hall spot)",
+   "render": true,
+   "reference": "characters/lyra"
+  },
+  {
+   "id": "characters/marta",
+   "file": "pixel-sprites/characters/marta.png",
+   "category": "characters",
+   "size": [
+    663,
+    1022
+   ],
+   "transparent": true,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER in gameplay/dialogue (identity anchor), except characters/echo-7 which renders only as the tutorial guide beside its bubble",
+   "render": false,
+   "reference": "reference/characters/marta-reference.png",
+   "thumbnail": {
+    "file": "pixel-sprites/thumbnails/characters-marta-thumbnail.png",
+    "cropBox": [
+     215,
+     28,
+     635,
+     475
+    ],
+    "derived": "crop of full sprite, resized to fit inside circle frame (art max radius <=226px, clear of ring), centred, masked to circle border",
+    "size": [
+     512,
+     512
+    ],
+    "frame": {
+     "shape": "circle",
+     "ringColor": [
+      200,
+      170,
+      90
+     ],
+     "ringWidth": 10,
+     "outerRadius": 248,
+     "innerRadius": 238,
+     "discColor": [
+      30,
+      34,
+      62
+     ],
+     "outside": "transparent"
+    }
+   },
+   "headshot": {
+    "file": "pixel-sprites/headshots/marta-headshot.png",
+    "cropBox": [
+     270,
+     28,
+     620,
+     400
+    ],
+    "derived": "crop of full sprite, resized to fit inside circle frame (art max radius <=226px, clear of ring), centred, masked to circle border",
+    "size": [
+     512,
+     512
+    ],
+    "frame": {
+     "shape": "circle",
+     "ringColor": [
+      200,
+      170,
+      90
+     ],
+     "ringWidth": 10,
+     "outerRadius": 248,
+     "innerRadius": 238,
+     "discColor": [
+      30,
+      34,
+      62
+     ],
+     "outside": "transparent"
+    }
+   }
+  },
+  {
+   "id": "characters/marta/headshot",
+   "file": "pixel-sprites/headshots/marta-headshot.png",
+   "category": "headshots",
+   "size": [
+    512,
+    512
+   ],
+   "transparent": true,
+   "placement": "Dialogue avatar only, via PixelAvatar (shipped circle, object-fit: contain, no cover crop); speaking roles only",
+   "render": true,
+   "reference": "characters/marta"
+  },
+  {
+   "id": "characters/marta/thumbnail",
+   "file": "pixel-sprites/thumbnails/characters-marta-thumbnail.png",
+   "category": "thumbnails",
+   "size": [
+    512,
+    512
+   ],
+   "transparent": true,
+   "placement": "Archive/roster tile only; NEVER a dialogue avatar. Non-speaker thumbnails (barnaby/*, council, gerald, desk-cactus) must not be used as avatars; barnaby thumbnails are reference-only DO-NOT-RENDER (Barnaby appears only in its reactor-hall spot)",
+   "render": true,
+   "reference": "characters/marta"
+  },
+  {
+   "id": "characters/sister-tower-4",
+   "file": "pixel-sprites/characters/sister-tower-4.png",
+   "category": "characters",
+   "size": [
+    473,
+    1141
+   ],
+   "transparent": true,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER in gameplay/dialogue (identity anchor), except characters/echo-7 which renders only as the tutorial guide beside its bubble",
+   "render": false,
+   "reference": "reference/characters/sister-tower-4-reference.png",
+   "thumbnail": {
+    "file": "pixel-sprites/thumbnails/characters-sister-tower-4-thumbnail.png",
+    "cropBox": [
+     85,
+     28,
+     445,
+     495
+    ],
+    "derived": "crop of full sprite, resized to fit inside circle frame (art max radius <=226px, clear of ring), centred, masked to circle border",
+    "size": [
+     512,
+     512
+    ],
+    "frame": {
+     "shape": "circle",
+     "ringColor": [
+      200,
+      170,
+      90
+     ],
+     "ringWidth": 10,
+     "outerRadius": 248,
+     "innerRadius": 238,
+     "discColor": [
+      30,
+      34,
+      62
+     ],
+     "outside": "transparent"
+    }
+   },
+   "headshot": {
+    "file": "pixel-sprites/headshots/sister-tower-4-headshot.png",
+    "cropBox": [
+     110,
+     28,
+     445,
+     420
+    ],
+    "derived": "crop of full sprite, resized to fit inside circle frame (art max radius <=226px, clear of ring), centred, masked to circle border",
+    "size": [
+     512,
+     512
+    ],
+    "frame": {
+     "shape": "circle",
+     "ringColor": [
+      200,
+      170,
+      90
+     ],
+     "ringWidth": 10,
+     "outerRadius": 248,
+     "innerRadius": 238,
+     "discColor": [
+      30,
+      34,
+      62
+     ],
+     "outside": "transparent"
+    }
+   }
+  },
+  {
+   "id": "characters/sister-tower-4/headshot",
+   "file": "pixel-sprites/headshots/sister-tower-4-headshot.png",
+   "category": "headshots",
+   "size": [
+    512,
+    512
+   ],
+   "transparent": true,
+   "placement": "Dialogue avatar only, via PixelAvatar (shipped circle, object-fit: contain, no cover crop); speaking roles only",
+   "render": true,
+   "reference": "characters/sister-tower-4"
+  },
+  {
+   "id": "characters/sister-tower-4/thumbnail",
+   "file": "pixel-sprites/thumbnails/characters-sister-tower-4-thumbnail.png",
+   "category": "thumbnails",
+   "size": [
+    512,
+    512
+   ],
+   "transparent": true,
+   "placement": "Archive/roster tile only; NEVER a dialogue avatar. Non-speaker thumbnails (barnaby/*, council, gerald, desk-cactus) must not be used as avatars; barnaby thumbnails are reference-only DO-NOT-RENDER (Barnaby appears only in its reactor-hall spot)",
+   "render": true,
+   "reference": "characters/sister-tower-4"
+  },
+  {
+   "id": "characters/vex-cassette",
+   "file": "pixel-sprites/characters/vex-cassette.png",
+   "category": "characters",
+   "size": [
+    425,
+    970
+   ],
+   "transparent": true,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER in gameplay/dialogue (identity anchor), except characters/echo-7 which renders only as the tutorial guide beside its bubble",
+   "render": false,
+   "reference": "reference/characters/vex-cassette-reference.png",
+   "thumbnail": {
+    "file": "pixel-sprites/thumbnails/characters-vex-cassette-thumbnail.png",
+    "cropBox": [
+     28,
+     28,
+     397,
+     445
+    ],
+    "derived": "crop of full sprite, resized to fit inside circle frame (art max radius <=226px, clear of ring), centred, masked to circle border",
+    "size": [
+     512,
+     512
+    ],
+    "frame": {
+     "shape": "circle",
+     "ringColor": [
+      200,
+      170,
+      90
+     ],
+     "ringWidth": 10,
+     "outerRadius": 248,
+     "innerRadius": 238,
+     "discColor": [
+      30,
+      34,
+      62
+     ],
+     "outside": "transparent"
+    }
+   },
+   "headshot": {
+    "file": "pixel-sprites/headshots/vex-cassette-headshot.png",
+    "cropBox": [
+     28,
+     28,
+     375,
+     380
+    ],
+    "derived": "crop of full sprite, resized to fit inside circle frame (art max radius <=226px, clear of ring), centred, masked to circle border",
+    "size": [
+     512,
+     512
+    ],
+    "frame": {
+     "shape": "circle",
+     "ringColor": [
+      200,
+      170,
+      90
+     ],
+     "ringWidth": 10,
+     "outerRadius": 248,
+     "innerRadius": 238,
+     "discColor": [
+      30,
+      34,
+      62
+     ],
+     "outside": "transparent"
+    }
+   }
+  },
+  {
+   "id": "characters/vex-cassette/headshot",
+   "file": "pixel-sprites/headshots/vex-cassette-headshot.png",
+   "category": "headshots",
+   "size": [
+    512,
+    512
+   ],
+   "transparent": true,
+   "placement": "Dialogue avatar only, via PixelAvatar (shipped circle, object-fit: contain, no cover crop); speaking roles only",
+   "render": true,
+   "reference": "characters/vex-cassette"
+  },
+  {
+   "id": "characters/vex-cassette/thumbnail",
+   "file": "pixel-sprites/thumbnails/characters-vex-cassette-thumbnail.png",
+   "category": "thumbnails",
+   "size": [
+    512,
+    512
+   ],
+   "transparent": true,
+   "placement": "Archive/roster tile only; NEVER a dialogue avatar. Non-speaker thumbnails (barnaby/*, council, gerald, desk-cactus) must not be used as avatars; barnaby thumbnails are reference-only DO-NOT-RENDER (Barnaby appears only in its reactor-hall spot)",
+   "render": true,
+   "reference": "characters/vex-cassette"
+  },
+  {
+   "id": "characters/vex-cryo",
+   "file": "pixel-sprites/characters/vex-cryo.png",
+   "category": "characters",
+   "size": [
+    399,
+    970
+   ],
+   "transparent": true,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER in gameplay/dialogue (identity anchor), except characters/echo-7 which renders only as the tutorial guide beside its bubble",
+   "render": false,
+   "reference": "reference/characters/vex-cryo-reference.png",
+   "thumbnail": {
+    "file": "pixel-sprites/thumbnails/characters-vex-cryo-thumbnail.png",
+    "cropBox": [
+     55,
+     28,
+     371,
+     450
+    ],
+    "derived": "crop of full sprite, resized to fit inside circle frame (art max radius <=226px, clear of ring), centred, masked to circle border",
+    "size": [
+     512,
+     512
+    ],
+    "frame": {
+     "shape": "circle",
+     "ringColor": [
+      200,
+      170,
+      90
+     ],
+     "ringWidth": 10,
+     "outerRadius": 248,
+     "innerRadius": 238,
+     "discColor": [
+      30,
+      34,
+      62
+     ],
+     "outside": "transparent"
+    }
+   },
+   "headshot": {
+    "file": "pixel-sprites/headshots/vex-cryo-headshot.png",
+    "cropBox": [
+     80,
+     28,
+     360,
+     370
+    ],
+    "derived": "crop of full sprite, resized to fit inside circle frame (art max radius <=226px, clear of ring), centred, masked to circle border",
+    "size": [
+     512,
+     512
+    ],
+    "frame": {
+     "shape": "circle",
+     "ringColor": [
+      200,
+      170,
+      90
+     ],
+     "ringWidth": 10,
+     "outerRadius": 248,
+     "innerRadius": 238,
+     "discColor": [
+      30,
+      34,
+      62
+     ],
+     "outside": "transparent"
+    }
+   }
+  },
+  {
+   "id": "characters/vex-cryo/headshot",
+   "file": "pixel-sprites/headshots/vex-cryo-headshot.png",
+   "category": "headshots",
+   "size": [
+    512,
+    512
+   ],
+   "transparent": true,
+   "placement": "Dialogue avatar only, via PixelAvatar (shipped circle, object-fit: contain, no cover crop); speaking roles only",
+   "render": true,
+   "reference": "characters/vex-cryo"
+  },
+  {
+   "id": "characters/vex-cryo/thumbnail",
+   "file": "pixel-sprites/thumbnails/characters-vex-cryo-thumbnail.png",
+   "category": "thumbnails",
+   "size": [
+    512,
+    512
+   ],
+   "transparent": true,
+   "placement": "Archive/roster tile only; NEVER a dialogue avatar. Non-speaker thumbnails (barnaby/*, council, gerald, desk-cactus) must not be used as avatars; barnaby thumbnails are reference-only DO-NOT-RENDER (Barnaby appears only in its reactor-hall spot)",
+   "render": true,
+   "reference": "characters/vex-cryo"
+  },
+  {
+   "id": "characters/vex-in-person",
+   "file": "pixel-sprites/characters/vex-in-person.png",
+   "category": "characters",
+   "size": [
+    414,
+    963
+   ],
+   "transparent": true,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER in gameplay/dialogue (identity anchor), except characters/echo-7 which renders only as the tutorial guide beside its bubble",
+   "render": false,
+   "reference": "reference/characters/vex-in-person-reference.png",
+   "thumbnail": {
+    "file": "pixel-sprites/thumbnails/characters-vex-in-person-thumbnail.png",
+    "cropBox": [
+     65,
+     28,
+     386,
+     440
+    ],
+    "derived": "crop of full sprite, resized to fit inside circle frame (art max radius <=226px, clear of ring), centred, masked to circle border",
+    "size": [
+     512,
+     512
+    ],
+    "frame": {
+     "shape": "circle",
+     "ringColor": [
+      200,
+      170,
+      90
+     ],
+     "ringWidth": 10,
+     "outerRadius": 248,
+     "innerRadius": 238,
+     "discColor": [
+      30,
+      34,
+      62
+     ],
+     "outside": "transparent"
+    }
+   },
+   "headshot": {
+    "file": "pixel-sprites/headshots/vex-in-person-headshot.png",
+    "cropBox": [
+     85,
+     28,
+     380,
+     360
+    ],
+    "derived": "crop of full sprite, resized to fit inside circle frame (art max radius <=226px, clear of ring), centred, masked to circle border",
+    "size": [
+     512,
+     512
+    ],
+    "frame": {
+     "shape": "circle",
+     "ringColor": [
+      200,
+      170,
+      90
+     ],
+     "ringWidth": 10,
+     "outerRadius": 248,
+     "innerRadius": 238,
+     "discColor": [
+      30,
+      34,
+      62
+     ],
+     "outside": "transparent"
+    }
+   }
+  },
+  {
+   "id": "characters/vex-in-person/headshot",
+   "file": "pixel-sprites/headshots/vex-in-person-headshot.png",
+   "category": "headshots",
+   "size": [
+    512,
+    512
+   ],
+   "transparent": true,
+   "placement": "Dialogue avatar only, via PixelAvatar (shipped circle, object-fit: contain, no cover crop); speaking roles only",
+   "render": true,
+   "reference": "characters/vex-in-person"
+  },
+  {
+   "id": "characters/vex-in-person/thumbnail",
+   "file": "pixel-sprites/thumbnails/characters-vex-in-person-thumbnail.png",
+   "category": "thumbnails",
+   "size": [
+    512,
+    512
+   ],
+   "transparent": true,
+   "placement": "Archive/roster tile only; NEVER a dialogue avatar. Non-speaker thumbnails (barnaby/*, council, gerald, desk-cactus) must not be used as avatars; barnaby thumbnails are reference-only DO-NOT-RENDER (Barnaby appears only in its reactor-hall spot)",
+   "render": true,
+   "reference": "characters/vex-in-person"
+  },
+  {
+   "id": "cores/antimatter-vault",
+   "file": "pixel-sprites/cores/antimatter-vault.png",
+   "category": "cores",
+   "size": [
+    400,
+    400
+   ],
+   "transparent": true,
+   "placement": "Research Core armory cards",
+   "render": true,
+   "reference": "reference/cores/antimatter-vault-reference.png"
+  },
+  {
+   "id": "cores/black-hole-dynamo",
+   "file": "pixel-sprites/cores/black-hole-dynamo.png",
+   "category": "cores",
+   "size": [
+    400,
+    400
+   ],
+   "transparent": true,
+   "placement": "Research Core armory cards",
+   "render": true,
+   "reference": "reference/cores/black-hole-dynamo-reference.png"
+  },
+  {
+   "id": "cores/blower-turbine",
+   "file": "pixel-sprites/cores/blower-turbine.png",
+   "category": "cores",
+   "size": [
+    400,
+    400
+   ],
+   "transparent": true,
+   "placement": "Research Core armory cards",
+   "render": true,
+   "reference": "reference/cores/blower-turbine-reference.png"
+  },
+  {
+   "id": "cores/celestial-crown-core",
+   "file": "pixel-sprites/cores/celestial-crown-core.png",
+   "category": "cores",
+   "size": [
+    400,
+    400
+   ],
+   "transparent": true,
+   "placement": "Research Core armory cards",
+   "render": true,
+   "reference": "reference/cores/celestial-crown-core-reference.png"
+  },
+  {
+   "id": "cores/chrono-gyro",
+   "file": "pixel-sprites/cores/chrono-gyro.png",
+   "category": "cores",
+   "size": [
+    400,
+    400
+   ],
+   "transparent": true,
+   "placement": "Research Core armory cards",
+   "render": true,
+   "reference": "reference/cores/chrono-gyro-reference.png"
+  },
+  {
+   "id": "cores/coolant-kettle",
+   "file": "pixel-sprites/cores/coolant-kettle.png",
+   "category": "cores",
+   "size": [
+    400,
+    400
+   ],
+   "transparent": true,
+   "placement": "Research Core armory cards",
+   "render": true,
+   "reference": "reference/cores/coolant-kettle-reference.png"
+  },
+  {
+   "id": "cores/copper-coil-vat",
+   "file": "pixel-sprites/cores/copper-coil-vat.png",
+   "category": "cores",
+   "size": [
+    400,
+    400
+   ],
+   "transparent": true,
+   "placement": "Research Core armory cards",
+   "render": true,
+   "reference": "reference/cores/copper-coil-vat-reference.png"
+  },
+  {
+   "id": "cores/cyclone-plasma",
+   "file": "pixel-sprites/cores/cyclone-plasma.png",
+   "category": "cores",
+   "size": [
+    400,
+    400
+   ],
+   "transparent": true,
+   "placement": "Research Core armory cards",
+   "render": true,
+   "reference": "reference/cores/cyclone-plasma-reference.png"
+  },
+  {
+   "id": "cores/hazard-drum",
+   "file": "pixel-sprites/cores/hazard-drum.png",
+   "category": "cores",
+   "size": [
+    400,
+    400
+   ],
+   "transparent": true,
+   "placement": "Research Core armory cards",
+   "render": true,
+   "reference": "reference/cores/hazard-drum-reference.png"
+  },
+  {
+   "id": "cores/heavy-water-tank",
+   "file": "pixel-sprites/cores/heavy-water-tank.png",
+   "category": "cores",
+   "size": [
+    400,
+    400
+   ],
+   "transparent": true,
+   "placement": "Research Core armory cards",
+   "render": true,
+   "reference": "reference/cores/heavy-water-tank-reference.png"
+  },
+  {
+   "id": "cores/isotope-clover",
+   "file": "pixel-sprites/cores/isotope-clover.png",
+   "category": "cores",
+   "size": [
+    400,
+    400
+   ],
+   "transparent": true,
+   "placement": "Research Core armory cards",
+   "render": true,
+   "reference": "reference/cores/isotope-clover-reference.png"
+  },
+  {
+   "id": "cores/mag-lock-toroid",
+   "file": "pixel-sprites/cores/mag-lock-toroid.png",
+   "category": "cores",
+   "size": [
+    400,
+    400
+   ],
+   "transparent": true,
+   "placement": "Research Core armory cards",
+   "render": true,
+   "reference": "reference/cores/mag-lock-toroid-reference.png"
+  },
+  {
+   "id": "cores/nebula-heart",
+   "file": "pixel-sprites/cores/nebula-heart.png",
+   "category": "cores",
+   "size": [
+    400,
+    400
+   ],
+   "transparent": true,
+   "placement": "Research Core armory cards",
+   "render": true,
+   "reference": "reference/cores/nebula-heart-reference.png"
+  },
+  {
+   "id": "cores/neutron-pulsar",
+   "file": "pixel-sprites/cores/neutron-pulsar.png",
+   "category": "cores",
+   "size": [
+    400,
+    400
+   ],
+   "transparent": true,
+   "placement": "Research Core armory cards",
+   "render": true,
+   "reference": "reference/cores/neutron-pulsar-reference.png"
+  },
+  {
+   "id": "cores/prism-crystal",
+   "file": "pixel-sprites/cores/prism-crystal.png",
+   "category": "cores",
+   "size": [
+    400,
+    400
+   ],
+   "transparent": true,
+   "placement": "Research Core armory cards",
+   "render": true,
+   "reference": "reference/cores/prism-crystal-reference.png"
+  },
+  {
+   "id": "cores/quantum-lattice",
+   "file": "pixel-sprites/cores/quantum-lattice.png",
+   "category": "cores",
+   "size": [
+    400,
+    400
+   ],
+   "transparent": true,
+   "placement": "Research Core armory cards",
+   "render": true,
+   "reference": "reference/cores/quantum-lattice-reference.png"
+  },
+  {
+   "id": "cores/scrap-iron-boiler",
+   "file": "pixel-sprites/cores/scrap-iron-boiler.png",
+   "category": "cores",
+   "size": [
+    400,
+    400
+   ],
+   "transparent": true,
+   "placement": "Research Core armory cards",
+   "render": true,
+   "reference": "reference/cores/scrap-iron-boiler-reference.png"
+  },
+  {
+   "id": "cores/supernova-forge",
+   "file": "pixel-sprites/cores/supernova-forge.png",
+   "category": "cores",
+   "size": [
+    400,
+    400
+   ],
+   "transparent": true,
+   "placement": "Research Core armory cards",
+   "render": true,
+   "reference": "reference/cores/supernova-forge-reference.png"
+  },
+  {
+   "id": "cores/tesla-pylon",
+   "file": "pixel-sprites/cores/tesla-pylon.png",
+   "category": "cores",
+   "size": [
+    400,
+    400
+   ],
+   "transparent": true,
+   "placement": "Research Core armory cards",
+   "render": true,
+   "reference": "reference/cores/tesla-pylon-reference.png"
+  },
+  {
+   "id": "cores/tokamak-cage",
+   "file": "pixel-sprites/cores/tokamak-cage.png",
+   "category": "cores",
+   "size": [
+    400,
+    400
+   ],
+   "transparent": true,
+   "placement": "Research Core armory cards",
+   "render": true,
+   "reference": "reference/cores/tokamak-cage-reference.png"
+  },
+  {
+   "id": "furniture/armory-shell-spiral",
+   "file": "pixel-sprites/furniture/armory-shell-spiral.png",
+   "category": "furniture",
+   "size": [
+    462,
+    480
+   ],
+   "transparent": true,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER: Muse production premade furniture/fixtures; already inside finished panels/locations. Gemini never assembles art. Note furniture/vault-door shows 7 decorative gem insets on the door itself; the nine Relic slots (two glowing, seven in silhouette, Ch6) are story/UI state, not this sprite's insets",
+   "render": false,
+   "reference": "furniture/armory-shell-spiral"
+  },
+  {
+   "id": "furniture/bakery-counter",
+   "file": "pixel-sprites/furniture/bakery-counter.png",
+   "category": "furniture",
+   "size": [
+    455,
+    395
+   ],
+   "transparent": true,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER: Muse production premade furniture/fixtures; already inside finished panels/locations. Gemini never assembles art. Note furniture/vault-door shows 7 decorative gem insets on the door itself; the nine Relic slots (two glowing, seven in silhouette, Ch6) are story/UI state, not this sprite's insets",
+   "render": false,
+   "reference": "reference/furniture/bakery-counter-reference.png"
+  },
+  {
+   "id": "furniture/bakery-oven",
+   "file": "pixel-sprites/furniture/bakery-oven.png",
+   "category": "furniture",
+   "size": [
+    441,
+    413
+   ],
+   "transparent": true,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER: Muse production premade furniture/fixtures; already inside finished panels/locations. Gemini never assembles art. Note furniture/vault-door shows 7 decorative gem insets on the door itself; the nine Relic slots (two glowing, seven in silhouette, Ch6) are story/UI state, not this sprite's insets",
+   "render": false,
+   "reference": "reference/furniture/bakery-oven-reference.png"
+  },
+  {
+   "id": "furniture/blueprint-table",
+   "file": "pixel-sprites/furniture/blueprint-table.png",
+   "category": "furniture",
+   "size": [
+    495,
+    460
+   ],
+   "transparent": true,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER: Muse production premade furniture/fixtures; already inside finished panels/locations. Gemini never assembles art. Note furniture/vault-door shows 7 decorative gem insets on the door itself; the nine Relic slots (two glowing, seven in silhouette, Ch6) are story/UI state, not this sprite's insets",
+   "render": false,
+   "reference": "reference/furniture/blueprint-table-reference.png"
+  },
+  {
+   "id": "furniture/bookshelf",
+   "file": "pixel-sprites/furniture/bookshelf.png",
+   "category": "furniture",
+   "size": [
+    273,
+    522
+   ],
+   "transparent": true,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER: Muse production premade furniture/fixtures; already inside finished panels/locations. Gemini never assembles art. Note furniture/vault-door shows 7 decorative gem insets on the door itself; the nine Relic slots (two glowing, seven in silhouette, Ch6) are story/UI state, not this sprite's insets",
+   "render": false,
+   "reference": "reference/furniture/bookshelf-reference.png"
+  },
+  {
+   "id": "furniture/cafe-table-chairs",
+   "file": "pixel-sprites/furniture/cafe-table-chairs.png",
+   "category": "furniture",
+   "size": [
+    386,
+    325
+   ],
+   "transparent": true,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER: Muse production premade furniture/fixtures; already inside finished panels/locations. Gemini never assembles art. Note furniture/vault-door shows 7 decorative gem insets on the door itself; the nine Relic slots (two glowing, seven in silhouette, Ch6) are story/UI state, not this sprite's insets",
+   "render": false,
+   "reference": "reference/furniture/cafe-table-chairs-reference.png"
+  },
+  {
+   "id": "furniture/catwalk-railing",
+   "file": "pixel-sprites/furniture/catwalk-railing.png",
+   "category": "furniture",
+   "size": [
+    500,
+    223
+   ],
+   "transparent": true,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER: Muse production premade furniture/fixtures; already inside finished panels/locations. Gemini never assembles art. Note furniture/vault-door shows 7 decorative gem insets on the door itself; the nine Relic slots (two glowing, seven in silhouette, Ch6) are story/UI state, not this sprite's insets",
+   "render": false,
+   "reference": "furniture/catwalk-railing"
+  },
+  {
+   "id": "furniture/child-bed",
+   "file": "pixel-sprites/furniture/child-bed.png",
+   "category": "furniture",
+   "size": [
+    427,
+    374
+   ],
+   "transparent": true,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER: Muse production premade furniture/fixtures; already inside finished panels/locations. Gemini never assembles art. Note furniture/vault-door shows 7 decorative gem insets on the door itself; the nine Relic slots (two glowing, seven in silhouette, Ch6) are story/UI state, not this sprite's insets",
+   "render": false,
+   "reference": "reference/furniture/child-bed-reference.png"
+  },
+  {
+   "id": "furniture/contracts-board",
+   "file": "pixel-sprites/furniture/contracts-board.png",
+   "category": "furniture",
+   "size": [
+    461,
+    480
+   ],
+   "transparent": true,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER: Muse production premade furniture/fixtures; already inside finished panels/locations. Gemini never assembles art. Note furniture/vault-door shows 7 decorative gem insets on the door itself; the nine Relic slots (two glowing, seven in silhouette, Ch6) are story/UI state, not this sprite's insets",
+   "render": false,
+   "reference": "furniture/contracts-board"
+  },
+  {
+   "id": "furniture/council-chair",
+   "file": "pixel-sprites/furniture/council-chair.png",
+   "category": "furniture",
+   "size": [
+    262,
+    414
+   ],
+   "transparent": true,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER: Muse production premade furniture/fixtures; already inside finished panels/locations. Gemini never assembles art. Note furniture/vault-door shows 7 decorative gem insets on the door itself; the nine Relic slots (two glowing, seven in silhouette, Ch6) are story/UI state, not this sprite's insets",
+   "render": false,
+   "reference": "reference/furniture/council-chair-reference.png"
+  },
+  {
+   "id": "furniture/council-table",
+   "file": "pixel-sprites/furniture/council-table.png",
+   "category": "furniture",
+   "size": [
+    506,
+    353
+   ],
+   "transparent": true,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER: Muse production premade furniture/fixtures; already inside finished panels/locations. Gemini never assembles art. Note furniture/vault-door shows 7 decorative gem insets on the door itself; the nine Relic slots (two glowing, seven in silhouette, Ch6) are story/UI state, not this sprite's insets",
+   "render": false,
+   "reference": "reference/furniture/council-table-reference.png"
+  },
+  {
+   "id": "furniture/crates-barrel",
+   "file": "pixel-sprites/furniture/crates-barrel.png",
+   "category": "furniture",
+   "size": [
+    403,
+    402
+   ],
+   "transparent": true,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER: Muse production premade furniture/fixtures; already inside finished panels/locations. Gemini never assembles art. Note furniture/vault-door shows 7 decorative gem insets on the door itself; the nine Relic slots (two glowing, seven in silhouette, Ch6) are story/UI state, not this sprite's insets",
+   "render": false,
+   "reference": "reference/furniture/crates-barrel-reference.png"
+  },
+  {
+   "id": "furniture/cryo-pod",
+   "file": "pixel-sprites/furniture/cryo-pod.png",
+   "category": "furniture",
+   "size": [
+    347,
+    460
+   ],
+   "transparent": true,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER: Muse production premade furniture/fixtures; already inside finished panels/locations. Gemini never assembles art. Note furniture/vault-door shows 7 decorative gem insets on the door itself; the nine Relic slots (two glowing, seven in silhouette, Ch6) are story/UI state, not this sprite's insets",
+   "render": false,
+   "reference": "reference/furniture/cryo-pod-reference.png"
+  },
+  {
+   "id": "furniture/desk-cactus-unflowered",
+   "file": "pixel-sprites/furniture/desk-cactus-unflowered.png",
+   "category": "furniture",
+   "size": [
+    471,
+    514
+   ],
+   "transparent": true,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER: Muse production premade furniture/fixtures; already inside finished panels/locations. Gemini never assembles art. Note furniture/vault-door shows 7 decorative gem insets on the door itself; the nine Relic slots (two glowing, seven in silhouette, Ch6) are story/UI state, not this sprite's insets",
+   "render": false,
+   "reference": "reference/furniture/desk-cactus-unflowered-reference.png"
+  },
+  {
+   "id": "furniture/desk-lamp",
+   "file": "pixel-sprites/furniture/desk-lamp.png",
+   "category": "furniture",
+   "size": [
+    269,
+    402
+   ],
+   "transparent": true,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER: Muse production premade furniture/fixtures; already inside finished panels/locations. Gemini never assembles art. Note furniture/vault-door shows 7 decorative gem insets on the door itself; the nine Relic slots (two glowing, seven in silhouette, Ch6) are story/UI state, not this sprite's insets",
+   "render": false,
+   "reference": "reference/furniture/desk-lamp-reference.png"
+  },
+  {
+   "id": "furniture/drone-pad",
+   "file": "pixel-sprites/furniture/drone-pad.png",
+   "category": "furniture",
+   "size": [
+    480,
+    315
+   ],
+   "transparent": true,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER: Muse production premade furniture/fixtures; already inside finished panels/locations. Gemini never assembles art. Note furniture/vault-door shows 7 decorative gem insets on the door itself; the nine Relic slots (two glowing, seven in silhouette, Ch6) are story/UI state, not this sprite's insets",
+   "render": false,
+   "reference": "furniture/drone-pad"
+  },
+  {
+   "id": "furniture/gauge-console",
+   "file": "pixel-sprites/furniture/gauge-console.png",
+   "category": "furniture",
+   "size": [
+    349,
+    390
+   ],
+   "transparent": true,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER: Muse production premade furniture/fixtures; already inside finished panels/locations. Gemini never assembles art. Note furniture/vault-door shows 7 decorative gem insets on the door itself; the nine Relic slots (two glowing, seven in silhouette, Ch6) are story/UI state, not this sprite's insets",
+   "render": false,
+   "reference": "reference/furniture/gauge-console-reference.png"
+  },
+  {
+   "id": "furniture/greenhouse-beds",
+   "file": "pixel-sprites/furniture/greenhouse-beds.png",
+   "category": "furniture",
+   "size": [
+    454,
+    373
+   ],
+   "transparent": true,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER: Muse production premade furniture/fixtures; already inside finished panels/locations. Gemini never assembles art. Note furniture/vault-door shows 7 decorative gem insets on the door itself; the nine Relic slots (two glowing, seven in silhouette, Ch6) are story/UI state, not this sprite's insets",
+   "render": false,
+   "reference": "reference/furniture/greenhouse-beds-reference.png"
+  },
+  {
+   "id": "furniture/hammock",
+   "file": "pixel-sprites/furniture/hammock.png",
+   "category": "furniture",
+   "size": [
+    484,
+    408
+   ],
+   "transparent": true,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER: Muse production premade furniture/fixtures; already inside finished panels/locations. Gemini never assembles art. Note furniture/vault-door shows 7 decorative gem insets on the door itself; the nine Relic slots (two glowing, seven in silhouette, Ch6) are story/UI state, not this sprite's insets",
+   "render": false,
+   "reference": "reference/furniture/hammock-reference.png"
+  },
+  {
+   "id": "furniture/intercom-speaker",
+   "file": "pixel-sprites/furniture/intercom-speaker.png",
+   "category": "furniture",
+   "size": [
+    241,
+    415
+   ],
+   "transparent": true,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER: Muse production premade furniture/fixtures; already inside finished panels/locations. Gemini never assembles art. Note furniture/vault-door shows 7 decorative gem insets on the door itself; the nine Relic slots (two glowing, seven in silhouette, Ch6) are story/UI state, not this sprite's insets",
+   "render": false,
+   "reference": "reference/furniture/intercom-speaker-reference.png"
+  },
+  {
+   "id": "furniture/plant-pots",
+   "file": "pixel-sprites/furniture/plant-pots.png",
+   "category": "furniture",
+   "size": [
+    399,
+    383
+   ],
+   "transparent": true,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER: Muse production premade furniture/fixtures; already inside finished panels/locations. Gemini never assembles art. Note furniture/vault-door shows 7 decorative gem insets on the door itself; the nine Relic slots (two glowing, seven in silhouette, Ch6) are story/UI state, not this sprite's insets",
+   "render": false,
+   "reference": "reference/furniture/plant-pots-reference.png"
+  },
+  {
+   "id": "furniture/research-drawer-wall",
+   "file": "pixel-sprites/furniture/research-drawer-wall.png",
+   "category": "furniture",
+   "size": [
+    512,
+    512
+   ],
+   "transparent": true,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER: Muse production premade furniture/fixtures; already inside finished panels/locations. Gemini never assembles art. Note furniture/vault-door shows 7 decorative gem insets on the door itself; the nine Relic slots (two glowing, seven in silhouette, Ch6) are story/UI state, not this sprite's insets",
+   "render": false,
+   "reference": "reference/furniture/research-drawer-wall-reference.png"
+  },
+  {
+   "id": "furniture/roof-arch-fixture",
+   "file": "pixel-sprites/furniture/roof-arch-fixture.png",
+   "category": "furniture",
+   "size": [
+    425,
+    480
+   ],
+   "transparent": true,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER: Muse production premade furniture/fixtures; already inside finished panels/locations. Gemini never assembles art. Note furniture/vault-door shows 7 decorative gem insets on the door itself; the nine Relic slots (two glowing, seven in silhouette, Ch6) are story/UI state, not this sprite's insets",
+   "render": false,
+   "reference": "reference/furniture/roof-arch-fixture-reference.png"
+  },
+  {
+   "id": "furniture/signal-dish",
+   "file": "pixel-sprites/furniture/signal-dish.png",
+   "category": "furniture",
+   "size": [
+    236,
+    492
+   ],
+   "transparent": true,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER: Muse production premade furniture/fixtures; already inside finished panels/locations. Gemini never assembles art. Note furniture/vault-door shows 7 decorative gem insets on the door itself; the nine Relic slots (two glowing, seven in silhouette, Ch6) are story/UI state, not this sprite's insets",
+   "render": false,
+   "reference": "reference/furniture/signal-dish-reference.png"
+  },
+  {
+   "id": "furniture/sticky-note-board",
+   "file": "pixel-sprites/furniture/sticky-note-board.png",
+   "category": "furniture",
+   "size": [
+    381,
+    400
+   ],
+   "transparent": true,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER: Muse production premade furniture/fixtures; already inside finished panels/locations. Gemini never assembles art. Note furniture/vault-door shows 7 decorative gem insets on the door itself; the nine Relic slots (two glowing, seven in silhouette, Ch6) are story/UI state, not this sprite's insets",
+   "render": false,
+   "reference": "reference/furniture/sticky-note-board-reference.png"
+  },
+  {
+   "id": "furniture/story-archive-shelf",
+   "file": "pixel-sprites/furniture/story-archive-shelf.png",
+   "category": "furniture",
+   "size": [
+    512,
+    512
+   ],
+   "transparent": true,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER: Muse production premade furniture/fixtures; already inside finished panels/locations. Gemini never assembles art. Note furniture/vault-door shows 7 decorative gem insets on the door itself; the nine Relic slots (two glowing, seven in silhouette, Ch6) are story/UI state, not this sprite's insets",
+   "render": false,
+   "reference": "reference/furniture/story-archive-shelf-reference.png"
+  },
+  {
+   "id": "furniture/tool-shelves",
+   "file": "pixel-sprites/furniture/tool-shelves.png",
+   "category": "furniture",
+   "size": [
+    404,
+    407
+   ],
+   "transparent": true,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER: Muse production premade furniture/fixtures; already inside finished panels/locations. Gemini never assembles art. Note furniture/vault-door shows 7 decorative gem insets on the door itself; the nine Relic slots (two glowing, seven in silhouette, Ch6) are story/UI state, not this sprite's insets",
+   "render": false,
+   "reference": "reference/furniture/tool-shelves-reference.png"
+  },
+  {
+   "id": "furniture/valley-board",
+   "file": "pixel-sprites/furniture/valley-board.png",
+   "category": "furniture",
+   "size": [
+    512,
+    512
+   ],
+   "transparent": true,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER: Muse production premade furniture/fixtures; already inside finished panels/locations. Gemini never assembles art. Note furniture/vault-door shows 7 decorative gem insets on the door itself; the nine Relic slots (two glowing, seven in silhouette, Ch6) are story/UI state, not this sprite's insets",
+   "render": false,
+   "reference": "reference/furniture/valley-board-reference.png"
+  },
+  {
+   "id": "furniture/vault-door",
+   "file": "pixel-sprites/furniture/vault-door.png",
+   "category": "furniture",
+   "size": [
+    410,
+    414
+   ],
+   "transparent": true,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER: Muse production premade furniture/fixtures; already inside finished panels/locations. Gemini never assembles art. Note furniture/vault-door shows 7 decorative gem insets on the door itself; the nine Relic slots (two glowing, seven in silhouette, Ch6) are story/UI state, not this sprite's insets",
+   "render": false,
+   "reference": "reference/furniture/vault-door-reference.png"
+  },
+  {
+   "id": "furniture/vent-crystal-cluster",
+   "file": "pixel-sprites/furniture/vent-crystal-cluster.png",
+   "category": "furniture",
+   "size": [
+    444,
+    460
+   ],
+   "transparent": true,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER: Muse production premade furniture/fixtures; already inside finished panels/locations. Gemini never assembles art. Note furniture/vault-door shows 7 decorative gem insets on the door itself; the nine Relic slots (two glowing, seven in silhouette, Ch6) are story/UI state, not this sprite's insets",
+   "render": false,
+   "reference": "furniture/vent-crystal-cluster"
+  },
+  {
+   "id": "furniture/wall-gears",
+   "file": "pixel-sprites/furniture/wall-gears.png",
+   "category": "furniture",
+   "size": [
+    442,
+    389
+   ],
+   "transparent": true,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER: Muse production premade furniture/fixtures; already inside finished panels/locations. Gemini never assembles art. Note furniture/vault-door shows 7 decorative gem insets on the door itself; the nine Relic slots (two glowing, seven in silhouette, Ch6) are story/UI state, not this sprite's insets",
+   "render": false,
+   "reference": "reference/furniture/wall-gears-reference.png"
+  },
+  {
+   "id": "furniture/workbench",
+   "file": "pixel-sprites/furniture/workbench.png",
+   "category": "furniture",
+   "size": [
+    474,
+    382
+   ],
+   "transparent": true,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER: Muse production premade furniture/fixtures; already inside finished panels/locations. Gemini never assembles art. Note furniture/vault-door shows 7 decorative gem insets on the door itself; the nine Relic slots (two glowing, seven in silhouette, Ch6) are story/UI state, not this sprite's insets",
+   "render": false,
+   "reference": "reference/furniture/workbench-reference.png"
+  },
+  {
+   "id": "furniture/writing-desk",
+   "file": "pixel-sprites/furniture/writing-desk.png",
+   "category": "furniture",
+   "size": [
+    426,
+    390
+   ],
+   "transparent": true,
+   "placement": "REFERENCE-ONLY DO-NOT-RENDER: Muse production premade furniture/fixtures; already inside finished panels/locations. Gemini never assembles art. Note furniture/vault-door shows 7 decorative gem insets on the door itself; the nine Relic slots (two glowing, seven in silhouette, Ch6) are story/UI state, not this sprite's insets",
+   "render": false,
+   "reference": "reference/furniture/writing-desk-reference.png"
+  },
+  {
+   "id": "generators/astral-condenser",
+   "file": "pixel-sprites/generators/astral-condenser.png",
+   "category": "generators",
+   "size": [
+    400,
+    400
+   ],
+   "transparent": true,
+   "placement": "Foundry generator cards",
+   "render": true,
+   "reference": "reference/generators/astral-condenser-reference.png"
+  },
+  {
+   "id": "generators/celestial-crown",
+   "file": "pixel-sprites/generators/celestial-crown.png",
+   "category": "generators",
+   "size": [
+    400,
+    400
+   ],
+   "transparent": true,
+   "placement": "Foundry generator cards",
+   "render": true,
+   "reference": "reference/generators/celestial-crown-reference.png"
+  },
+  {
+   "id": "generators/chrono-dynamo",
+   "file": "pixel-sprites/generators/chrono-dynamo.png",
+   "category": "generators",
+   "size": [
+    400,
+    400
+   ],
+   "transparent": true,
+   "placement": "Foundry generator cards",
+   "render": true,
+   "reference": "reference/generators/chrono-dynamo-reference.png"
+  },
+  {
+   "id": "generators/flux-loom",
+   "file": "pixel-sprites/generators/flux-loom.png",
+   "category": "generators",
+   "size": [
+    400,
+    400
+   ],
+   "transparent": true,
+   "placement": "Foundry generator cards",
+   "render": true,
+   "reference": "reference/generators/flux-loom-reference.png"
+  },
+  {
+   "id": "generators/nebula-harvester",
+   "file": "pixel-sprites/generators/nebula-harvester.png",
+   "category": "generators",
+   "size": [
+    400,
+    400
+   ],
+   "transparent": true,
+   "placement": "Foundry generator cards",
+   "render": true,
+   "reference": "reference/generators/nebula-harvester-reference.png"
+  },
+  {
+   "id": "generators/prism-turbine",
+   "file": "pixel-sprites/generators/prism-turbine.png",
+   "category": "generators",
+   "size": [
+    400,
+    400
+   ],
+   "transparent": true,
+   "placement": "Foundry generator cards",
+   "render": true,
+   "reference": "reference/generators/prism-turbine-reference.png"
+  },
+  {
+   "id": "generators/pulse-core",
+   "file": "pixel-sprites/generators/pulse-core.png",
+   "category": "generators",
+   "size": [
+    400,
+    400
+   ],
+   "transparent": true,
+   "placement": "Foundry generator cards",
+   "render": true,
+   "reference": "reference/generators/pulse-core-reference.png"
+  },
+  {
+   "id": "generators/quantum-forge",
+   "file": "pixel-sprites/generators/quantum-forge.png",
+   "category": "generators",
+   "size": [
+    400,
+    400
+   ],
+   "transparent": true,
+   "placement": "Foundry generator cards",
+   "render": true,
+   "reference": "reference/generators/quantum-forge-reference.png"
+  },
+  {
+   "id": "generators/singularity-array",
+   "file": "pixel-sprites/generators/singularity-array.png",
+   "category": "generators",
+   "size": [
+    400,
+    400
+   ],
+   "transparent": true,
+   "placement": "Foundry generator cards",
+   "render": true,
+   "reference": "reference/generators/singularity-array-reference.png"
+  },
+  {
+   "id": "icons/astral-shards",
+   "file": "pixel-sprites/icons/astral-shards.png",
+   "category": "icons",
+   "size": [
+    400,
+    400
+   ],
+   "transparent": true,
+   "placement": "HUD readouts / Fever bar (icon + value + unit)",
+   "render": true,
+   "reference": "reference/icons/astral-shards-reference.png"
+  },
+  {
+   "id": "icons/fever-gauge",
+   "file": "pixel-sprites/icons/fever-gauge.png",
+   "category": "icons",
+   "size": [
+    400,
+    400
+   ],
+   "transparent": true,
+   "placement": "HUD readouts / Fever bar (icon + value + unit)",
+   "render": true,
+   "reference": "reference/icons/fever-gauge-reference.png"
+  },
+  {
+   "id": "icons/prism-gems",
+   "file": "pixel-sprites/icons/prism-gems.png",
+   "category": "icons",
+   "size": [
+    400,
+    400
+   ],
+   "transparent": true,
+   "placement": "HUD readouts / Fever bar (icon + value + unit)",
+   "render": true,
+   "reference": "reference/icons/prism-gems-reference.png"
+  },
+  {
+   "id": "icons/sparks",
+   "file": "pixel-sprites/icons/sparks.png",
+   "category": "icons",
+   "size": [
+    400,
+    400
+   ],
+   "transparent": true,
+   "placement": "HUD readouts / Fever bar (icon + value + unit)",
+   "render": true,
+   "reference": "reference/icons/sparks-reference.png"
+  },
+  {
+   "id": "icons/surge-orb",
+   "file": "pixel-sprites/icons/surge-orb.png",
+   "category": "icons",
+   "size": [
+    400,
+    400
+   ],
+   "transparent": true,
+   "placement": "HUD readouts / Fever bar (icon + value + unit)",
+   "render": true,
+   "reference": "reference/icons/surge-orb-reference.png"
+  },
+  {
+   "id": "location/antimatter-chamber",
+   "file": "pixel-sprites/locations/antimatter-chamber.png",
+   "category": "location",
+   "size": [
+    1020,
+    574
+   ],
+   "transparent": false,
+   "placement": "Story/chapter location header plate only; never a gameplay background behind UI",
+   "render": true,
+   "reference": "reference/locations/antimatter-chamber-reference.png"
+  },
+  {
+   "id": "location/armory-spiral",
+   "file": "pixel-sprites/locations/armory-spiral.png",
+   "category": "location",
+   "size": [
+    1020,
+    574
+   ],
+   "transparent": false,
+   "placement": "Story/chapter location header plate only; never a gameplay background behind UI",
+   "render": true,
+   "reference": "location/armory-spiral"
+  },
+  {
+   "id": "location/bakery-exterior-street",
+   "file": "pixel-sprites/locations/bakery-exterior-street.png",
+   "category": "location",
+   "size": [
+    1021,
+    574
+   ],
+   "transparent": false,
+   "placement": "Story/chapter location header plate only; never a gameplay background behind UI",
+   "render": true,
+   "reference": "reference/locations/bakery-exterior-street-reference.png"
+  },
+  {
+   "id": "location/bakery-interior",
+   "file": "pixel-sprites/locations/bakery-interior.png",
+   "category": "location",
+   "size": [
+    1020,
+    574
+   ],
+   "transparent": false,
+   "placement": "Story/chapter location header plate only; never a gameplay background behind UI",
+   "render": true,
+   "reference": "reference/locations/bakery-interior-reference.png"
+  },
+  {
+   "id": "location/bunker-approach",
+   "file": "pixel-sprites/locations/bunker-approach.png",
+   "category": "location",
+   "size": [
+    1020,
+    571
+   ],
+   "transparent": false,
+   "placement": "Story/chapter location header plate only; never a gameplay background behind UI",
+   "render": true,
+   "reference": "reference/locations/bunker-approach-reference.png"
+  },
+  {
+   "id": "location/canyon-mine",
+   "file": "pixel-sprites/locations/canyon-mine.png",
+   "category": "location",
+   "size": [
+    1020,
+    574
+   ],
+   "transparent": false,
+   "placement": "Story/chapter location header plate only; never a gameplay background behind UI",
+   "render": true,
+   "reference": "reference/locations/canyon-mine-reference.png"
+  },
+  {
+   "id": "location/catwalk",
+   "file": "pixel-sprites/locations/catwalk.png",
+   "category": "location",
+   "size": [
+    1020,
+    574
+   ],
+   "transparent": false,
+   "placement": "Story/chapter location header plate only; never a gameplay background behind UI",
+   "render": true,
+   "reference": "location/catwalk"
+  },
+  {
+   "id": "location/childhood-home-exterior",
+   "file": "pixel-sprites/locations/childhood-home-exterior.png",
+   "category": "location",
+   "size": [
+    1020,
+    574
+   ],
+   "transparent": false,
+   "placement": "Story/chapter location header plate only; never a gameplay background behind UI",
+   "render": true,
+   "reference": "reference/locations/childhood-home-exterior-reference.png"
+  },
+  {
+   "id": "location/council-chamber",
+   "file": "pixel-sprites/locations/council-chamber.png",
+   "category": "location",
+   "size": [
+    1013,
+    570
+   ],
+   "transparent": false,
+   "placement": "Story/chapter location header plate only; never a gameplay background behind UI",
+   "render": true,
+   "reference": "reference/locations/council-chamber-reference.png"
+  },
+  {
+   "id": "location/crown-sky-circle",
+   "file": "pixel-sprites/locations/crown-sky-circle.png",
+   "category": "location",
+   "size": [
+    1020,
+    574
+   ],
+   "transparent": false,
+   "placement": "Story/chapter location header plate only; never a gameplay background behind UI",
+   "render": true,
+   "reference": "reference/locations/crown-sky-circle-reference.png"
+  },
+  {
+   "id": "location/cryo-bay-interior",
+   "file": "pixel-sprites/locations/cryo-bay-interior.png",
+   "category": "location",
+   "size": [
+    1011,
+    558
+   ],
+   "transparent": false,
+   "placement": "Story/chapter location header plate only; never a gameplay background behind UI",
+   "render": true,
+   "reference": "reference/locations/cryo-bay-interior-reference.png"
+  },
+  {
+   "id": "location/dispatch-room",
+   "file": "pixel-sprites/locations/dispatch-room.png",
+   "category": "location",
+   "size": [
+    1020,
+    574
+   ],
+   "transparent": false,
+   "placement": "Story/chapter location header plate only; never a gameplay background behind UI",
+   "render": true,
+   "reference": "reference/locations/dispatch-room-reference.png"
+  },
+  {
+   "id": "location/foundry-spire-ash-valley",
+   "file": "pixel-sprites/locations/foundry-spire-ash-valley.png",
+   "category": "location",
+   "size": [
+    1017,
+    576
+   ],
+   "transparent": false,
+   "placement": "Story/chapter location header plate only; never a gameplay background behind UI",
+   "render": true,
+   "reference": "reference/locations/foundry-spire-ash-valley-reference.png"
+  },
+  {
+   "id": "location/foundry-spire-blue-valley",
+   "file": "pixel-sprites/locations/foundry-spire-blue-valley.png",
+   "category": "location",
+   "size": [
+    1020,
+    574
+   ],
+   "transparent": false,
+   "placement": "Story/chapter location header plate only; never a gameplay background behind UI",
+   "render": true,
+   "reference": "reference/locations/foundry-spire-blue-valley-reference.png"
+  },
+  {
+   "id": "location/foundry-spire-lit-valley",
+   "file": "pixel-sprites/locations/foundry-spire-lit-valley.png",
+   "category": "location",
+   "size": [
+    1024,
+    576
+   ],
+   "transparent": false,
+   "placement": "Story/chapter location header plate only; never a gameplay background behind UI",
+   "render": true,
+   "reference": "reference/locations/foundry-spire-lit-valley-reference.png"
+  },
+  {
+   "id": "location/future-spire-vision",
+   "file": "pixel-sprites/locations/future-spire-vision.png",
+   "category": "location",
+   "size": [
+    1020,
+    574
+   ],
+   "transparent": false,
+   "placement": "Story/chapter location header plate only; never a gameplay background behind UI",
+   "render": true,
+   "reference": "reference/locations/future-spire-vision-reference.png"
+  },
+  {
+   "id": "location/gauge-room",
+   "file": "pixel-sprites/locations/gauge-room.png",
+   "category": "location",
+   "size": [
+    1020,
+    574
+   ],
+   "transparent": false,
+   "placement": "Story/chapter location header plate only; never a gameplay background behind UI",
+   "render": true,
+   "reference": "reference/locations/gauge-room-reference.png"
+  },
+  {
+   "id": "location/generator-hall",
+   "file": "pixel-sprites/locations/generator-hall.png",
+   "category": "location",
+   "size": [
+    1020,
+    574
+   ],
+   "transparent": false,
+   "placement": "Story/chapter location header plate only; never a gameplay background behind UI",
+   "render": true,
+   "reference": "reference/locations/generator-hall-reference.png"
+  },
+  {
+   "id": "location/greenhouse-garden",
+   "file": "pixel-sprites/locations/greenhouse-garden.png",
+   "category": "location",
+   "size": [
+    1021,
+    571
+   ],
+   "transparent": false,
+   "placement": "Story/chapter location header plate only; never a gameplay background behind UI",
+   "render": true,
+   "reference": "reference/locations/greenhouse-garden-reference.png"
+  },
+  {
+   "id": "location/greenhouse-interior",
+   "file": "pixel-sprites/locations/greenhouse-interior.png",
+   "category": "location",
+   "size": [
+    1020,
+    574
+   ],
+   "transparent": false,
+   "placement": "Story/chapter location header plate only; never a gameplay background behind UI",
+   "render": true,
+   "reference": "reference/locations/greenhouse-interior-reference.png"
+  },
+  {
+   "id": "location/historical-controls",
+   "file": "pixel-sprites/locations/historical-controls.png",
+   "category": "location",
+   "size": [
+    1020,
+    574
+   ],
+   "transparent": false,
+   "placement": "Story/chapter location header plate only; never a gameplay background behind UI",
+   "render": true,
+   "reference": "reference/locations/historical-controls-reference.png"
+  },
+  {
+   "id": "location/historical-workshop-kitchen",
+   "file": "pixel-sprites/locations/historical-workshop-kitchen.png",
+   "category": "location",
+   "size": [
+    1020,
+    574
+   ],
+   "transparent": false,
+   "placement": "Story/chapter location header plate only; never a gameplay background behind UI",
+   "render": true,
+   "reference": "reference/locations/historical-workshop-kitchen-reference.png"
+  },
+  {
+   "id": "location/kitchen-evening-room",
+   "file": "pixel-sprites/locations/kitchen-evening-room.png",
+   "category": "location",
+   "size": [
+    1020,
+    574
+   ],
+   "transparent": false,
+   "placement": "Story/chapter location header plate only; never a gameplay background behind UI",
+   "render": true,
+   "reference": "reference/locations/kitchen-evening-room-reference.png"
+  },
+  {
+   "id": "location/observatory-underside",
+   "file": "pixel-sprites/locations/observatory-underside.png",
+   "category": "location",
+   "size": [
+    1020,
+    574
+   ],
+   "transparent": false,
+   "placement": "Story/chapter location header plate only; never a gameplay background behind UI",
+   "render": true,
+   "reference": "reference/locations/observatory-underside-reference.png"
+  },
+  {
+   "id": "location/painted-stars-room",
+   "file": "pixel-sprites/locations/painted-stars-room.png",
+   "category": "location",
+   "size": [
+    1028,
+    570
+   ],
+   "transparent": false,
+   "placement": "Story/chapter location header plate only; never a gameplay background behind UI",
+   "render": true,
+   "reference": "reference/locations/painted-stars-room-reference.png"
+  },
+  {
+   "id": "location/reactor-hall",
+   "file": "pixel-sprites/locations/reactor-hall.png",
+   "category": "location",
+   "size": [
+    1011,
+    587
+   ],
+   "transparent": false,
+   "placement": "Story/chapter location header plate only; never a gameplay background behind UI",
+   "render": true,
+   "reference": "reference/locations/reactor-hall-reference.png"
+  },
+  {
+   "id": "location/research-archive",
+   "file": "pixel-sprites/locations/research-archive.png",
+   "category": "location",
+   "size": [
+    1020,
+    574
+   ],
+   "transparent": false,
+   "placement": "Story/chapter location header plate only; never a gameplay background behind UI",
+   "render": true,
+   "reference": "reference/locations/research-archive-reference.png"
+  },
+  {
+   "id": "location/roof-arch",
+   "file": "pixel-sprites/locations/roof-arch.png",
+   "category": "location",
+   "size": [
+    1030,
+    587
+   ],
+   "transparent": false,
+   "placement": "Story/chapter location header plate only; never a gameplay background behind UI",
+   "render": true,
+   "reference": "reference/locations/roof-arch-reference.png"
+  },
+  {
+   "id": "location/sister-towers-valley",
+   "file": "pixel-sprites/locations/sister-towers-valley.png",
+   "category": "location",
+   "size": [
+    1017,
+    569
+   ],
+   "transparent": false,
+   "placement": "Story/chapter location header plate only; never a gameplay background behind UI",
+   "render": true,
+   "reference": "reference/locations/sister-towers-valley-reference.png"
+  },
+  {
+   "id": "location/stardust-sky",
+   "file": "pixel-sprites/locations/stardust-sky.png",
+   "category": "location",
+   "size": [
+    1020,
+    574
+   ],
+   "transparent": false,
+   "placement": "Story/chapter location header plate only; never a gameplay background behind UI",
+   "render": true,
+   "reference": "reference/locations/stardust-sky-reference.png"
+  },
+  {
+   "id": "location/tower-4-interior",
+   "file": "pixel-sprites/locations/tower-4-interior.png",
+   "category": "location",
+   "size": [
+    1020,
+    574
+   ],
+   "transparent": false,
+   "placement": "Story/chapter location header plate only; never a gameplay background behind UI",
+   "render": true,
+   "reference": "reference/locations/tower-4-interior-reference.png"
+  },
+  {
+   "id": "location/tower-4-signal-yard",
+   "file": "pixel-sprites/locations/tower-4-signal-yard.png",
+   "category": "location",
+   "size": [
+    1024,
+    569
+   ],
+   "transparent": false,
+   "placement": "Story/chapter location header plate only; never a gameplay background behind UI",
+   "render": true,
+   "reference": "reference/locations/tower-4-signal-yard-reference.png"
+  },
+  {
+   "id": "location/valley-house-ash-garden",
+   "file": "pixel-sprites/locations/valley-house-ash-garden.png",
+   "category": "location",
+   "size": [
+    1028,
+    575
+   ],
+   "transparent": false,
+   "placement": "Story/chapter location header plate only; never a gameplay background behind UI",
+   "render": true,
+   "reference": "reference/locations/valley-house-ash-garden-reference.png"
+  },
+  {
+   "id": "location/valley-house-lit-garden",
+   "file": "pixel-sprites/locations/valley-house-lit-garden.png",
+   "category": "location",
+   "size": [
+    1013,
+    575
+   ],
+   "transparent": false,
+   "placement": "Story/chapter location header plate only; never a gameplay background behind UI",
+   "render": true,
+   "reference": "reference/locations/valley-house-lit-garden-reference.png"
+  },
+  {
+   "id": "location/valley-village-street",
+   "file": "pixel-sprites/locations/valley-village-street.png",
+   "category": "location",
+   "size": [
+    1020,
+    574
+   ],
+   "transparent": false,
+   "placement": "Story/chapter location header plate only; never a gameplay background behind UI",
+   "render": true,
+   "reference": "reference/locations/valley-village-street-reference.png"
+  },
+  {
+   "id": "location/vault-antechamber",
+   "file": "pixel-sprites/locations/vault-antechamber.png",
+   "category": "location",
+   "size": [
+    1020,
+    574
+   ],
+   "transparent": false,
+   "placement": "Story/chapter location header plate only; never a gameplay background behind UI",
+   "render": true,
+   "reference": "location/vault-antechamber"
+  },
+  {
+   "id": "location/vault-interior",
+   "file": "pixel-sprites/locations/vault-interior.png",
+   "category": "location",
+   "size": [
+    1020,
+    574
+   ],
+   "transparent": false,
+   "placement": "Story/chapter location header plate only; never a gameplay background behind UI",
+   "render": true,
+   "reference": "reference/locations/vault-interior-reference.png"
+  },
+  {
+   "id": "location/vent-room",
+   "file": "pixel-sprites/locations/vent-room.png",
+   "category": "location",
+   "size": [
+    1020,
+    574
+   ],
+   "transparent": false,
+   "placement": "Story/chapter location header plate only; never a gameplay background behind UI",
+   "render": true,
+   "reference": "location/vent-room"
+  },
+  {
+   "id": "location/vex-cryo-quarters",
+   "file": "pixel-sprites/locations/vex-cryo-quarters.png",
+   "category": "location",
+   "size": [
+    1020,
+    574
+   ],
+   "transparent": false,
+   "placement": "Story/chapter location header plate only; never a gameplay background behind UI",
+   "render": true,
+   "reference": "reference/locations/vex-cryo-quarters-reference.png"
+  },
+  {
+   "id": "location/workshop-interior",
+   "file": "pixel-sprites/locations/workshop-interior.png",
+   "category": "location",
+   "size": [
+    1030,
+    558
+   ],
+   "transparent": false,
+   "placement": "Story/chapter location header plate only; never a gameplay background behind UI",
+   "render": true,
+   "reference": "reference/locations/workshop-interior-reference.png"
+  },
+  {
+   "id": "panel/panel-ch01-first-spark",
+   "file": "panels-layered/panel-ch01-first-spark.png",
+   "category": "panel",
+   "size": [
+    1080,
+    1440
+   ],
+   "transparent": false,
+   "placement": "Story panel screen / Story Archive: finished flattened image at its chapter reveal beat (layered-panels.json), 1080x1440 3:4",
+   "render": true,
+   "reference": "backgrounds/reactor-hall-shell"
+  },
+  {
+   "id": "panel/panel-ch02-bakery-window",
+   "file": "panels-layered/panel-ch02-bakery-window.png",
+   "category": "panel",
+   "size": [
+    1080,
+    1440
+   ],
+   "transparent": false,
+   "placement": "Story panel screen / Story Archive: finished flattened image at its chapter reveal beat (layered-panels.json), 1080x1440 3:4",
+   "render": true,
+   "reference": "backgrounds/dispatch-room-shell"
+  },
+  {
+   "id": "panel/panel-ch03-heartbeat",
+   "file": "panels-layered/panel-ch03-heartbeat.png",
+   "category": "panel",
+   "size": [
+    1080,
+    1440
+   ],
+   "transparent": false,
+   "placement": "Story panel screen / Story Archive: finished flattened image at its chapter reveal beat (layered-panels.json), 1080x1440 3:4",
+   "render": true,
+   "reference": "backgrounds/reactor-hall-shell"
+  },
+  {
+   "id": "panel/panel-ch04-management",
+   "file": "panels-layered/panel-ch04-management.png",
+   "category": "panel",
+   "size": [
+    1080,
+    1440
+   ],
+   "transparent": false,
+   "placement": "Story panel screen / Story Archive: finished flattened image at its chapter reveal beat (layered-panels.json), 1080x1440 3:4",
+   "render": true,
+   "reference": "backgrounds/reactor-hall-shell"
+  },
+  {
+   "id": "panel/panel-ch05-copper-fever",
+   "file": "panels-layered/panel-ch05-copper-fever.png",
+   "category": "panel",
+   "size": [
+    1080,
+    1440
+   ],
+   "transparent": false,
+   "placement": "Story panel screen / Story Archive: finished flattened image at its chapter reveal beat (layered-panels.json), 1080x1440 3:4",
+   "render": true,
+   "reference": "backgrounds/generator-hall-shell"
+  },
+  {
+   "id": "panel/panel-ch06-vault-door",
+   "file": "panels-layered/panel-ch06-vault-door.png",
+   "category": "panel",
+   "size": [
+    1080,
+    1440
+   ],
+   "transparent": false,
+   "placement": "Story panel screen / Story Archive: finished flattened image at its chapter reveal beat (layered-panels.json), 1080x1440 3:4",
+   "render": true,
+   "reference": "backgrounds/vault-antechamber-shell"
+  },
+  {
+   "id": "panel/panel-ch07-lime-light",
+   "file": "panels-layered/panel-ch07-lime-light.png",
+   "category": "panel",
+   "size": [
+    1080,
+    1440
+   ],
+   "transparent": false,
+   "placement": "Story panel screen / Story Archive: finished flattened image at its chapter reveal beat (layered-panels.json), 1080x1440 3:4",
+   "render": true,
+   "reference": "backgrounds/vent-room-shell"
+  },
+  {
+   "id": "panel/panel-ch08-do-not-lick",
+   "file": "panels-layered/panel-ch08-do-not-lick.png",
+   "category": "panel",
+   "size": [
+    1080,
+    1440
+   ],
+   "transparent": false,
+   "placement": "Story panel screen / Story Archive: finished flattened image at its chapter reveal beat (layered-panels.json), 1080x1440 3:4",
+   "render": true,
+   "reference": "backgrounds/vent-room-shell"
+  },
+  {
+   "id": "panel/panel-ch09-cassette",
+   "file": "panels-layered/panel-ch09-cassette.png",
+   "category": "panel",
+   "size": [
+    1080,
+    1440
+   ],
+   "transparent": false,
+   "placement": "Story panel screen / Story Archive: finished flattened image at its chapter reveal beat (layered-panels.json), 1080x1440 3:4",
+   "render": true,
+   "reference": "backgrounds/workshop-interior-shell"
+  },
+  {
+   "id": "panel/panel-ch09b-twenty-shells",
+   "file": "panels-layered/panel-ch09b-twenty-shells.png",
+   "category": "panel",
+   "size": [
+    1080,
+    1440
+   ],
+   "transparent": false,
+   "placement": "Story panel screen / Story Archive: finished flattened image at its chapter reveal beat (layered-panels.json), 1080x1440 3:4",
+   "render": true,
+   "reference": "backgrounds/historical-workshop-kitchen-shell"
+  },
+  {
+   "id": "panel/panel-ch10-postcards",
+   "file": "panels-layered/panel-ch10-postcards.png",
+   "category": "panel",
+   "size": [
+    1080,
+    1440
+   ],
+   "transparent": false,
+   "placement": "Story panel screen / Story Archive: finished flattened image at its chapter reveal beat (layered-panels.json), 1080x1440 3:4",
+   "render": true,
+   "reference": "backgrounds/dispatch-room-shell"
+  },
+  {
+   "id": "panel/panel-ch11-unsigned-contract",
+   "file": "panels-layered/panel-ch11-unsigned-contract.png",
+   "category": "panel",
+   "size": [
+    1080,
+    1440
+   ],
+   "transparent": false,
+   "placement": "Story panel screen / Story Archive: finished flattened image at its chapter reveal beat (layered-panels.json), 1080x1440 3:4",
+   "render": true,
+   "reference": "backgrounds/armory-spiral-shell"
+  },
+  {
+   "id": "panel/panel-ch12-sister-signal",
+   "file": "panels-layered/panel-ch12-sister-signal.png",
+   "category": "panel",
+   "size": [
+    1080,
+    1440
+   ],
+   "transparent": false,
+   "placement": "Story panel screen / Story Archive: finished flattened image at its chapter reveal beat (layered-panels.json), 1080x1440 3:4",
+   "render": true,
+   "reference": "backgrounds/dispatch-room-shell"
+  },
+  {
+   "id": "panel/panel-ch12b-valley-starlight",
+   "file": "panels-layered/panel-ch12b-valley-starlight.png",
+   "category": "panel",
+   "size": [
+    1080,
+    1440
+   ],
+   "transparent": false,
+   "placement": "Story panel screen / Story Archive: finished flattened image at its chapter reveal beat (layered-panels.json), 1080x1440 3:4",
+   "render": true,
+   "reference": "backgrounds/valley-village-street-shell"
+  },
+  {
+   "id": "panel/panel-ch13-through-night",
+   "file": "panels-layered/panel-ch13-through-night.png",
+   "category": "panel",
+   "size": [
+    1080,
+    1440
+   ],
+   "transparent": false,
+   "placement": "Story panel screen / Story Archive: finished flattened image at its chapter reveal beat (layered-panels.json), 1080x1440 3:4",
+   "render": true,
+   "reference": "backgrounds/workshop-interior-shell"
+  },
+  {
+   "id": "panel/panel-ch14-night-shift",
+   "file": "panels-layered/panel-ch14-night-shift.png",
+   "category": "panel",
+   "size": [
+    1080,
+    1440
+   ],
+   "transparent": false,
+   "placement": "Story panel screen / Story Archive: finished flattened image at its chapter reveal beat (layered-panels.json), 1080x1440 3:4",
+   "render": true,
+   "reference": "backgrounds/workshop-interior-shell"
+  },
+  {
+   "id": "panel/panel-ch15-roof-shutter",
+   "file": "panels-layered/panel-ch15-roof-shutter.png",
+   "category": "panel",
+   "size": [
+    1080,
+    1440
+   ],
+   "transparent": false,
+   "placement": "Story panel screen / Story Archive: finished flattened image at its chapter reveal beat (layered-panels.json), 1080x1440 3:4",
+   "render": true,
+   "reference": "backgrounds/observatory-underside-shell"
+  },
+  {
+   "id": "panel/panel-ch16-one-star",
+   "file": "panels-layered/panel-ch16-one-star.png",
+   "category": "panel",
+   "size": [
+    1080,
+    1440
+   ],
+   "transparent": false,
+   "placement": "Story panel screen / Story Archive: finished flattened image at its chapter reveal beat (layered-panels.json), 1080x1440 3:4",
+   "render": true,
+   "reference": "backgrounds/roof-arch-shell"
+  },
+  {
+   "id": "panel/panel-ch17-the-arch",
+   "file": "panels-layered/panel-ch17-the-arch.png",
+   "category": "panel",
+   "size": [
+    1080,
+    1440
+   ],
+   "transparent": false,
+   "placement": "Story panel screen / Story Archive: finished flattened image at its chapter reveal beat (layered-panels.json), 1080x1440 3:4",
+   "render": true,
+   "reference": "backgrounds/roof-arch-shell"
+  },
+  {
+   "id": "panel/panel-ch18-doorbell",
+   "file": "panels-layered/panel-ch18-doorbell.png",
+   "category": "panel",
+   "size": [
+    1080,
+    1440
+   ],
+   "transparent": false,
+   "placement": "Story panel screen / Story Archive: finished flattened image at its chapter reveal beat (layered-panels.json), 1080x1440 3:4",
+   "render": true,
+   "reference": "backgrounds/roof-arch-shell"
+  },
+  {
+   "id": "panel/panel-ch19-intercom",
+   "file": "panels-layered/panel-ch19-intercom.png",
+   "category": "panel",
+   "size": [
+    1080,
+    1440
+   ],
+   "transparent": false,
+   "placement": "Story panel screen / Story Archive: finished flattened image at its chapter reveal beat (layered-panels.json), 1080x1440 3:4",
+   "render": true,
+   "reference": "backgrounds/cryo-bay-interior-shell"
+  },
+  {
+   "id": "panel/panel-ch19b-council-flashback",
+   "file": "panels-layered/panel-ch19b-council-flashback.png",
+   "category": "panel",
+   "size": [
+    1080,
+    1440
+   ],
+   "transparent": false,
+   "placement": "Story panel screen / Story Archive: finished flattened image at its chapter reveal beat (layered-panels.json), 1080x1440 3:4",
+   "render": true,
+   "reference": "backgrounds/council-chamber-shell"
+  },
+  {
+   "id": "panel/panel-ch20-cactus-seniority",
+   "file": "panels-layered/panel-ch20-cactus-seniority.png",
+   "category": "panel",
+   "size": [
+    1080,
+    1440
+   ],
+   "transparent": false,
+   "placement": "Story panel screen / Story Archive: finished flattened image at its chapter reveal beat (layered-panels.json), 1080x1440 3:4",
+   "render": true,
+   "reference": "backgrounds/cryo-bay-interior-shell"
+  },
+  {
+   "id": "panel/panel-ch21-bending-gravity",
+   "file": "panels-layered/panel-ch21-bending-gravity.png",
+   "category": "panel",
+   "size": [
+    1080,
+    1440
+   ],
+   "transparent": false,
+   "placement": "Story panel screen / Story Archive: finished flattened image at its chapter reveal beat (layered-panels.json), 1080x1440 3:4",
+   "render": true,
+   "reference": "backgrounds/workshop-interior-shell"
+  },
+  {
+   "id": "panel/panel-ch22-council-memo",
+   "file": "panels-layered/panel-ch22-council-memo.png",
+   "category": "panel",
+   "size": [
+    1080,
+    1440
+   ],
+   "transparent": false,
+   "placement": "Story panel screen / Story Archive: finished flattened image at its chapter reveal beat (layered-panels.json), 1080x1440 3:4",
+   "render": true,
+   "reference": "backgrounds/workshop-interior-shell"
+  },
+  {
+   "id": "panel/panel-ch23-lightning",
+   "file": "panels-layered/panel-ch23-lightning.png",
+   "category": "panel",
+   "size": [
+    1080,
+    1440
+   ],
+   "transparent": false,
+   "placement": "Story panel screen / Story Archive: finished flattened image at its chapter reveal beat (layered-panels.json), 1080x1440 3:4",
+   "render": true,
+   "reference": "backgrounds/roof-arch-shell"
+  },
+  {
+   "id": "panel/panel-ch24-rule-one",
+   "file": "panels-layered/panel-ch24-rule-one.png",
+   "category": "panel",
+   "size": [
+    1080,
+    1440
+   ],
+   "transparent": false,
+   "placement": "Story panel screen / Story Archive: finished flattened image at its chapter reveal beat (layered-panels.json), 1080x1440 3:4",
+   "render": true,
+   "reference": "backgrounds/vault-interior-shell"
+  },
+  {
+   "id": "panel/panel-ch25-distant-signals",
+   "file": "panels-layered/panel-ch25-distant-signals.png",
+   "category": "panel",
+   "size": [
+    1080,
+    1440
+   ],
+   "transparent": false,
+   "placement": "Story panel screen / Story Archive: finished flattened image at its chapter reveal beat (layered-panels.json), 1080x1440 3:4",
+   "render": true,
+   "reference": "backgrounds/sister-towers-valley-shell"
+  },
+  {
+   "id": "panel/panel-ch26-invoice",
+   "file": "panels-layered/panel-ch26-invoice.png",
+   "category": "panel",
+   "size": [
+    1080,
+    1440
+   ],
+   "transparent": false,
+   "placement": "Story panel screen / Story Archive: finished flattened image at its chapter reveal beat (layered-panels.json), 1080x1440 3:4",
+   "render": true,
+   "reference": "backgrounds/dispatch-room-shell"
+  },
+  {
+   "id": "panel/panel-ch27-blue-hole",
+   "file": "panels-layered/panel-ch27-blue-hole.png",
+   "category": "panel",
+   "size": [
+    1080,
+    1440
+   ],
+   "transparent": false,
+   "placement": "Story panel screen / Story Archive: finished flattened image at its chapter reveal beat (layered-panels.json), 1080x1440 3:4",
+   "render": true,
+   "reference": "backgrounds/foundry-spire-blue-valley-shell"
+  },
+  {
+   "id": "panel/panel-ch28-cryo-seal",
+   "file": "panels-layered/panel-ch28-cryo-seal.png",
+   "category": "panel",
+   "size": [
+    1080,
+    1440
+   ],
+   "transparent": false,
+   "placement": "Story panel screen / Story Archive: finished flattened image at its chapter reveal beat (layered-panels.json), 1080x1440 3:4",
+   "render": true,
+   "reference": "backgrounds/cryo-bay-interior-shell"
+  },
+  {
+   "id": "panel/panel-ch29-vex-joins",
+   "file": "panels-layered/panel-ch29-vex-joins.png",
+   "category": "panel",
+   "size": [
+    1080,
+    1440
+   ],
+   "transparent": false,
+   "placement": "Story panel screen / Story Archive: finished flattened image at its chapter reveal beat (layered-panels.json), 1080x1440 3:4",
+   "render": true,
+   "reference": "backgrounds/cryo-bay-interior-shell"
+  },
+  {
+   "id": "panel/panel-ch29b-blueprint",
+   "file": "panels-layered/panel-ch29b-blueprint.png",
+   "category": "panel",
+   "size": [
+    1080,
+    1440
+   ],
+   "transparent": false,
+   "placement": "Story panel screen / Story Archive: finished flattened image at its chapter reveal beat (layered-panels.json), 1080x1440 3:4",
+   "render": true,
+   "reference": "backgrounds/workshop-interior-shell"
+  },
+  {
+   "id": "panel/panel-ch30-slipper-tour",
+   "file": "panels-layered/panel-ch30-slipper-tour.png",
+   "category": "panel",
+   "size": [
+    1080,
+    1440
+   ],
+   "transparent": false,
+   "placement": "Story panel screen / Story Archive: finished flattened image at its chapter reveal beat (layered-panels.json), 1080x1440 3:4",
+   "render": true,
+   "reference": "backgrounds/vault-interior-shell"
+  },
+  {
+   "id": "panel/panel-ch31-stardust-tides",
+   "file": "panels-layered/panel-ch31-stardust-tides.png",
+   "category": "panel",
+   "size": [
+    1080,
+    1440
+   ],
+   "transparent": false,
+   "placement": "Story panel screen / Story Archive: finished flattened image at its chapter reveal beat (layered-panels.json), 1080x1440 3:4",
+   "render": true,
+   "reference": "backgrounds/reactor-hall-shell"
+  },
+  {
+   "id": "panel/panel-ch32-metronome",
+   "file": "panels-layered/panel-ch32-metronome.png",
+   "category": "panel",
+   "size": [
+    1080,
+    1440
+   ],
+   "transparent": false,
+   "placement": "Story panel screen / Story Archive: finished flattened image at its chapter reveal beat (layered-panels.json), 1080x1440 3:4",
+   "render": true,
+   "reference": "backgrounds/dispatch-room-shell"
+  },
+  {
+   "id": "panel/panel-ch33-soup-spoon",
+   "file": "panels-layered/panel-ch33-soup-spoon.png",
+   "category": "panel",
+   "size": [
+    1080,
+    1440
+   ],
+   "transparent": false,
+   "placement": "Story panel screen / Story Archive: finished flattened image at its chapter reveal beat (layered-panels.json), 1080x1440 3:4",
+   "render": true,
+   "reference": "backgrounds/workshop-interior-shell"
+  },
+  {
+   "id": "panel/panel-ch34-heart-slot",
+   "file": "panels-layered/panel-ch34-heart-slot.png",
+   "category": "panel",
+   "size": [
+    1080,
+    1440
+   ],
+   "transparent": false,
+   "placement": "Story panel screen / Story Archive: finished flattened image at its chapter reveal beat (layered-panels.json), 1080x1440 3:4",
+   "render": true,
+   "reference": "backgrounds/kitchen-evening-room-shell"
+  },
+  {
+   "id": "panel/panel-ch35-redline",
+   "file": "panels-layered/panel-ch35-redline.png",
+   "category": "panel",
+   "size": [
+    1080,
+    1440
+   ],
+   "transparent": false,
+   "placement": "Story panel screen / Story Archive: finished flattened image at its chapter reveal beat (layered-panels.json), 1080x1440 3:4",
+   "render": true,
+   "reference": "backgrounds/generator-hall-shell"
+  },
+  {
+   "id": "panel/panel-ch36-painted-star",
+   "file": "panels-layered/panel-ch36-painted-star.png",
+   "category": "panel",
+   "size": [
+    1080,
+    1440
+   ],
+   "transparent": false,
+   "placement": "Story panel screen / Story Archive: finished flattened image at its chapter reveal beat (layered-panels.json), 1080x1440 3:4",
+   "render": true,
+   "reference": "backgrounds/gauge-room-shell"
+  },
+  {
+   "id": "panel/panel-ch37-crown-stars",
+   "file": "panels-layered/panel-ch37-crown-stars.png",
+   "category": "panel",
+   "size": [
+    1080,
+    1440
+   ],
+   "transparent": false,
+   "placement": "Story panel screen / Story Archive: finished flattened image at its chapter reveal beat (layered-panels.json), 1080x1440 3:4",
+   "render": true,
+   "reference": "backgrounds/roof-arch-shell"
+  },
+  {
+   "id": "panel/panel-ch37b-apology-sent",
+   "file": "panels-layered/panel-ch37b-apology-sent.png",
+   "category": "panel",
+   "size": [
+    1080,
+    1440
+   ],
+   "transparent": false,
+   "placement": "Story panel screen / Story Archive: finished flattened image at its chapter reveal beat (layered-panels.json), 1080x1440 3:4",
+   "render": true,
+   "reference": "backgrounds/foundry-spire-lit-valley-shell"
+  },
+  {
+   "id": "panel/panel-ch38-apology",
+   "file": "panels-layered/panel-ch38-apology.png",
+   "category": "panel",
+   "size": [
+    1080,
+    1440
+   ],
+   "transparent": false,
+   "placement": "Story panel screen / Story Archive: finished flattened image at its chapter reveal beat (layered-panels.json), 1080x1440 3:4",
+   "render": true,
+   "reference": "backgrounds/catwalk-shell"
+  },
+  {
+   "id": "panel/panel-ch39-heart-slot-hatch",
+   "file": "panels-layered/panel-ch39-heart-slot-hatch.png",
+   "category": "panel",
+   "size": [
+    1080,
+    1440
+   ],
+   "transparent": false,
+   "placement": "Story panel screen / Story Archive: finished flattened image at its chapter reveal beat (layered-panels.json), 1080x1440 3:4",
+   "render": true,
+   "reference": "backgrounds/reactor-hall-shell"
+  },
+  {
+   "id": "panel/panel-ch39b-lever",
+   "file": "panels-layered/panel-ch39b-lever.png",
+   "category": "panel",
+   "size": [
+    1080,
+    1440
+   ],
+   "transparent": false,
+   "placement": "Story panel screen / Story Archive: finished flattened image at its chapter reveal beat (layered-panels.json), 1080x1440 3:4",
+   "render": true,
+   "reference": "backgrounds/historical-controls-shell"
+  },
+  {
+   "id": "panel/panel-ch40-sovereign",
+   "file": "panels-layered/panel-ch40-sovereign.png",
+   "category": "panel",
+   "size": [
+    1080,
+    1440
+   ],
+   "transparent": false,
+   "placement": "Story panel screen / Story Archive: finished flattened image at its chapter reveal beat (layered-panels.json), 1080x1440 3:4",
+   "render": true,
+   "reference": "backgrounds/crown-sky-circle-shell"
+  },
+  {
+   "id": "panel/panel-ch40b-knock-back",
+   "file": "panels-layered/panel-ch40b-knock-back.png",
+   "category": "panel",
+   "size": [
+    1080,
+    1440
+   ],
+   "transparent": false,
+   "placement": "Story panel screen / Story Archive: finished flattened image at its chapter reveal beat (layered-panels.json), 1080x1440 3:4",
+   "render": true,
+   "reference": "backgrounds/reactor-hall-shell"
+  },
+  {
+   "id": "panel/panel-co01-painted-stars",
+   "file": "panels-layered/panel-co01-painted-stars.png",
+   "category": "panel",
+   "size": [
+    1080,
+    1440
+   ],
+   "transparent": false,
+   "placement": "Story panel screen / Story Archive: finished flattened image at its chapter reveal beat (layered-panels.json), 1080x1440 3:4",
+   "render": true,
+   "reference": "backgrounds/painted-stars-room-shell"
+  },
+  {
+   "id": "panel/panel-co02-knock",
+   "file": "panels-layered/panel-co02-knock.png",
+   "category": "panel",
+   "size": [
+    1080,
+    1440
+   ],
+   "transparent": false,
+   "placement": "Story panel screen / Story Archive: finished flattened image at its chapter reveal beat (layered-panels.json), 1080x1440 3:4",
+   "render": true,
+   "reference": "backgrounds/bunker-approach-shell"
+  },
+  {
+   "id": "poses/child-lyra-pointing",
+   "file": "pixel-sprites/poses/child-lyra-pointing.png",
+   "category": "poses",
+   "size": [
+    480,
+    626
+   ],
+   "transparent": true,
+   "placement": "Story/dialogue moment illustration beside dialogue text only; poses/echo-7-* are tutorial-guide only, never gameplay/idle scene decoration",
+   "render": true,
+   "reference": "reference/characters/child-lyra-reference.png"
+  },
+  {
+   "id": "poses/child-lyra-reaching",
+   "file": "pixel-sprites/poses/child-lyra-reaching.png",
+   "category": "poses",
+   "size": [
+    629,
+    855
+   ],
+   "transparent": true,
+   "placement": "Story/dialogue moment illustration beside dialogue text only; poses/echo-7-* are tutorial-guide only, never gameplay/idle scene decoration",
+   "render": true,
+   "reference": "reference/characters/child-lyra-reference.png"
+  },
+  {
+   "id": "poses/child-lyra-sitting",
+   "file": "pixel-sprites/poses/child-lyra-sitting.png",
+   "category": "poses",
+   "size": [
+    540,
+    752
+   ],
+   "transparent": true,
+   "placement": "Story/dialogue moment illustration beside dialogue text only; poses/echo-7-* are tutorial-guide only, never gameplay/idle scene decoration",
+   "render": true,
+   "reference": "reference/characters/child-lyra-reference.png"
+  },
+  {
+   "id": "poses/echo-7-alarmed-curled",
+   "file": "pixel-sprites/poses/echo-7-alarmed-curled.png",
+   "category": "poses",
+   "size": [
+    701,
+    818
+   ],
+   "transparent": true,
+   "placement": "Story/dialogue moment illustration beside dialogue text only; poses/echo-7-* are tutorial-guide only, never gameplay/idle scene decoration",
+   "render": true,
+   "reference": "reference/characters/echo-7-reference.png"
+  },
+  {
+   "id": "poses/echo-7-pointing",
+   "file": "pixel-sprites/poses/echo-7-pointing.png",
+   "category": "poses",
+   "size": [
+    664,
+    861
+   ],
+   "transparent": true,
+   "placement": "Story/dialogue moment illustration beside dialogue text only; poses/echo-7-* are tutorial-guide only, never gameplay/idle scene decoration",
+   "render": true,
+   "reference": "reference/characters/echo-7-reference.png"
+  },
+  {
+   "id": "poses/lyra-kneeling",
+   "file": "pixel-sprites/poses/lyra-kneeling.png",
+   "category": "poses",
+   "size": [
+    495,
+    792
+   ],
+   "transparent": true,
+   "placement": "Story/dialogue moment illustration beside dialogue text only; poses/echo-7-* are tutorial-guide only, never gameplay/idle scene decoration",
+   "render": true,
+   "reference": "reference/characters/lyra-reference.png"
+  },
+  {
+   "id": "poses/lyra-looking-up",
+   "file": "pixel-sprites/poses/lyra-looking-up.png",
+   "category": "poses",
+   "size": [
+    489,
+    939
+   ],
+   "transparent": true,
+   "placement": "Story/dialogue moment illustration beside dialogue text only; poses/echo-7-* are tutorial-guide only, never gameplay/idle scene decoration",
+   "render": true,
+   "reference": "reference/characters/lyra-reference.png"
+  },
+  {
+   "id": "poses/lyra-pointing",
+   "file": "pixel-sprites/poses/lyra-pointing.png",
+   "category": "poses",
+   "size": [
+    626,
+    953
+   ],
+   "transparent": true,
+   "placement": "Story/dialogue moment illustration beside dialogue text only; poses/echo-7-* are tutorial-guide only, never gameplay/idle scene decoration",
+   "render": true,
+   "reference": "reference/characters/lyra-reference.png"
+  },
+  {
+   "id": "poses/lyra-working",
+   "file": "pixel-sprites/poses/lyra-working.png",
+   "category": "poses",
+   "size": [
+    646,
+    843
+   ],
+   "transparent": true,
+   "placement": "Story/dialogue moment illustration beside dialogue text only; poses/echo-7-* are tutorial-guide only, never gameplay/idle scene decoration",
+   "render": true,
+   "reference": "reference/characters/lyra-reference.png"
+  },
+  {
+   "id": "poses/marta-hands-on-hips",
+   "file": "pixel-sprites/poses/marta-hands-on-hips.png",
+   "category": "poses",
+   "size": [
+    429,
+    868
+   ],
+   "transparent": true,
+   "placement": "Story/dialogue moment illustration beside dialogue text only; poses/echo-7-* are tutorial-guide only, never gameplay/idle scene decoration",
+   "render": true,
+   "reference": "reference/characters/marta-reference.png"
+  },
+  {
+   "id": "poses/marta-note-wave",
+   "file": "pixel-sprites/poses/marta-note-wave.png",
+   "category": "poses",
+   "size": [
+    669,
+    976
+   ],
+   "transparent": true,
+   "placement": "Story/dialogue moment illustration beside dialogue text only; poses/echo-7-* are tutorial-guide only, never gameplay/idle scene decoration",
+   "render": true,
+   "reference": "reference/characters/marta-reference.png"
+  },
+  {
+   "id": "poses/sister-tower-4-annoyed",
+   "file": "pixel-sprites/poses/sister-tower-4-annoyed.png",
+   "category": "poses",
+   "size": [
+    432,
+    1098
+   ],
+   "transparent": true,
+   "placement": "Story/dialogue moment illustration beside dialogue text only; poses/echo-7-* are tutorial-guide only, never gameplay/idle scene decoration",
+   "render": true,
+   "reference": "reference/characters/sister-tower-4-reference.png"
+  },
+  {
+   "id": "poses/sister-tower-4-smiling",
+   "file": "pixel-sprites/poses/sister-tower-4-smiling.png",
+   "category": "poses",
+   "size": [
+    482,
+    1113
+   ],
+   "transparent": true,
+   "placement": "Story/dialogue moment illustration beside dialogue text only; poses/echo-7-* are tutorial-guide only, never gameplay/idle scene decoration",
+   "render": true,
+   "reference": "reference/characters/sister-tower-4-reference.png"
+  },
+  {
+   "id": "poses/vex-cryo-frosted",
+   "file": "pixel-sprites/poses/vex-cryo-frosted.png",
+   "category": "poses",
+   "size": [
+    384,
+    981
+   ],
+   "transparent": true,
+   "placement": "Story/dialogue moment illustration beside dialogue text only; poses/echo-7-* are tutorial-guide only, never gameplay/idle scene decoration",
+   "render": true,
+   "reference": "reference/characters/vex-cryo-reference.png"
+  },
+  {
+   "id": "poses/vex-gesturing",
+   "file": "pixel-sprites/poses/vex-gesturing.png",
+   "category": "poses",
+   "size": [
+    788,
+    960
+   ],
+   "transparent": true,
+   "placement": "Story/dialogue moment illustration beside dialogue text only; poses/echo-7-* are tutorial-guide only, never gameplay/idle scene decoration",
+   "render": true,
+   "reference": "reference/characters/vex-in-person-reference.png"
+  },
+  {
+   "id": "poses/vex-spoon",
+   "file": "pixel-sprites/poses/vex-spoon.png",
+   "category": "poses",
+   "size": [
+    493,
+    962
+   ],
+   "transparent": true,
+   "placement": "Story/dialogue moment illustration beside dialogue text only; poses/echo-7-* are tutorial-guide only, never gameplay/idle scene decoration",
+   "render": true,
+   "reference": "reference/characters/vex-in-person-reference.png"
+  },
+  {
+   "id": "props/ascension-arch",
+   "file": "pixel-sprites/props/ascension-arch.png",
+   "category": "props",
+   "size": [
+    400,
+    400
+   ],
+   "transparent": true,
+   "placement": "Story/dialogue prop inset and Story Archive",
+   "render": true,
+   "reference": "reference/props/ascension-arch-reference.png"
+  },
+  {
+   "id": "props/auto-forge-arm",
+   "file": "pixel-sprites/props/auto-forge-arm.png",
+   "category": "props",
+   "size": [
+    512,
+    512
+   ],
+   "transparent": true,
+   "placement": "Story/dialogue prop inset and Story Archive",
+   "render": true,
+   "reference": "reference/props/auto-forge-arm-reference.png"
+  },
+  {
+   "id": "props/contract",
+   "file": "pixel-sprites/props/contract.png",
+   "category": "props",
+   "size": [
+    400,
+    400
+   ],
+   "transparent": true,
+   "placement": "Story/dialogue prop inset and Story Archive",
+   "render": true,
+   "reference": "reference/props/contract-reference.png"
+  },
+  {
+   "id": "props/crowbar",
+   "file": "pixel-sprites/props/crowbar.png",
+   "category": "props",
+   "size": [
+    400,
+    400
+   ],
+   "transparent": true,
+   "placement": "Story/dialogue prop inset and Story Archive",
+   "render": true,
+   "reference": "reference/props/crowbar-reference.png"
+  },
+  {
+   "id": "props/crown-circle",
+   "file": "pixel-sprites/props/crown-circle.png",
+   "category": "props",
+   "size": [
+    400,
+    400
+   ],
+   "transparent": true,
+   "placement": "Story/dialogue prop inset and Story Archive",
+   "render": true,
+   "reference": "reference/props/crown-circle-reference.png"
+  },
+  {
+   "id": "props/do-not-lick-note",
+   "file": "pixel-sprites/props/do-not-lick-note.png",
+   "category": "props",
+   "size": [
+    400,
+    400
+   ],
+   "transparent": true,
+   "placement": "Story/dialogue prop inset and Story Archive",
+   "render": true,
+   "reference": "reference/props/do-not-lick-note-reference.png"
+  },
+  {
+   "id": "props/expedition-drone",
+   "file": "pixel-sprites/props/expedition-drone.png",
+   "category": "props",
+   "size": [
+    512,
+    512
+   ],
+   "transparent": true,
+   "placement": "Story/dialogue prop inset and Story Archive",
+   "render": true,
+   "reference": "reference/props/expedition-drone-reference.png"
+  },
+  {
+   "id": "props/gem-vault",
+   "file": "pixel-sprites/props/gem-vault.png",
+   "category": "props",
+   "size": [
+    400,
+    400
+   ],
+   "transparent": true,
+   "placement": "Story/dialogue prop inset and Story Archive",
+   "render": true,
+   "reference": "reference/props/gem-vault-reference.png"
+  },
+  {
+   "id": "props/postcard",
+   "file": "pixel-sprites/props/postcard.png",
+   "category": "props",
+   "size": [
+    400,
+    400
+   ],
+   "transparent": true,
+   "placement": "Story/dialogue prop inset and Story Archive",
+   "render": true,
+   "reference": "reference/props/postcard-reference.png"
+  },
+  {
+   "id": "props/safety-manual",
+   "file": "pixel-sprites/props/safety-manual.png",
+   "category": "props",
+   "size": [
+    400,
+    400
+   ],
+   "transparent": true,
+   "placement": "Story/dialogue prop inset and Story Archive",
+   "render": true,
+   "reference": "reference/props/safety-manual-reference.png"
+  },
+  {
+   "id": "props/soup-pot",
+   "file": "pixel-sprites/props/soup-pot.png",
+   "category": "props",
+   "size": [
+    400,
+    400
+   ],
+   "transparent": true,
+   "placement": "Story/dialogue prop inset and Story Archive",
+   "render": true,
+   "reference": "reference/props/soup-pot-reference.png"
+  },
+  {
+   "id": "props/vex-cassette",
+   "file": "pixel-sprites/props/vex-cassette.png",
+   "category": "props",
+   "size": [
+    400,
+    400
+   ],
+   "transparent": true,
+   "placement": "Story/dialogue prop inset and Story Archive",
+   "render": true,
+   "reference": "reference/props/vex-cassette-reference.png"
+  },
+  {
+   "id": "tabs/ascend",
+   "file": "pixel-sprites/tabs/ascend.png",
+   "category": "tabs",
+   "size": [
+    400,
+    400
+   ],
+   "transparent": true,
+   "placement": "Bottom navigation icon (icon crop + HTML text label, never baked label text)",
+   "render": true,
+   "reference": "reference/tabs/ascend-reference.png"
+  },
+  {
+   "id": "tabs/foundry",
+   "file": "pixel-sprites/tabs/foundry.png",
+   "category": "tabs",
+   "size": [
+    400,
+    400
+   ],
+   "transparent": true,
+   "placement": "Bottom navigation icon (icon crop + HTML text label, never baked label text)",
+   "render": true,
+   "reference": "reference/tabs/foundry-reference.png"
+  },
+  {
+   "id": "tabs/locked",
+   "file": "pixel-sprites/tabs/locked.png",
+   "category": "tabs",
+   "size": [
+    512,
+    512
+   ],
+   "transparent": true,
+   "placement": "Locked tab button icon (full-color source); render greyed state tabs/locked-greyed on locked tab buttons only",
+   "reference": "tabs/locked",
+   "render": false
+  },
+  {
+   "id": "tabs/locked-greyed",
+   "file": "pixel-sprites/tabs/locked-greyed.png",
+   "category": "tabs",
+   "size": [
+    512,
+    512
+   ],
+   "transparent": true,
+   "placement": "Locked tab button: greyed lock icon only, no name/chapter on tab; tap toast Unlocks at Chapter N",
+   "reference": "tabs/locked-greyed",
+   "render": true
+  },
+  {
+   "id": "tabs/ops",
+   "file": "pixel-sprites/tabs/ops.png",
+   "category": "tabs",
+   "size": [
+    400,
+    400
+   ],
+   "transparent": true,
+   "placement": "Bottom navigation icon (icon crop + HTML text label, never baked label text)",
+   "render": true,
+   "reference": "reference/tabs/ops-reference.png"
+  },
+  {
+   "id": "tabs/research",
+   "file": "pixel-sprites/tabs/research.png",
+   "category": "tabs",
+   "size": [
+    400,
+    400
+   ],
+   "transparent": true,
+   "placement": "Bottom navigation icon (icon crop + HTML text label, never baked label text)",
+   "render": true,
+   "reference": "reference/tabs/research-reference.png"
+  },
+  {
+   "id": "tabs/trophies",
+   "file": "pixel-sprites/tabs/trophies.png",
+   "category": "tabs",
+   "size": [
+    400,
+    400
+   ],
+   "transparent": true,
+   "placement": "Bottom navigation icon (icon crop + HTML text label, never baked label text)",
+   "render": true,
+   "reference": "reference/tabs/trophies-reference.png"
+  }
+ ],
+ "setBible": "docs/SET-BIBLE.md — 41 named sets (1-21 original + 22-41 location-coverage, Tyler Dec 18 04:30), fixed layout/inventory/era gates, panel-to-set assignment binding, no-forced-reuse law",
+ "uiLaw": "Direction B Picture-Book; final page mockups docs/ui-pages/page-*.png + docs/UI-PAGES-README.md are binding visual spec. Half-height gold-framed tap box, Barnaby fills box standing ON plinth, all tap-box contents clipped inside rounded box. Buy toggle x1/x5/x10/Max. Tab buttons distinct chrome, icon-only unlocked, locked greyed lock only (tabs/locked-greyed) + toast. Button law: anything tappable is a button, never bare text, min 48px. Spacing 8/12/16/24 even padding; centred chips/buttons/currency; Sparks NUMBER centred over word Sparks, icon excluded from centring at fixed gap moving with digits; extra padding dot row to chip row. Text floors nav14 body16 nothing <12.5.",
+ "locationCoverageLaw": "Tyler Dec 18 04:30: more backgrounds/buildings, no forced reuse — every distinct place has its own named set (plate locations/<set> landscape + portrait shell backgrounds/<set>-shell + reference). Panels use the set where the story moment happens; a missing place is a reported gap, never a reused wrong room. Backgrounds/furniture reference-only DO-NOT-RENDER; locations/buildings/props render.",
+ "distinctSetsLaw": "Tyler Dec 18: every room/background reads instantly as itself — distinct architecture, palette accent, signature fixtures (dispatch teal map/pigeonholes; workshop orange pegboard/gears only; kitchen cream hearth; bakery checker/oven; historical sepia chart/stove; research drawer-wall library; tower-4 round stone porthole; gauge one huge star-gauge; vault black/gold square lockers; armory round shell spiral only; generator copper teal housings; observatory dome+shaft; antimatter violet ring; vent lime crystals; cryo pods; vex quarters bunk). No near-identical rooms; sky law per era (blue valley = ash+blue hole Ch27, stardust = night).",
+ "barnabySweepDec18": "Rechecked Dec 18: Barnaby only reactor hall centre plinth + Foundry tap box; 6 panels (Ch1,3,4,31,39,40b); nowhere else in panels/backgrounds/locations/buildings/UI/text; prop/it, never talks/moves.",
+ "panelConsistencyLawDec18": "Panel consistency law (Tyler, Dec 18 05:18 CST). Barnaby is ALWAYS dead-centred on its pedestal/plinth, same spot and scale in all 6 panels (Ch1,3,4,31,39,40b) and the tap box; it is never shifted or resized to make room for a character — move the character, or let the character overlap in front of Barnaby. People sizes are fixed against reference sprites: Echo-7 ≈45% of adult height (head top ~hip), child Lyra ~60% of adult, Vex moderately taller than Lyra; feet planted with contact shadows, scale consistent vs doors/furniture/Barnaby/each other. Echo-7 identity is canonical in every scene: huge cream helmet, ONE glowing teal-cyan central eye lens with dark ring (never pale/blue/realistic eyeball), orange ear discs with teal centres, navy/cream body, orange trim, teal chest light, clipboard, grey boots; antenna straight with teal bulb before Ch23, curled hook from Ch23 onward. Any drift = regenerate.",
+ "cryoEmergenceLawDec18": "Tyler Dec 18 06:28-06:29 CST: Vex (he/him) thawed by the time pod opens; no frozen emergence/frost on body; Ch28 seal pops silhouette behind frost; Ch29 steps out of open hero pod awake/dry in striped pajamas + bunny slippers, hands on pod frame, one slipper on floor, antimatter vault behind, vapor from pod only; later scenes dressed normally. Same-room law Dec 18 06:48 CST: room outside pod identical Ch28/Ch29 (architecture/walls/floor/antimatter ring/lighting/pod/camera), only story state changes; consecutive same-set panels never drift rooms.",
+ "roomDriftSweepDec18": "Swept all successive same-set panel pairs; regenerated drift outliers onto canonical rooms: Ch02/10/12/26 dispatch (teal Ch32), Ch14 workshop-night (Ch13), Ch16 roof (Ch17), Ch21/22 workshop (Ch09), Ch08 vent (Ch07), Ch35 generator (Ch05), Ch37 roof (Ch23), Ch31/39 reactor (Ch40b/Ch04, Barnaby centred), Ch28 cryo (Ch29 room).",
+ "finalVerificationDec18": "Final pass Dec 18: counts 302/337 verified; stale tab-label law purged from game-data; MASTER checklist panels 49; story-addon-02 cryo-thawed-pajamas synced into bundle; instructions Barnaby centre plinth."
+}

@@ -1,0 +1,5366 @@
+{
+ "panel-co01-painted-stars": {
+  "chapter": "CO-1",
+  "moment": "Painted stars: child Lyra reaching, adult Lyra match-cut looking up",
+  "backgroundShell": "backgrounds/painted-stars-room-shell",
+  "skyLaw": "ash + painted stars (paint only)",
+  "layers": [
+   {
+    "sprite": "furniture/child-bed",
+    "role": "furniture",
+    "variant": null,
+    "x": 54,
+    "y": 810,
+    "w": 491,
+    "h": 430,
+    "groundY": 1240,
+    "contactShadow": true
+   },
+   {
+    "sprite": "furniture/writing-desk",
+    "role": "furniture",
+    "variant": null,
+    "x": 565,
+    "y": 770,
+    "w": 470,
+    "h": 430,
+    "groundY": 1200,
+    "contactShadow": true
+   },
+   {
+    "sprite": "furniture/bookshelf",
+    "role": "furniture",
+    "variant": null,
+    "x": 823,
+    "y": 460,
+    "w": 324,
+    "h": 620,
+    "groundY": 1080,
+    "contactShadow": true
+   },
+   {
+    "sprite": "poses/child-lyra-reaching",
+    "role": "character",
+    "variant": null,
+    "x": 94,
+    "y": 590,
+    "w": 471,
+    "h": 640,
+    "groundY": 1230,
+    "contactShadow": true
+   },
+   {
+    "sprite": "poses/lyra-looking-up",
+    "role": "character",
+    "variant": null,
+    "x": 506,
+    "y": 360,
+    "w": 479,
+    "h": 920,
+    "groundY": 1280,
+    "contactShadow": true
+   },
+   {
+    "sprite": "effects/glow",
+    "role": "effects",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1440,
+    "bakedIn": true,
+    "note": "baked into finished panel image; no separate asset file; do not render separately"
+   }
+  ],
+  "pipeline": "Phase 3 picture-book panel: premade background plate (shell+furniture+Barnaby) + people/Echo-7 generated into scene fresh from premade character reference sprites, depicting chapter story moment; exported ONE flattened PNG; intermediates not kept; Gemini only places finished image",
+  "display": {
+   "file": "panels-layered/panel-co01-painted-stars.png",
+   "width": 1080,
+   "height": 1440,
+   "aspect": "3:4",
+   "fit": "cover",
+   "crop": "center-safe; keep full 3:4 frame, never crop characters at edges",
+   "screen": "story panel (chapter opening/closing hook)",
+   "set": "painted-stars-bedroom"
+  },
+  "dialoguePairing": {
+   "speakers": [
+    "child-lyra",
+    "lyra"
+   ],
+   "caption": "outside art (UI text below panel)",
+   "barnaby": "absent from this panel (not the reactor hall); at most its timing signal; never speaks"
+  },
+  "phase3": {
+   "file": "panels-layered/panel-co01-painted-stars.png",
+   "width": 1080,
+   "height": 1440,
+   "storyBeat": "Painted stars: child Lyra reaching, adult Lyra match-cut looking up",
+   "set": "painted-stars-bedroom"
+  },
+  "productionRecordOnly": "Layers below are Muse's production record only. Gemini places the finished flattened panel image exactly per display metadata and never assembles, crops or recomposes layers. effects/* layers are baked into the finished image and have no separate file.",
+  "set": "painted-stars-bedroom"
+ },
+ "panel-co02-knock": {
+  "locationPlate": "bunker-approach",
+  "layers": [
+   {
+    "sprite": "characters/lyra",
+    "x": 152,
+    "y": 462,
+    "w": 452,
+    "h": 892
+   },
+   {
+    "sprite": "characters/echo-7",
+    "x": 546,
+    "y": 807,
+    "w": 375,
+    "h": 547
+   }
+  ],
+  "pipeline": "Phase 3 picture-book panel: premade background plate (shell+furniture+Barnaby) + people/Echo-7 generated into scene fresh from premade character reference sprites, depicting chapter story moment; exported ONE flattened PNG; intermediates not kept; Gemini only places finished image",
+  "chapter": "CO-2",
+  "moment": "The knock (Phase 1 plate-composed)",
+  "skyLaw": "ash",
+  "dialoguePairing": {
+   "speakers": [
+    "lyra",
+    "echo-7"
+   ],
+   "caption": "outside art (UI text below panel)",
+   "barnaby": "absent from this panel (not the reactor hall); at most its timing signal; never speaks"
+  },
+  "backgroundShell": "backgrounds/bunker-approach-shell",
+  "display": {
+   "file": "panels-layered/panel-co02-knock.png",
+   "width": 1080,
+   "height": 1440,
+   "aspect": "3:4",
+   "fit": "cover",
+   "crop": "center-safe; keep full 3:4 frame",
+   "screen": "story panel (chapter opening/closing hook)",
+   "set": "bunker-approach"
+  },
+  "phase3": {
+   "file": "panels-layered/panel-co02-knock.png",
+   "width": 1080,
+   "height": 1440,
+   "storyBeat": "The knock (Phase 1 plate-composed)",
+   "set": "bunker-approach"
+  },
+  "productionRecordOnly": "Layers below are Muse's production record only. Gemini places the finished flattened panel image exactly per display metadata and never assembles, crops or recomposes layers. effects/* layers are baked into the finished image and have no separate file.",
+  "set": "bunker-approach"
+ },
+ "panel-ch01-first-spark": {
+  "chapter": "Ch.1",
+  "moment": "First Spark: Lyra working the boiler, pulse-rings answer",
+  "backgroundShell": "backgrounds/reactor-hall-shell",
+  "skyLaw": "interior (ash window)",
+  "layers": [
+   {
+    "sprite": "furniture/crates-barrel",
+    "role": "furniture",
+    "variant": null,
+    "x": -10,
+    "y": 820,
+    "w": 361,
+    "h": 360,
+    "groundY": 1180,
+    "contactShadow": true
+   },
+   {
+    "sprite": "furniture/gauge-console",
+    "role": "furniture",
+    "variant": null,
+    "x": 712,
+    "y": 690,
+    "w": 385,
+    "h": 430,
+    "groundY": 1120,
+    "contactShadow": true
+   },
+   {
+    "sprite": "barnaby/stage-1",
+    "role": "reactor-prop",
+    "variant": null,
+    "x": -50,
+    "y": 560,
+    "w": 569,
+    "h": 700,
+    "groundY": 1260,
+    "contactShadow": true,
+    "barnabyPlacement": {
+     "surface": "Foundry tap scene (reactor hall) only",
+     "position": "left foreground spot: x 2%-32% of scene width, bottom edge at 87% of scene height, height 30% of scene height, in front of the plain reactor-hall backdrop",
+     "tapArea": "exactly the same rectangle as the sprite (x 2%-32%, bottom 87%, height 30%); no other Barnaby tap target anywhere",
+     "pronoun": "it/its",
+     "role": "fixed main reactor prop, never a character/speaker/avatar/cast member"
+    }
+   },
+   {
+    "sprite": "poses/lyra-working",
+    "role": "character",
+    "variant": null,
+    "x": 268,
+    "y": 440,
+    "w": 644,
+    "h": 840,
+    "groundY": 1280,
+    "contactShadow": true
+   },
+   {
+    "sprite": "poses/echo-7-pointing",
+    "role": "character",
+    "variant": null,
+    "x": 677,
+    "y": 730,
+    "w": 416,
+    "h": 540,
+    "groundY": 1270,
+    "contactShadow": true
+   },
+   {
+    "sprite": "effects/rings",
+    "role": "effects",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1440,
+    "bakedIn": true,
+    "note": "baked into finished panel image; no separate asset file; do not render separately"
+   },
+   {
+    "sprite": "effects/glow",
+    "role": "effects",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1440,
+    "bakedIn": true,
+    "note": "baked into finished panel image; no separate asset file; do not render separately"
+   }
+  ],
+  "pipeline": "Phase 3 picture-book panel: premade background plate (shell+furniture+Barnaby) + people/Echo-7 generated into scene fresh from premade character reference sprites, depicting chapter story moment; exported ONE flattened PNG; intermediates not kept; Gemini only places finished image",
+  "display": {
+   "file": "panels-layered/panel-ch01-first-spark.png",
+   "width": 1080,
+   "height": 1440,
+   "aspect": "3:4",
+   "fit": "cover",
+   "crop": "center-safe; keep full 3:4 frame, never crop characters at edges",
+   "screen": "story panel (chapter opening/closing hook)",
+   "set": "reactor-hall"
+  },
+  "dialoguePairing": {
+   "speakers": [
+    "lyra",
+    "echo-7"
+   ],
+   "caption": "outside art (UI text below panel)",
+   "barnaby": "never speaks; no dialogue; reactor prop in its one reactor-hall spot only"
+  },
+  "phase3": {
+   "file": "panels-layered/panel-ch01-first-spark.png",
+   "width": 1080,
+   "height": 1440,
+   "storyBeat": "First Spark: Lyra working the boiler, pulse-rings answer",
+   "set": "reactor-hall"
+  },
+  "productionRecordOnly": "Layers below are Muse's production record only. Gemini places the finished flattened panel image exactly per display metadata and never assembles, crops or recomposes layers. effects/* layers are baked into the finished image and have no separate file.",
+  "set": "reactor-hall"
+ },
+ "panel-ch02-bakery-window": {
+  "chapter": "Ch.2",
+  "moment": "Bakery window light; Marta's note (Marta by dialogue only)",
+  "backgroundShell": "backgrounds/dispatch-room-shell",
+  "skyLaw": "ash",
+  "layers": [
+   {
+    "sprite": "furniture/tool-shelves",
+    "role": "furniture",
+    "variant": null,
+    "x": 616,
+    "y": 130,
+    "w": 427,
+    "h": 430,
+    "groundY": 560,
+    "contactShadow": true
+   },
+   {
+    "sprite": "furniture/wall-gears",
+    "role": "furniture",
+    "variant": null,
+    "x": 28,
+    "y": 140,
+    "w": 375,
+    "h": 330,
+    "groundY": 470,
+    "contactShadow": true
+   },
+   {
+    "sprite": "furniture/workbench",
+    "role": "furniture",
+    "variant": null,
+    "x": 523,
+    "y": 810,
+    "w": 534,
+    "h": 430,
+    "groundY": 1240,
+    "contactShadow": true
+   },
+   {
+    "sprite": "furniture/desk-lamp",
+    "role": "furniture",
+    "variant": null,
+    "x": 884,
+    "y": 770,
+    "w": 161,
+    "h": 240,
+    "groundY": 1010,
+    "contactShadow": true
+   },
+   {
+    "sprite": "characters/lyra",
+    "role": "character",
+    "variant": null,
+    "x": 96,
+    "y": 360,
+    "w": 467,
+    "h": 920,
+    "groundY": 1280,
+    "contactShadow": true
+   },
+   {
+    "sprite": "props/contract",
+    "role": "prop",
+    "variant": null,
+    "x": 480,
+    "y": 520,
+    "w": 260,
+    "h": 260,
+    "groundY": 780,
+    "contactShadow": false
+   },
+   {
+    "sprite": "characters/echo-7",
+    "role": "character",
+    "variant": null,
+    "x": 535,
+    "y": 730,
+    "w": 370,
+    "h": 540,
+    "groundY": 1270,
+    "contactShadow": true
+   },
+   {
+    "sprite": "effects/glow",
+    "role": "effects",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1440,
+    "bakedIn": true,
+    "note": "baked into finished panel image; no separate asset file; do not render separately"
+   }
+  ],
+  "pipeline": "Phase 3 picture-book panel: premade background plate (shell+furniture+Barnaby) + people/Echo-7 generated into scene fresh from premade character reference sprites, depicting chapter story moment; exported ONE flattened PNG; intermediates not kept; Gemini only places finished image",
+  "display": {
+   "file": "panels-layered/panel-ch02-bakery-window.png",
+   "width": 1080,
+   "height": 1440,
+   "aspect": "3:4",
+   "fit": "cover",
+   "crop": "center-safe; keep full 3:4 frame, never crop characters at edges",
+   "screen": "story panel (chapter opening/closing hook)",
+   "set": "dispatch-room"
+  },
+  "dialoguePairing": {
+   "speakers": [
+    "lyra",
+    "echo-7",
+    "marta"
+   ],
+   "caption": "outside art (UI text below panel)",
+   "barnaby": "absent from this panel (not the reactor hall); at most its timing signal; never speaks"
+  },
+  "phase3": {
+   "file": "panels-layered/panel-ch02-bakery-window.png",
+   "width": 1080,
+   "height": 1440,
+   "storyBeat": "Bakery window light; Marta's note (Marta by dialogue only)",
+   "set": "dispatch-room"
+  },
+  "productionRecordOnly": "Layers below are Muse's production record only. Gemini places the finished flattened panel image exactly per display metadata and never assembles, crops or recomposes layers. effects/* layers are baked into the finished image and have no separate file.",
+  "set": "dispatch-room"
+ },
+ "panel-ch03-heartbeat": {
+  "locationPlate": "reactor-hall",
+  "layers": [
+   {
+    "sprite": "barnaby/stage-1",
+    "x": 330,
+    "y": 519,
+    "w": 678,
+    "h": 835,
+    "role": "reactor-prop",
+    "barnabyPlacement": {
+     "surface": "Foundry tap scene (reactor hall) only",
+     "position": "left foreground spot: x 2%-32% of scene width, bottom edge at 87% of scene height, height 30% of scene height, in front of the plain reactor-hall backdrop",
+     "tapArea": "exactly the same rectangle as the sprite (x 2%-32%, bottom 87%, height 30%); no other Barnaby tap target anywhere",
+     "pronoun": "it/its",
+     "role": "fixed main reactor prop, never a character/speaker/avatar/cast member"
+    }
+   },
+   {
+    "sprite": "characters/lyra",
+    "x": 83,
+    "y": 404,
+    "w": 482,
+    "h": 950
+   },
+   {
+    "sprite": "characters/echo-7",
+    "x": 740,
+    "y": 836,
+    "w": 355,
+    "h": 518
+   }
+  ],
+  "pipeline": "Phase 3 picture-book panel: premade background plate (shell+furniture+Barnaby) + people/Echo-7 generated into scene fresh from premade character reference sprites, depicting chapter story moment; exported ONE flattened PNG; intermediates not kept; Gemini only places finished image",
+  "chapter": "Ch.3",
+  "moment": "First heartbeat + smile (Phase 1 plate-composed)",
+  "skyLaw": "interior",
+  "dialoguePairing": {
+   "speakers": [
+    "lyra",
+    "echo-7"
+   ],
+   "caption": "outside art (UI text below panel)",
+   "barnaby": "never speaks; no dialogue; reactor prop in its one reactor-hall spot only"
+  },
+  "backgroundShell": "backgrounds/reactor-hall-shell",
+  "display": {
+   "file": "panels-layered/panel-ch03-heartbeat.png",
+   "width": 1080,
+   "height": 1440,
+   "aspect": "3:4",
+   "fit": "cover",
+   "crop": "center-safe; keep full 3:4 frame",
+   "screen": "story panel (chapter opening/closing hook)",
+   "set": "reactor-hall"
+  },
+  "phase3": {
+   "file": "panels-layered/panel-ch03-heartbeat.png",
+   "width": 1080,
+   "height": 1440,
+   "storyBeat": "First heartbeat + smile (Phase 1 plate-composed)",
+   "set": "reactor-hall"
+  },
+  "productionRecordOnly": "Layers below are Muse's production record only. Gemini places the finished flattened panel image exactly per display metadata and never assembles, crops or recomposes layers. effects/* layers are baked into the finished image and have no separate file.",
+  "set": "reactor-hall"
+ },
+ "panel-ch04-management": {
+  "chapter": "Ch.4",
+  "moment": "Management: Barnaby crowned, row pulsing as one",
+  "backgroundShell": "backgrounds/reactor-hall-shell",
+  "skyLaw": "interior / ash window",
+  "layers": [
+   {
+    "sprite": "furniture/tool-shelves",
+    "role": "furniture",
+    "variant": null,
+    "x": 616,
+    "y": 130,
+    "w": 427,
+    "h": 430,
+    "groundY": 560,
+    "contactShadow": true
+   },
+   {
+    "sprite": "furniture/wall-gears",
+    "role": "furniture",
+    "variant": null,
+    "x": 28,
+    "y": 140,
+    "w": 375,
+    "h": 330,
+    "groundY": 470,
+    "contactShadow": true
+   },
+   {
+    "sprite": "furniture/workbench",
+    "role": "furniture",
+    "variant": null,
+    "x": 523,
+    "y": 810,
+    "w": 534,
+    "h": 430,
+    "groundY": 1240,
+    "contactShadow": true
+   },
+   {
+    "sprite": "furniture/desk-lamp",
+    "role": "furniture",
+    "variant": null,
+    "x": 884,
+    "y": 770,
+    "w": 161,
+    "h": 240,
+    "groundY": 1010,
+    "contactShadow": true
+   },
+   {
+    "sprite": "barnaby/stage-1",
+    "role": "reactor-prop",
+    "variant": null,
+    "x": -3,
+    "y": 460,
+    "w": 666,
+    "h": 820,
+    "groundY": 1280,
+    "contactShadow": true,
+    "barnabyPlacement": {
+     "surface": "Foundry tap scene (reactor hall) only",
+     "position": "left foreground spot: x 2%-32% of scene width, bottom edge at 87% of scene height, height 30% of scene height, in front of the plain reactor-hall backdrop",
+     "tapArea": "exactly the same rectangle as the sprite (x 2%-32%, bottom 87%, height 30%); no other Barnaby tap target anywhere",
+     "pronoun": "it/its",
+     "role": "fixed main reactor prop, never a character/speaker/avatar/cast member"
+    }
+   },
+   {
+    "sprite": "generators/pulse-core",
+    "role": "machine",
+    "variant": null,
+    "x": 390,
+    "y": 720,
+    "w": 520,
+    "h": 520,
+    "groundY": 1240,
+    "contactShadow": true
+   },
+   {
+    "sprite": "poses/lyra-pointing",
+    "role": "character",
+    "variant": null,
+    "x": 610,
+    "y": 450,
+    "w": 539,
+    "h": 820,
+    "groundY": 1270,
+    "contactShadow": true
+   },
+   {
+    "sprite": "characters/echo-7",
+    "role": "character",
+    "variant": null,
+    "x": -41,
+    "y": 810,
+    "w": 322,
+    "h": 470,
+    "groundY": 1280,
+    "contactShadow": true
+   },
+   {
+    "sprite": "effects/rings",
+    "role": "effects",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1440,
+    "bakedIn": true,
+    "note": "baked into finished panel image; no separate asset file; do not render separately"
+   }
+  ],
+  "pipeline": "Phase 3 picture-book panel: premade background plate (shell+furniture+Barnaby) + people/Echo-7 generated into scene fresh from premade character reference sprites, depicting chapter story moment; exported ONE flattened PNG; intermediates not kept; Gemini only places finished image",
+  "display": {
+   "file": "panels-layered/panel-ch04-management.png",
+   "width": 1080,
+   "height": 1440,
+   "aspect": "3:4",
+   "fit": "cover",
+   "crop": "center-safe; keep full 3:4 frame, never crop characters at edges",
+   "screen": "story panel (chapter opening/closing hook)",
+   "set": "reactor-hall"
+  },
+  "dialoguePairing": {
+   "speakers": [
+    "lyra",
+    "echo-7"
+   ],
+   "caption": "outside art (UI text below panel)",
+   "barnaby": "never speaks; no dialogue; reactor prop in its one reactor-hall spot only"
+  },
+  "phase3": {
+   "file": "panels-layered/panel-ch04-management.png",
+   "width": 1080,
+   "height": 1440,
+   "storyBeat": "Management: Barnaby crowned, row pulsing as one",
+   "set": "reactor-hall"
+  },
+  "productionRecordOnly": "Layers below are Muse's production record only. Gemini places the finished flattened panel image exactly per display metadata and never assembles, crops or recomposes layers. effects/* layers are baked into the finished image and have no separate file.",
+  "set": "reactor-hall"
+ },
+ "panel-ch05-copper-fever": {
+  "chapter": "Ch.5",
+  "moment": "Copper & Fever: Surge Orbs veer toward the Vault",
+  "backgroundShell": "backgrounds/generator-hall-shell",
+  "skyLaw": "interior",
+  "layers": [
+   {
+    "sprite": "furniture/crates-barrel",
+    "role": "furniture",
+    "variant": null,
+    "x": -10,
+    "y": 820,
+    "w": 361,
+    "h": 360,
+    "groundY": 1180,
+    "contactShadow": true
+   },
+   {
+    "sprite": "furniture/gauge-console",
+    "role": "furniture",
+    "variant": null,
+    "x": 712,
+    "y": 690,
+    "w": 385,
+    "h": 430,
+    "groundY": 1120,
+    "contactShadow": true
+   },
+   {
+    "sprite": "barnaby/stage-2",
+    "role": "reactor-prop",
+    "variant": null,
+    "x": -47,
+    "y": 640,
+    "w": 504,
+    "h": 620,
+    "groundY": 1260,
+    "contactShadow": true,
+    "barnabyPlacement": {
+     "surface": "Foundry tap scene (reactor hall) only",
+     "position": "left foreground spot: x 2%-32% of scene width, bottom edge at 87% of scene height, height 30% of scene height, in front of the plain reactor-hall backdrop",
+     "tapArea": "exactly the same rectangle as the sprite (x 2%-32%, bottom 87%, height 30%); no other Barnaby tap target anywhere",
+     "pronoun": "it/its",
+     "role": "fixed main reactor prop, never a character/speaker/avatar/cast member"
+    }
+   },
+   {
+    "sprite": "poses/lyra-pointing",
+    "role": "character",
+    "variant": null,
+    "x": 154,
+    "y": 380,
+    "w": 591,
+    "h": 900,
+    "groundY": 1280,
+    "contactShadow": true
+   },
+   {
+    "sprite": "props/gem-vault",
+    "role": "prop",
+    "variant": null,
+    "x": 500,
+    "y": 700,
+    "w": 520,
+    "h": 520,
+    "groundY": 1220,
+    "contactShadow": true
+   },
+   {
+    "sprite": "characters/echo-7",
+    "role": "character",
+    "variant": null,
+    "x": 774,
+    "y": 770,
+    "w": 343,
+    "h": 500,
+    "groundY": 1270,
+    "contactShadow": true
+   },
+   {
+    "sprite": "effects/orbs",
+    "role": "effects",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1440,
+    "bakedIn": true,
+    "note": "baked into finished panel image; no separate asset file; do not render separately"
+   }
+  ],
+  "pipeline": "Phase 3 picture-book panel: premade background plate (shell+furniture+Barnaby) + people/Echo-7 generated into scene fresh from premade character reference sprites, depicting chapter story moment; exported ONE flattened PNG; intermediates not kept; Gemini only places finished image",
+  "display": {
+   "file": "panels-layered/panel-ch05-copper-fever.png",
+   "width": 1080,
+   "height": 1440,
+   "aspect": "3:4",
+   "fit": "cover",
+   "crop": "center-safe; keep full 3:4 frame, never crop characters at edges",
+   "screen": "story panel (chapter opening/closing hook)",
+   "set": "generator-hall"
+  },
+  "dialoguePairing": {
+   "speakers": [
+    "lyra",
+    "echo-7"
+   ],
+   "caption": "outside art (UI text below panel)",
+   "barnaby": "never speaks; no dialogue; reactor prop in its one reactor-hall spot only"
+  },
+  "phase3": {
+   "file": "panels-layered/panel-ch05-copper-fever.png",
+   "width": 1080,
+   "height": 1440,
+   "storyBeat": "Copper & Fever: Surge Orbs veer toward the Vault",
+   "set": "generator-hall"
+  },
+  "productionRecordOnly": "Layers below are Muse's production record only. Gemini places the finished flattened panel image exactly per display metadata and never assembles, crops or recomposes layers. effects/* layers are baked into the finished image and have no separate file.",
+  "set": "generator-hall"
+ },
+ "panel-ch06-vault-door": {
+  "chapter": "Ch.6",
+  "moment": "Vault door: nine Relic slots, one already warm",
+  "backgroundShell": "backgrounds/vault-antechamber-shell",
+  "skyLaw": "interior",
+  "layers": [
+   {
+    "sprite": "furniture/crates-barrel",
+    "role": "furniture",
+    "variant": null,
+    "x": -10,
+    "y": 820,
+    "w": 361,
+    "h": 360,
+    "groundY": 1180,
+    "contactShadow": true
+   },
+   {
+    "sprite": "furniture/gauge-console",
+    "role": "furniture",
+    "variant": null,
+    "x": 712,
+    "y": 690,
+    "w": 385,
+    "h": 430,
+    "groundY": 1120,
+    "contactShadow": true
+   },
+   {
+    "sprite": "furniture/vault-door",
+    "role": "fixture",
+    "variant": null,
+    "x": 184,
+    "y": 320,
+    "w": 753,
+    "h": 760,
+    "groundY": 1080,
+    "contactShadow": true
+   },
+   {
+    "sprite": "barnaby/stage-2",
+    "role": "reactor-prop",
+    "variant": null,
+    "x": -56,
+    "y": 690,
+    "w": 471,
+    "h": 580,
+    "groundY": 1270,
+    "contactShadow": true,
+    "barnabyPlacement": {
+     "surface": "Foundry tap scene (reactor hall) only",
+     "position": "left foreground spot: x 2%-32% of scene width, bottom edge at 87% of scene height, height 30% of scene height, in front of the plain reactor-hall backdrop",
+     "tapArea": "exactly the same rectangle as the sprite (x 2%-32%, bottom 87%, height 30%); no other Barnaby tap target anywhere",
+     "pronoun": "it/its",
+     "role": "fixed main reactor prop, never a character/speaker/avatar/cast member"
+    }
+   },
+   {
+    "sprite": "poses/lyra-looking-up",
+    "role": "character",
+    "variant": null,
+    "x": 106,
+    "y": 420,
+    "w": 448,
+    "h": 860,
+    "groundY": 1280,
+    "contactShadow": true
+   },
+   {
+    "sprite": "characters/echo-7",
+    "role": "character",
+    "variant": null,
+    "x": 702,
+    "y": 750,
+    "w": 356,
+    "h": 520,
+    "groundY": 1270,
+    "contactShadow": true
+   },
+   {
+    "sprite": "effects/glow",
+    "role": "effects",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1440,
+    "bakedIn": true,
+    "note": "baked into finished panel image; no separate asset file; do not render separately"
+   }
+  ],
+  "pipeline": "Phase 3 picture-book panel: premade background plate (shell+furniture+Barnaby) + people/Echo-7 generated into scene fresh from premade character reference sprites, depicting chapter story moment; exported ONE flattened PNG; intermediates not kept; Gemini only places finished image",
+  "display": {
+   "file": "panels-layered/panel-ch06-vault-door.png",
+   "width": 1080,
+   "height": 1440,
+   "aspect": "3:4",
+   "fit": "cover",
+   "crop": "center-safe; keep full 3:4 frame, never crop characters at edges",
+   "screen": "story panel (chapter opening/closing hook)",
+   "set": "vault-antechamber"
+  },
+  "dialoguePairing": {
+   "speakers": [
+    "lyra",
+    "echo-7"
+   ],
+   "caption": "outside art (UI text below panel)",
+   "barnaby": "never speaks; no dialogue; reactor prop in its one reactor-hall spot only"
+  },
+  "phase3": {
+   "file": "panels-layered/panel-ch06-vault-door.png",
+   "width": 1080,
+   "height": 1440,
+   "storyBeat": "Vault door: nine Relic slots, one already warm",
+   "set": "vault-antechamber"
+  },
+  "productionRecordOnly": "Layers below are Muse's production record only. Gemini places the finished flattened panel image exactly per display metadata and never assembles, crops or recomposes layers. effects/* layers are baked into the finished image and have no separate file.",
+  "set": "vault-antechamber"
+ },
+ "panel-ch07-lime-light": {
+  "chapter": "Ch.7",
+  "moment": "Lime light: Prism Turbine crystals under pressure",
+  "backgroundShell": "backgrounds/vent-room-shell",
+  "skyLaw": "interior",
+  "layers": [
+   {
+    "sprite": "furniture/tool-shelves",
+    "role": "furniture",
+    "variant": null,
+    "x": 616,
+    "y": 130,
+    "w": 427,
+    "h": 430,
+    "groundY": 560,
+    "contactShadow": true
+   },
+   {
+    "sprite": "furniture/wall-gears",
+    "role": "furniture",
+    "variant": null,
+    "x": 28,
+    "y": 140,
+    "w": 375,
+    "h": 330,
+    "groundY": 470,
+    "contactShadow": true
+   },
+   {
+    "sprite": "furniture/workbench",
+    "role": "furniture",
+    "variant": null,
+    "x": 523,
+    "y": 810,
+    "w": 534,
+    "h": 430,
+    "groundY": 1240,
+    "contactShadow": true
+   },
+   {
+    "sprite": "furniture/desk-lamp",
+    "role": "furniture",
+    "variant": null,
+    "x": 884,
+    "y": 770,
+    "w": 161,
+    "h": 240,
+    "groundY": 1010,
+    "contactShadow": true
+   },
+   {
+    "sprite": "generators/prism-turbine",
+    "role": "machine",
+    "variant": null,
+    "x": 240,
+    "y": 600,
+    "w": 640,
+    "h": 640,
+    "groundY": 1240,
+    "contactShadow": true
+   },
+   {
+    "sprite": "characters/lyra",
+    "role": "character",
+    "variant": null,
+    "x": 632,
+    "y": 400,
+    "w": 447,
+    "h": 880,
+    "groundY": 1280,
+    "contactShadow": true
+   },
+   {
+    "sprite": "poses/echo-7-pointing",
+    "role": "character",
+    "variant": null,
+    "x": 808,
+    "y": 820,
+    "w": 355,
+    "h": 460,
+    "groundY": 1280,
+    "contactShadow": true
+   },
+   {
+    "sprite": "effects/glow",
+    "role": "effects",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1440,
+    "bakedIn": true,
+    "note": "baked into finished panel image; no separate asset file; do not render separately"
+   }
+  ],
+  "pipeline": "Phase 3 picture-book panel: premade background plate (shell+furniture+Barnaby) + people/Echo-7 generated into scene fresh from premade character reference sprites, depicting chapter story moment; exported ONE flattened PNG; intermediates not kept; Gemini only places finished image",
+  "display": {
+   "file": "panels-layered/panel-ch07-lime-light.png",
+   "width": 1080,
+   "height": 1440,
+   "aspect": "3:4",
+   "fit": "cover",
+   "crop": "center-safe; keep full 3:4 frame, never crop characters at edges",
+   "screen": "story panel (chapter opening/closing hook)",
+   "set": "vent-room"
+  },
+  "dialoguePairing": {
+   "speakers": [
+    "lyra",
+    "echo-7"
+   ],
+   "caption": "outside art (UI text below panel)",
+   "barnaby": "absent from this panel (not the reactor hall); at most its timing signal; never speaks"
+  },
+  "phase3": {
+   "file": "panels-layered/panel-ch07-lime-light.png",
+   "width": 1080,
+   "height": 1440,
+   "storyBeat": "Lime light: Prism Turbine crystals under pressure",
+   "set": "vent-room"
+  },
+  "productionRecordOnly": "Layers below are Muse's production record only. Gemini places the finished flattened panel image exactly per display metadata and never assembles, crops or recomposes layers. effects/* layers are baked into the finished image and have no separate file.",
+  "set": "vent-room"
+ },
+ "panel-ch08-do-not-lick": {
+  "chapter": "Ch.8",
+  "moment": "Do Not Lick: sticky notes everywhere, twelfth fresher",
+  "backgroundShell": "backgrounds/vent-room-shell",
+  "skyLaw": "interior",
+  "layers": [
+   {
+    "sprite": "furniture/tool-shelves",
+    "role": "furniture",
+    "variant": null,
+    "x": 616,
+    "y": 130,
+    "w": 427,
+    "h": 430,
+    "groundY": 560,
+    "contactShadow": true
+   },
+   {
+    "sprite": "furniture/wall-gears",
+    "role": "furniture",
+    "variant": null,
+    "x": 28,
+    "y": 140,
+    "w": 375,
+    "h": 330,
+    "groundY": 470,
+    "contactShadow": true
+   },
+   {
+    "sprite": "furniture/workbench",
+    "role": "furniture",
+    "variant": null,
+    "x": 523,
+    "y": 810,
+    "w": 534,
+    "h": 430,
+    "groundY": 1240,
+    "contactShadow": true
+   },
+   {
+    "sprite": "furniture/desk-lamp",
+    "role": "furniture",
+    "variant": null,
+    "x": 884,
+    "y": 770,
+    "w": 161,
+    "h": 240,
+    "groundY": 1010,
+    "contactShadow": true
+   },
+   {
+    "sprite": "furniture/sticky-note-board",
+    "role": "fixture",
+    "variant": null,
+    "x": 197,
+    "y": 40,
+    "w": 686,
+    "h": 720,
+    "groundY": 760,
+    "contactShadow": false
+   },
+   {
+    "sprite": "characters/lyra",
+    "role": "character",
+    "variant": null,
+    "x": 192,
+    "y": 380,
+    "w": 457,
+    "h": 900,
+    "groundY": 1280,
+    "contactShadow": true
+   },
+   {
+    "sprite": "characters/echo-7",
+    "role": "character",
+    "variant": null,
+    "x": 535,
+    "y": 730,
+    "w": 370,
+    "h": 540,
+    "groundY": 1270,
+    "contactShadow": true
+   },
+   {
+    "sprite": "props/do-not-lick-note",
+    "role": "prop",
+    "variant": null,
+    "x": 755,
+    "y": 600,
+    "w": 300,
+    "h": 300,
+    "groundY": 900,
+    "contactShadow": false
+   }
+  ],
+  "pipeline": "Phase 3 picture-book panel: premade background plate (shell+furniture+Barnaby) + people/Echo-7 generated into scene fresh from premade character reference sprites, depicting chapter story moment; exported ONE flattened PNG; intermediates not kept; Gemini only places finished image",
+  "display": {
+   "file": "panels-layered/panel-ch08-do-not-lick.png",
+   "width": 1080,
+   "height": 1440,
+   "aspect": "3:4",
+   "fit": "cover",
+   "crop": "center-safe; keep full 3:4 frame, never crop characters at edges",
+   "screen": "story panel (chapter opening/closing hook)",
+   "set": "vent-room"
+  },
+  "dialoguePairing": {
+   "speakers": [
+    "lyra",
+    "echo-7",
+    "vex-cassette"
+   ],
+   "caption": "outside art (UI text below panel)",
+   "barnaby": "absent from this panel (not the reactor hall); at most its timing signal; never speaks"
+  },
+  "phase3": {
+   "file": "panels-layered/panel-ch08-do-not-lick.png",
+   "width": 1080,
+   "height": 1440,
+   "storyBeat": "Do Not Lick: sticky notes everywhere, twelfth fresher",
+   "set": "vent-room"
+  },
+  "productionRecordOnly": "Layers below are Muse's production record only. Gemini places the finished flattened panel image exactly per display metadata and never assembles, crops or recomposes layers. effects/* layers are baked into the finished image and have no separate file.",
+  "set": "vent-room"
+ },
+ "panel-ch09-cassette": {
+  "locationPlate": "workshop-interior",
+  "layers": [
+   {
+    "sprite": "characters/lyra",
+    "x": 76,
+    "y": 462,
+    "w": 452,
+    "h": 892
+   },
+   {
+    "sprite": "characters/echo-7",
+    "x": 397,
+    "y": 778,
+    "w": 394,
+    "h": 576
+   }
+  ],
+  "pipeline": "Phase 3 picture-book panel: premade background plate (shell+furniture+Barnaby) + people/Echo-7 generated into scene fresh from premade character reference sprites, depicting chapter story moment; exported ONE flattened PNG; intermediates not kept; Gemini only places finished image",
+  "chapter": "Ch.9",
+  "moment": "Cassette reveal (Phase 1 plate-composed)",
+  "skyLaw": "interior",
+  "dialoguePairing": {
+   "speakers": [
+    "lyra",
+    "echo-7",
+    "vex-cassette"
+   ],
+   "caption": "outside art (UI text below panel)",
+   "barnaby": "absent from this panel (not the reactor hall); at most its timing signal; never speaks"
+  },
+  "backgroundShell": "backgrounds/workshop-interior-shell",
+  "display": {
+   "file": "panels-layered/panel-ch09-cassette.png",
+   "width": 1080,
+   "height": 1440,
+   "aspect": "3:4",
+   "fit": "cover",
+   "crop": "center-safe; keep full 3:4 frame",
+   "screen": "story panel (chapter opening/closing hook)",
+   "set": "workshop"
+  },
+  "phase3": {
+   "file": "panels-layered/panel-ch09-cassette.png",
+   "width": 1080,
+   "height": 1440,
+   "storyBeat": "Cassette reveal (Phase 1 plate-composed)",
+   "set": "workshop"
+  },
+  "productionRecordOnly": "Layers below are Muse's production record only. Gemini places the finished flattened panel image exactly per display metadata and never assembles, crops or recomposes layers. effects/* layers are baked into the finished image and have no separate file.",
+  "set": "workshop"
+ },
+ "panel-ch09b-twenty-shells": {
+  "chapter": "Ch.9b",
+  "moment": "Twenty shells flashback: Vex silhouette at blueprint, Echo asleep (historical)",
+  "backgroundShell": "backgrounds/historical-workshop-kitchen-shell",
+  "skyLaw": "interior (historical)",
+  "layers": [
+   {
+    "sprite": "furniture/tool-shelves",
+    "role": "furniture",
+    "variant": null,
+    "x": 616,
+    "y": 130,
+    "w": 427,
+    "h": 430,
+    "groundY": 560,
+    "contactShadow": true
+   },
+   {
+    "sprite": "furniture/wall-gears",
+    "role": "furniture",
+    "variant": null,
+    "x": 28,
+    "y": 140,
+    "w": 375,
+    "h": 330,
+    "groundY": 470,
+    "contactShadow": true
+   },
+   {
+    "sprite": "furniture/workbench",
+    "role": "furniture",
+    "variant": null,
+    "x": 523,
+    "y": 810,
+    "w": 534,
+    "h": 430,
+    "groundY": 1240,
+    "contactShadow": true
+   },
+   {
+    "sprite": "furniture/desk-lamp",
+    "role": "furniture",
+    "variant": null,
+    "x": 884,
+    "y": 770,
+    "w": 161,
+    "h": 240,
+    "groundY": 1010,
+    "contactShadow": true
+   },
+   {
+    "sprite": "characters/vex-cassette",
+    "role": "character",
+    "variant": "silhouette",
+    "x": 154,
+    "y": 340,
+    "w": 412,
+    "h": 940,
+    "groundY": 1280,
+    "contactShadow": true
+   },
+   {
+    "sprite": "furniture/blueprint-table",
+    "role": "furniture",
+    "variant": null,
+    "x": 418,
+    "y": 700,
+    "w": 603,
+    "h": 560,
+    "groundY": 1260,
+    "contactShadow": true
+   },
+   {
+    "sprite": "characters/echo-7",
+    "role": "character",
+    "variant": null,
+    "x": 758,
+    "y": 870,
+    "w": 295,
+    "h": 430,
+    "groundY": 1300,
+    "contactShadow": true
+   },
+   {
+    "sprite": "props/soup-pot",
+    "role": "prop",
+    "variant": null,
+    "x": -10,
+    "y": 1000,
+    "w": 300,
+    "h": 300,
+    "groundY": 1300,
+    "contactShadow": true
+   },
+   {
+    "sprite": "effects/darken",
+    "role": "effects",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1440,
+    "bakedIn": true,
+    "note": "baked into finished panel image; no separate asset file; do not render separately"
+   }
+  ],
+  "pipeline": "Phase 3 picture-book panel: premade background plate (shell+furniture+Barnaby) + people/Echo-7 generated into scene fresh from premade character reference sprites, depicting chapter story moment; exported ONE flattened PNG; intermediates not kept; Gemini only places finished image",
+  "display": {
+   "file": "panels-layered/panel-ch09b-twenty-shells.png",
+   "width": 1080,
+   "height": 1440,
+   "aspect": "3:4",
+   "fit": "cover",
+   "crop": "center-safe; keep full 3:4 frame, never crop characters at edges",
+   "screen": "story panel (chapter opening/closing hook)",
+   "set": "historical-workshop-kitchen"
+  },
+  "dialoguePairing": {
+   "speakers": [
+    "vex-cassette"
+   ],
+   "caption": "outside art (UI text below panel)",
+   "barnaby": "absent from this panel (not the reactor hall); at most its timing signal; never speaks"
+  },
+  "phase3": {
+   "file": "panels-layered/panel-ch09b-twenty-shells.png",
+   "width": 1080,
+   "height": 1440,
+   "storyBeat": "Twenty shells flashback: Vex silhouette at blueprint, Echo asleep (historical)",
+   "set": "historical-workshop-kitchen"
+  },
+  "productionRecordOnly": "Layers below are Muse's production record only. Gemini places the finished flattened panel image exactly per display metadata and never assembles, crops or recomposes layers. effects/* layers are baked into the finished image and have no separate file.",
+  "set": "historical-workshop-kitchen"
+ },
+ "panel-ch10-postcards": {
+  "chapter": "Ch.10",
+  "moment": "Postcards: drone postcard of the lit bakery",
+  "backgroundShell": "backgrounds/dispatch-room-shell",
+  "skyLaw": "ash",
+  "layers": [
+   {
+    "sprite": "furniture/crates-barrel",
+    "role": "furniture",
+    "variant": null,
+    "x": -20,
+    "y": 970,
+    "w": 321,
+    "h": 320,
+    "groundY": 1290,
+    "contactShadow": true
+   },
+   {
+    "sprite": "characters/lyra",
+    "role": "character",
+    "variant": null,
+    "x": 222,
+    "y": 580,
+    "w": 396,
+    "h": 780,
+    "groundY": 1360,
+    "contactShadow": true
+   },
+   {
+    "sprite": "props/postcard",
+    "role": "prop",
+    "variant": null,
+    "x": 475,
+    "y": 150,
+    "w": 550,
+    "h": 550,
+    "groundY": 700,
+    "contactShadow": false
+   },
+   {
+    "sprite": "poses/echo-7-pointing",
+    "role": "character",
+    "variant": null,
+    "x": 728,
+    "y": 890,
+    "w": 355,
+    "h": 460,
+    "groundY": 1350,
+    "contactShadow": true
+   }
+  ],
+  "pipeline": "Phase 3 picture-book panel: premade background plate (shell+furniture+Barnaby) + people/Echo-7 generated into scene fresh from premade character reference sprites, depicting chapter story moment; exported ONE flattened PNG; intermediates not kept; Gemini only places finished image",
+  "display": {
+   "file": "panels-layered/panel-ch10-postcards.png",
+   "width": 1080,
+   "height": 1440,
+   "aspect": "3:4",
+   "fit": "cover",
+   "crop": "center-safe; keep full 3:4 frame, never crop characters at edges",
+   "screen": "story panel (chapter opening/closing hook)",
+   "set": "dispatch-room"
+  },
+  "dialoguePairing": {
+   "speakers": [
+    "lyra",
+    "echo-7"
+   ],
+   "caption": "outside art (UI text below panel)",
+   "barnaby": "absent from this panel (not the reactor hall); at most its timing signal; never speaks"
+  },
+  "phase3": {
+   "file": "panels-layered/panel-ch10-postcards.png",
+   "width": 1080,
+   "height": 1440,
+   "storyBeat": "Postcards: drone postcard of the lit bakery",
+   "set": "dispatch-room"
+  },
+  "productionRecordOnly": "Layers below are Muse's production record only. Gemini places the finished flattened panel image exactly per display metadata and never assembles, crops or recomposes layers. effects/* layers are baked into the finished image and have no separate file.",
+  "set": "dispatch-room"
+ },
+ "panel-ch11-unsigned-contract": {
+  "chapter": "Ch.11",
+  "moment": "Unsigned Contract pinned apart; payment withheld",
+  "backgroundShell": "backgrounds/armory-spiral-shell",
+  "skyLaw": "interior",
+  "layers": [
+   {
+    "sprite": "furniture/tool-shelves",
+    "role": "furniture",
+    "variant": null,
+    "x": 616,
+    "y": 130,
+    "w": 427,
+    "h": 430,
+    "groundY": 560,
+    "contactShadow": true
+   },
+   {
+    "sprite": "furniture/wall-gears",
+    "role": "furniture",
+    "variant": null,
+    "x": 28,
+    "y": 140,
+    "w": 375,
+    "h": 330,
+    "groundY": 470,
+    "contactShadow": true
+   },
+   {
+    "sprite": "furniture/workbench",
+    "role": "furniture",
+    "variant": null,
+    "x": 523,
+    "y": 810,
+    "w": 534,
+    "h": 430,
+    "groundY": 1240,
+    "contactShadow": true
+   },
+   {
+    "sprite": "furniture/desk-lamp",
+    "role": "furniture",
+    "variant": null,
+    "x": 884,
+    "y": 770,
+    "w": 161,
+    "h": 240,
+    "groundY": 1010,
+    "contactShadow": true
+   },
+   {
+    "sprite": "poses/lyra-looking-up",
+    "role": "character",
+    "variant": null,
+    "x": 201,
+    "y": 400,
+    "w": 458,
+    "h": 880,
+    "groundY": 1280,
+    "contactShadow": true
+   },
+   {
+    "sprite": "props/contract",
+    "role": "prop",
+    "variant": null,
+    "x": 396,
+    "y": 92,
+    "w": 608,
+    "h": 608,
+    "groundY": 700,
+    "contactShadow": false
+   },
+   {
+    "sprite": "characters/echo-7",
+    "role": "character",
+    "variant": null,
+    "x": 737,
+    "y": 750,
+    "w": 356,
+    "h": 520,
+    "groundY": 1270,
+    "contactShadow": true
+   }
+  ],
+  "pipeline": "Phase 3 picture-book panel: premade background plate (shell+furniture+Barnaby) + people/Echo-7 generated into scene fresh from premade character reference sprites, depicting chapter story moment; exported ONE flattened PNG; intermediates not kept; Gemini only places finished image",
+  "display": {
+   "file": "panels-layered/panel-ch11-unsigned-contract.png",
+   "width": 1080,
+   "height": 1440,
+   "aspect": "3:4",
+   "fit": "cover",
+   "crop": "center-safe; keep full 3:4 frame, never crop characters at edges",
+   "screen": "story panel (chapter opening/closing hook)",
+   "set": "armory-spiral"
+  },
+  "dialoguePairing": {
+   "speakers": [
+    "lyra",
+    "echo-7"
+   ],
+   "caption": "outside art (UI text below panel)",
+   "barnaby": "absent from this panel (not the reactor hall); at most its timing signal; never speaks"
+  },
+  "phase3": {
+   "file": "panels-layered/panel-ch11-unsigned-contract.png",
+   "width": 1080,
+   "height": 1440,
+   "storyBeat": "Unsigned Contract pinned apart; payment withheld",
+   "set": "armory-spiral"
+  },
+  "productionRecordOnly": "Layers below are Muse's production record only. Gemini places the finished flattened panel image exactly per display metadata and never assembles, crops or recomposes layers. effects/* layers are baked into the finished image and have no separate file.",
+  "set": "armory-spiral"
+ },
+ "panel-ch12-sister-signal": {
+  "chapter": "Ch.12",
+  "moment": "Sister Tower signal blinks three times, then waits",
+  "backgroundShell": "backgrounds/dispatch-room-shell",
+  "skyLaw": "ash",
+  "layers": [
+   {
+    "sprite": "furniture/signal-dish",
+    "role": "furniture",
+    "variant": null,
+    "x": 766,
+    "y": 620,
+    "w": 269,
+    "h": 560,
+    "groundY": 1180,
+    "contactShadow": true
+   },
+   {
+    "sprite": "poses/lyra-pointing",
+    "role": "character",
+    "variant": null,
+    "x": 168,
+    "y": 420,
+    "w": 565,
+    "h": 860,
+    "groundY": 1280,
+    "contactShadow": true
+   },
+   {
+    "sprite": "characters/echo-7",
+    "role": "character",
+    "variant": null,
+    "x": 522,
+    "y": 750,
+    "w": 356,
+    "h": 520,
+    "groundY": 1270,
+    "contactShadow": true
+   },
+   {
+    "sprite": "effects/rings",
+    "role": "effects",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1440,
+    "bakedIn": true,
+    "note": "baked into finished panel image; no separate asset file; do not render separately"
+   }
+  ],
+  "pipeline": "Phase 3 picture-book panel: premade background plate (shell+furniture+Barnaby) + people/Echo-7 generated into scene fresh from premade character reference sprites, depicting chapter story moment; exported ONE flattened PNG; intermediates not kept; Gemini only places finished image",
+  "display": {
+   "file": "panels-layered/panel-ch12-sister-signal.png",
+   "width": 1080,
+   "height": 1440,
+   "aspect": "3:4",
+   "fit": "cover",
+   "crop": "center-safe; keep full 3:4 frame, never crop characters at edges",
+   "screen": "story panel (chapter opening/closing hook)",
+   "set": "dispatch-room"
+  },
+  "dialoguePairing": {
+   "speakers": [
+    "lyra",
+    "echo-7"
+   ],
+   "caption": "outside art (UI text below panel)",
+   "barnaby": "absent from this panel (not the reactor hall); at most its timing signal; never speaks"
+  },
+  "phase3": {
+   "file": "panels-layered/panel-ch12-sister-signal.png",
+   "width": 1080,
+   "height": 1440,
+   "storyBeat": "Sister Tower signal blinks three times, then waits",
+   "set": "dispatch-room"
+  },
+  "productionRecordOnly": "Layers below are Muse's production record only. Gemini places the finished flattened panel image exactly per display metadata and never assembles, crops or recomposes layers. effects/* layers are baked into the finished image and have no separate file.",
+  "set": "dispatch-room"
+ },
+ "panel-ch12b-valley-starlight": {
+  "chapter": "Ch.12b",
+  "moment": "The valley that ran on starlight (historical, captioned 300 years ago)",
+  "backgroundShell": "backgrounds/valley-village-street-shell",
+  "skyLaw": "historical-blue (captioned history only)",
+  "layers": [
+   {
+    "sprite": "furniture/plant-pots",
+    "role": "furniture",
+    "variant": null,
+    "x": -37,
+    "y": 950,
+    "w": 354,
+    "h": 340,
+    "groundY": 1290,
+    "contactShadow": true
+   },
+   {
+    "sprite": "buildings/bakery",
+    "role": "building",
+    "variant": null,
+    "x": 72,
+    "y": 660,
+    "w": 416,
+    "h": 460,
+    "groundY": 1120,
+    "contactShadow": true
+   },
+   {
+    "sprite": "buildings/greenhouse",
+    "role": "building",
+    "variant": null,
+    "x": 506,
+    "y": 660,
+    "w": 547,
+    "h": 480,
+    "groundY": 1140,
+    "contactShadow": true
+   },
+   {
+    "sprite": "characters/lyra",
+    "role": "character",
+    "variant": null,
+    "x": 308,
+    "y": 720,
+    "w": 325,
+    "h": 640,
+    "groundY": 1360,
+    "contactShadow": true
+   },
+   {
+    "sprite": "characters/echo-7",
+    "role": "character",
+    "variant": null,
+    "x": 499,
+    "y": 910,
+    "w": 302,
+    "h": 440,
+    "groundY": 1350,
+    "contactShadow": true
+   },
+   {
+    "sprite": "effects/stars",
+    "role": "effects",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1440,
+    "bakedIn": true,
+    "note": "baked into finished panel image; no separate asset file; do not render separately"
+   }
+  ],
+  "pipeline": "Phase 3 picture-book panel: premade background plate (shell+furniture+Barnaby) + people/Echo-7 generated into scene fresh from premade character reference sprites, depicting chapter story moment; exported ONE flattened PNG; intermediates not kept; Gemini only places finished image",
+  "display": {
+   "file": "panels-layered/panel-ch12b-valley-starlight.png",
+   "width": 1080,
+   "height": 1440,
+   "aspect": "3:4",
+   "fit": "cover",
+   "crop": "center-safe; keep full 3:4 frame, never crop characters at edges",
+   "screen": "story panel (chapter opening/closing hook)",
+   "set": "valley-village-street"
+  },
+  "dialoguePairing": {
+   "speakers": [
+    "lyra",
+    "echo-7"
+   ],
+   "caption": "outside art (UI text below panel)",
+   "barnaby": "absent from this panel (not the reactor hall); at most its timing signal; never speaks"
+  },
+  "phase3": {
+   "file": "panels-layered/panel-ch12b-valley-starlight.png",
+   "width": 1080,
+   "height": 1440,
+   "storyBeat": "The valley that ran on starlight (historical, captioned 300 years ago)",
+   "set": "valley-village-street"
+  },
+  "productionRecordOnly": "Layers below are Muse's production record only. Gemini places the finished flattened panel image exactly per display metadata and never assembles, crops or recomposes layers. effects/* layers are baked into the finished image and have no separate file.",
+  "set": "valley-village-street"
+ },
+ "panel-ch13-through-night": {
+  "chapter": "Ch.13",
+  "moment": "Through the night: valley windows lit, someone awake",
+  "backgroundShell": "backgrounds/workshop-interior-shell",
+  "skyLaw": "ash (night)",
+  "layers": [
+   {
+    "sprite": "furniture/crates-barrel",
+    "role": "furniture",
+    "variant": null,
+    "x": -20,
+    "y": 970,
+    "w": 321,
+    "h": 320,
+    "groundY": 1290,
+    "contactShadow": true
+   },
+   {
+    "sprite": "furniture/hammock",
+    "role": "furniture",
+    "variant": null,
+    "x": 64,
+    "y": 840,
+    "w": 593,
+    "h": 500,
+    "groundY": 1340,
+    "contactShadow": true
+   },
+   {
+    "sprite": "generators/chrono-dynamo",
+    "role": "machine",
+    "variant": null,
+    "x": 750,
+    "y": 920,
+    "w": 400,
+    "h": 400,
+    "groundY": 1320,
+    "contactShadow": true
+   },
+   {
+    "sprite": "effects/darken",
+    "role": "effects",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1440,
+    "bakedIn": true,
+    "note": "baked into finished panel image; no separate asset file; do not render separately"
+   }
+  ],
+  "pipeline": "Phase 3 picture-book panel: premade background plate (shell+furniture+Barnaby) + people/Echo-7 generated into scene fresh from premade character reference sprites, depicting chapter story moment; exported ONE flattened PNG; intermediates not kept; Gemini only places finished image",
+  "display": {
+   "file": "panels-layered/panel-ch13-through-night.png",
+   "width": 1080,
+   "height": 1440,
+   "aspect": "3:4",
+   "fit": "cover",
+   "crop": "center-safe; keep full 3:4 frame, never crop characters at edges",
+   "screen": "story panel (chapter opening/closing hook)",
+   "set": "workshop-night"
+  },
+  "dialoguePairing": {
+   "speakers": [
+    "lyra",
+    "echo-7"
+   ],
+   "caption": "outside art (UI text below panel)",
+   "barnaby": "absent from this panel (not the reactor hall); at most its timing signal; never speaks"
+  },
+  "phase3": {
+   "file": "panels-layered/panel-ch13-through-night.png",
+   "width": 1080,
+   "height": 1440,
+   "storyBeat": "Through the night: valley windows lit, someone awake",
+   "set": "workshop-night"
+  },
+  "productionRecordOnly": "Layers below are Muse's production record only. Gemini places the finished flattened panel image exactly per display metadata and never assembles, crops or recomposes layers. effects/* layers are baked into the finished image and have no separate file.",
+  "set": "workshop-night"
+ },
+ "panel-ch14-night-shift": {
+  "chapter": "Ch.14",
+  "moment": "Night shift: crew rests, Barnaby keeps the beat alone",
+  "backgroundShell": "backgrounds/workshop-interior-shell",
+  "skyLaw": "interior",
+  "layers": [
+   {
+    "sprite": "furniture/tool-shelves",
+    "role": "furniture",
+    "variant": null,
+    "x": 616,
+    "y": 130,
+    "w": 427,
+    "h": 430,
+    "groundY": 560,
+    "contactShadow": true
+   },
+   {
+    "sprite": "furniture/wall-gears",
+    "role": "furniture",
+    "variant": null,
+    "x": 28,
+    "y": 140,
+    "w": 375,
+    "h": 330,
+    "groundY": 470,
+    "contactShadow": true
+   },
+   {
+    "sprite": "furniture/workbench",
+    "role": "furniture",
+    "variant": null,
+    "x": 523,
+    "y": 810,
+    "w": 534,
+    "h": 430,
+    "groundY": 1240,
+    "contactShadow": true
+   },
+   {
+    "sprite": "furniture/desk-lamp",
+    "role": "furniture",
+    "variant": null,
+    "x": 884,
+    "y": 770,
+    "w": 161,
+    "h": 240,
+    "groundY": 1010,
+    "contactShadow": true
+   },
+   {
+    "sprite": "furniture/hammock",
+    "role": "furniture",
+    "variant": null,
+    "x": 18,
+    "y": 680,
+    "w": 664,
+    "h": 560,
+    "groundY": 1240,
+    "contactShadow": true
+   },
+   {
+    "sprite": "poses/lyra-kneeling",
+    "role": "character",
+    "variant": null,
+    "x": 84,
+    "y": 640,
+    "w": 532,
+    "h": 640,
+    "groundY": 1280,
+    "contactShadow": true
+   },
+   {
+    "sprite": "barnaby/stage-3",
+    "role": "reactor-prop",
+    "variant": null,
+    "x": 438,
+    "y": 550,
+    "w": 585,
+    "h": 720,
+    "groundY": 1270,
+    "contactShadow": true,
+    "barnabyPlacement": {
+     "surface": "Foundry tap scene (reactor hall) only",
+     "position": "left foreground spot: x 2%-32% of scene width, bottom edge at 87% of scene height, height 30% of scene height, in front of the plain reactor-hall backdrop",
+     "tapArea": "exactly the same rectangle as the sprite (x 2%-32%, bottom 87%, height 30%); no other Barnaby tap target anywhere",
+     "pronoun": "it/its",
+     "role": "fixed main reactor prop, never a character/speaker/avatar/cast member"
+    }
+   },
+   {
+    "sprite": "characters/echo-7",
+    "role": "character",
+    "variant": "dim",
+    "x": 789,
+    "y": 810,
+    "w": 322,
+    "h": 470,
+    "groundY": 1280,
+    "contactShadow": true
+   },
+   {
+    "sprite": "effects/darken",
+    "role": "effects",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1440,
+    "bakedIn": true,
+    "note": "baked into finished panel image; no separate asset file; do not render separately"
+   },
+   {
+    "sprite": "effects/rings",
+    "role": "effects",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1440,
+    "bakedIn": true,
+    "note": "baked into finished panel image; no separate asset file; do not render separately"
+   }
+  ],
+  "pipeline": "Phase 3 picture-book panel: premade background plate (shell+furniture+Barnaby) + people/Echo-7 generated into scene fresh from premade character reference sprites, depicting chapter story moment; exported ONE flattened PNG; intermediates not kept; Gemini only places finished image",
+  "display": {
+   "file": "panels-layered/panel-ch14-night-shift.png",
+   "width": 1080,
+   "height": 1440,
+   "aspect": "3:4",
+   "fit": "cover",
+   "crop": "center-safe; keep full 3:4 frame, never crop characters at edges",
+   "screen": "story panel (chapter opening/closing hook)",
+   "set": "workshop-night"
+  },
+  "dialoguePairing": {
+   "speakers": [
+    "lyra",
+    "echo-7"
+   ],
+   "caption": "outside art (UI text below panel)",
+   "barnaby": "never speaks; no dialogue; reactor prop in its one reactor-hall spot only"
+  },
+  "phase3": {
+   "file": "panels-layered/panel-ch14-night-shift.png",
+   "width": 1080,
+   "height": 1440,
+   "storyBeat": "Night shift: crew rests, Barnaby keeps the beat alone",
+   "set": "workshop-night"
+  },
+  "productionRecordOnly": "Layers below are Muse's production record only. Gemini places the finished flattened panel image exactly per display metadata and never assembles, crops or recomposes layers. effects/* layers are baked into the finished image and have no separate file.",
+  "set": "workshop-night"
+ },
+ "panel-ch15-roof-shutter": {
+  "chapter": "Ch.15",
+  "moment": "Roof shutter strains; one-star era begins",
+  "backgroundShell": "backgrounds/observatory-underside-shell",
+  "skyLaw": "one-star",
+  "layers": [
+   {
+    "sprite": "furniture/plant-pots",
+    "role": "furniture",
+    "variant": null,
+    "x": -27,
+    "y": 960,
+    "w": 354,
+    "h": 340,
+    "groundY": 1300,
+    "contactShadow": true
+   },
+   {
+    "sprite": "furniture/crates-barrel",
+    "role": "furniture",
+    "variant": null,
+    "x": 774,
+    "y": 950,
+    "w": 331,
+    "h": 330,
+    "groundY": 1280,
+    "contactShadow": true
+   },
+   {
+    "sprite": "poses/lyra-looking-up",
+    "role": "character",
+    "variant": null,
+    "x": 240,
+    "y": 360,
+    "w": 479,
+    "h": 920,
+    "groundY": 1280,
+    "contactShadow": true
+   },
+   {
+    "sprite": "poses/echo-7-pointing",
+    "role": "character",
+    "variant": null,
+    "x": 572,
+    "y": 730,
+    "w": 416,
+    "h": 540,
+    "groundY": 1270,
+    "contactShadow": true
+   },
+   {
+    "sprite": "cores/tesla-pylon",
+    "role": "machine",
+    "variant": null,
+    "x": 715,
+    "y": 780,
+    "w": 460,
+    "h": 460,
+    "groundY": 1240,
+    "contactShadow": true
+   },
+   {
+    "sprite": "effects/star",
+    "role": "effects",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1440,
+    "bakedIn": true,
+    "note": "baked into finished panel image; no separate asset file; do not render separately"
+   }
+  ],
+  "pipeline": "Phase 3 picture-book panel: premade background plate (shell+furniture+Barnaby) + people/Echo-7 generated into scene fresh from premade character reference sprites, depicting chapter story moment; exported ONE flattened PNG; intermediates not kept; Gemini only places finished image",
+  "display": {
+   "file": "panels-layered/panel-ch15-roof-shutter.png",
+   "width": 1080,
+   "height": 1440,
+   "aspect": "3:4",
+   "fit": "cover",
+   "crop": "center-safe; keep full 3:4 frame, never crop characters at edges",
+   "screen": "story panel (chapter opening/closing hook)",
+   "set": "observatory-underside"
+  },
+  "dialoguePairing": {
+   "speakers": [
+    "lyra",
+    "echo-7"
+   ],
+   "caption": "outside art (UI text below panel)",
+   "barnaby": "absent from this panel (not the reactor hall); at most its timing signal; never speaks"
+  },
+  "phase3": {
+   "file": "panels-layered/panel-ch15-roof-shutter.png",
+   "width": 1080,
+   "height": 1440,
+   "storyBeat": "Roof shutter strains; one-star era begins",
+   "set": "observatory-underside"
+  },
+  "productionRecordOnly": "Layers below are Muse's production record only. Gemini places the finished flattened panel image exactly per display metadata and never assembles, crops or recomposes layers. effects/* layers are baked into the finished image and have no separate file.",
+  "set": "observatory-underside"
+ },
+ "panel-ch16-one-star": {
+  "locationPlate": "roof-arch",
+  "layers": [
+   {
+    "sprite": "characters/lyra",
+    "x": 205,
+    "y": 375,
+    "w": 497,
+    "h": 979
+   },
+   {
+    "sprite": "characters/echo-7",
+    "x": 568,
+    "y": 807,
+    "w": 375,
+    "h": 547
+   }
+  ],
+  "pipeline": "Phase 3 picture-book panel: premade background plate (shell+furniture+Barnaby) + people/Echo-7 generated into scene fresh from premade character reference sprites, depicting chapter story moment; exported ONE flattened PNG; intermediates not kept; Gemini only places finished image",
+  "chapter": "Ch.16",
+  "moment": "A star, probably (Phase 1 plate-composed)",
+  "skyLaw": "one-star",
+  "dialoguePairing": {
+   "speakers": [
+    "lyra",
+    "echo-7"
+   ],
+   "caption": "outside art (UI text below panel)",
+   "barnaby": "absent from this panel (not the reactor hall); at most its timing signal; never speaks"
+  },
+  "backgroundShell": "backgrounds/roof-arch-shell",
+  "display": {
+   "file": "panels-layered/panel-ch16-one-star.png",
+   "width": 1080,
+   "height": 1440,
+   "aspect": "3:4",
+   "fit": "cover",
+   "crop": "center-safe; keep full 3:4 frame",
+   "screen": "story panel (chapter opening/closing hook)",
+   "set": "roof-deck-arch"
+  },
+  "phase3": {
+   "file": "panels-layered/panel-ch16-one-star.png",
+   "width": 1080,
+   "height": 1440,
+   "storyBeat": "A star, probably (Phase 1 plate-composed)",
+   "set": "roof-deck-arch"
+  },
+  "productionRecordOnly": "Layers below are Muse's production record only. Gemini places the finished flattened panel image exactly per display metadata and never assembles, crops or recomposes layers. effects/* layers are baked into the finished image and have no separate file.",
+  "set": "roof-deck-arch"
+ },
+ "panel-ch17-the-arch": {
+  "chapter": "Ch.17",
+  "moment": "The Arch: starlight band, slippers silhouette beyond",
+  "backgroundShell": "backgrounds/roof-arch-shell",
+  "skyLaw": "arch-band",
+  "layers": [
+   {
+    "sprite": "furniture/plant-pots",
+    "role": "furniture",
+    "variant": null,
+    "x": -27,
+    "y": 960,
+    "w": 354,
+    "h": 340,
+    "groundY": 1300,
+    "contactShadow": true
+   },
+   {
+    "sprite": "furniture/crates-barrel",
+    "role": "furniture",
+    "variant": null,
+    "x": 774,
+    "y": 950,
+    "w": 331,
+    "h": 330,
+    "groundY": 1280,
+    "contactShadow": true
+   },
+   {
+    "sprite": "effects/arch",
+    "role": "effects",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1440,
+    "bakedIn": true,
+    "note": "baked into finished panel image; no separate asset file; do not render separately"
+   },
+   {
+    "sprite": "generators/astral-condenser",
+    "role": "machine",
+    "variant": null,
+    "x": 610,
+    "y": 700,
+    "w": 520,
+    "h": 520,
+    "groundY": 1220,
+    "contactShadow": true
+   },
+   {
+    "sprite": "poses/vex-gesturing",
+    "role": "character",
+    "variant": "dim",
+    "x": 356,
+    "y": 500,
+    "w": 509,
+    "h": 620,
+    "groundY": 1120,
+    "contactShadow": true
+   },
+   {
+    "sprite": "poses/lyra-pointing",
+    "role": "character",
+    "variant": null,
+    "x": 11,
+    "y": 400,
+    "w": 578,
+    "h": 880,
+    "groundY": 1280,
+    "contactShadow": true
+   },
+   {
+    "sprite": "characters/echo-7",
+    "role": "character",
+    "variant": null,
+    "x": 348,
+    "y": 780,
+    "w": 343,
+    "h": 500,
+    "groundY": 1280,
+    "contactShadow": true
+   }
+  ],
+  "pipeline": "Phase 3 picture-book panel: premade background plate (shell+furniture+Barnaby) + people/Echo-7 generated into scene fresh from premade character reference sprites, depicting chapter story moment; exported ONE flattened PNG; intermediates not kept; Gemini only places finished image",
+  "display": {
+   "file": "panels-layered/panel-ch17-the-arch.png",
+   "width": 1080,
+   "height": 1440,
+   "aspect": "3:4",
+   "fit": "cover",
+   "crop": "center-safe; keep full 3:4 frame, never crop characters at edges",
+   "screen": "story panel (chapter opening/closing hook)",
+   "set": "roof-deck-arch"
+  },
+  "dialoguePairing": {
+   "speakers": [
+    "lyra",
+    "echo-7"
+   ],
+   "caption": "outside art (UI text below panel)",
+   "barnaby": "absent from this panel (not the reactor hall); at most its timing signal; never speaks"
+  },
+  "phase3": {
+   "file": "panels-layered/panel-ch17-the-arch.png",
+   "width": 1080,
+   "height": 1440,
+   "storyBeat": "The Arch: starlight band, slippers silhouette beyond",
+   "set": "roof-deck-arch"
+  },
+  "productionRecordOnly": "Layers below are Muse's production record only. Gemini places the finished flattened panel image exactly per display metadata and never assembles, crops or recomposes layers. effects/* layers are baked into the finished image and have no separate file.",
+  "set": "roof-deck-arch"
+ },
+ "panel-ch18-doorbell": {
+  "chapter": "Ch.18",
+  "moment": "The doorbell: intercom crackles live first time",
+  "backgroundShell": "backgrounds/roof-arch-shell",
+  "skyLaw": "arch-band / interior",
+  "layers": [
+   {
+    "sprite": "furniture/cryo-pod",
+    "role": "furniture",
+    "variant": null,
+    "x": 561,
+    "y": 430,
+    "w": 588,
+    "h": 780,
+    "groundY": 1210,
+    "contactShadow": true
+   },
+   {
+    "sprite": "furniture/intercom-speaker",
+    "role": "furniture",
+    "variant": null,
+    "x": 70,
+    "y": 260,
+    "w": 221,
+    "h": 380,
+    "groundY": 640,
+    "contactShadow": true
+   },
+   {
+    "sprite": "furniture/intercom-speaker",
+    "role": "fixture",
+    "variant": null,
+    "x": 144,
+    "y": 260,
+    "w": 372,
+    "h": 640,
+    "groundY": 900,
+    "contactShadow": false
+   },
+   {
+    "sprite": "props/ascension-arch",
+    "role": "prop",
+    "variant": null,
+    "x": 440,
+    "y": 600,
+    "w": 520,
+    "h": 520,
+    "groundY": 1120,
+    "contactShadow": true
+   },
+   {
+    "sprite": "characters/lyra",
+    "role": "character",
+    "variant": null,
+    "x": -28,
+    "y": 470,
+    "w": 416,
+    "h": 820,
+    "groundY": 1290,
+    "contactShadow": true
+   },
+   {
+    "sprite": "poses/echo-7-pointing",
+    "role": "character",
+    "variant": null,
+    "x": 327,
+    "y": 780,
+    "w": 386,
+    "h": 500,
+    "groundY": 1280,
+    "contactShadow": true
+   },
+   {
+    "sprite": "effects/waveform",
+    "role": "effects",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1440,
+    "bakedIn": true,
+    "note": "baked into finished panel image; no separate asset file; do not render separately"
+   }
+  ],
+  "pipeline": "Phase 3 picture-book panel: premade background plate (shell+furniture+Barnaby) + people/Echo-7 generated into scene fresh from premade character reference sprites, depicting chapter story moment; exported ONE flattened PNG; intermediates not kept; Gemini only places finished image",
+  "display": {
+   "file": "panels-layered/panel-ch18-doorbell.png",
+   "width": 1080,
+   "height": 1440,
+   "aspect": "3:4",
+   "fit": "cover",
+   "crop": "center-safe; keep full 3:4 frame, never crop characters at edges",
+   "screen": "story panel (chapter opening/closing hook)",
+   "set": "roof-deck-arch"
+  },
+  "dialoguePairing": {
+   "speakers": [
+    "lyra",
+    "echo-7",
+    "vex-cryo"
+   ],
+   "caption": "outside art (UI text below panel)",
+   "barnaby": "absent from this panel (not the reactor hall); at most its timing signal; never speaks"
+  },
+  "phase3": {
+   "file": "panels-layered/panel-ch18-doorbell.png",
+   "width": 1080,
+   "height": 1440,
+   "storyBeat": "The doorbell: intercom crackles live first time",
+   "set": "roof-deck-arch"
+  },
+  "productionRecordOnly": "Layers below are Muse's production record only. Gemini places the finished flattened panel image exactly per display metadata and never assembles, crops or recomposes layers. effects/* layers are baked into the finished image and have no separate file.",
+  "set": "roof-deck-arch"
+ },
+ "panel-ch19-intercom": {
+  "locationPlate": "cryo-bay-interior",
+  "layers": [
+   {
+    "sprite": "characters/lyra",
+    "x": 104,
+    "y": 404,
+    "w": 482,
+    "h": 950
+   },
+   {
+    "sprite": "characters/echo-7",
+    "x": 438,
+    "y": 807,
+    "w": 375,
+    "h": 547
+   }
+  ],
+  "pipeline": "Phase 3 picture-book panel: premade background plate (shell+furniture+Barnaby) + people/Echo-7 generated into scene fresh from premade character reference sprites, depicting chapter story moment; exported ONE flattened PNG; intermediates not kept; Gemini only places finished image",
+  "chapter": "Ch.19",
+  "moment": "Intercom confession (Phase 1 plate-composed)",
+  "skyLaw": "interior (no sky)",
+  "dialoguePairing": {
+   "speakers": [
+    "lyra",
+    "echo-7",
+    "vex-cryo"
+   ],
+   "caption": "outside art (UI text below panel)",
+   "barnaby": "absent from this panel (not the reactor hall); at most its timing signal; never speaks"
+  },
+  "backgroundShell": "backgrounds/cryo-bay-interior-shell",
+  "display": {
+   "file": "panels-layered/panel-ch19-intercom.png",
+   "width": 1080,
+   "height": 1440,
+   "aspect": "3:4",
+   "fit": "cover",
+   "crop": "center-safe; keep full 3:4 frame",
+   "screen": "story panel (chapter opening/closing hook)",
+   "set": "cryo-bay"
+  },
+  "phase3": {
+   "file": "panels-layered/panel-ch19-intercom.png",
+   "width": 1080,
+   "height": 1440,
+   "storyBeat": "Intercom confession (Phase 1 plate-composed)",
+   "set": "cryo-bay"
+  },
+  "productionRecordOnly": "Layers below are Muse's production record only. Gemini places the finished flattened panel image exactly per display metadata and never assembles, crops or recomposes layers. effects/* layers are baked into the finished image and have no separate file.",
+  "set": "cryo-bay"
+ },
+ "panel-ch19b-council-flashback": {
+  "chapter": "Ch.19b",
+  "moment": "Council vs Vex flashback (historical, told by Vex)",
+  "backgroundShell": "backgrounds/council-chamber-shell",
+  "skyLaw": "interior (historical)",
+  "layers": [
+   {
+    "sprite": "furniture/council-table",
+    "role": "furniture",
+    "variant": null,
+    "x": 203,
+    "y": 930,
+    "w": 674,
+    "h": 470,
+    "groundY": 1400,
+    "contactShadow": true
+   },
+   {
+    "sprite": "furniture/council-chair",
+    "role": "furniture",
+    "variant": null,
+    "x": -37,
+    "y": 680,
+    "w": 354,
+    "h": 560,
+    "groundY": 1240,
+    "contactShadow": true
+   },
+   {
+    "sprite": "furniture/council-chair",
+    "role": "furniture",
+    "variant": null,
+    "x": 768,
+    "y": 680,
+    "w": 354,
+    "h": 560,
+    "groundY": 1240,
+    "contactShadow": true
+   },
+   {
+    "sprite": "characters/council",
+    "role": "character",
+    "variant": null,
+    "x": 23,
+    "y": 280,
+    "w": 614,
+    "h": 980,
+    "groundY": 1260,
+    "contactShadow": true
+   },
+   {
+    "sprite": "characters/vex-cassette",
+    "role": "character",
+    "variant": "silhouette",
+    "x": 560,
+    "y": 600,
+    "w": 280,
+    "h": 640,
+    "groundY": 1240,
+    "contactShadow": true
+   },
+   {
+    "sprite": "props/contract",
+    "role": "prop",
+    "variant": null,
+    "x": 710,
+    "y": 380,
+    "w": 380,
+    "h": 380,
+    "groundY": 760,
+    "contactShadow": false
+   },
+   {
+    "sprite": "effects/darken",
+    "role": "effects",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1440,
+    "bakedIn": true,
+    "note": "baked into finished panel image; no separate asset file; do not render separately"
+   }
+  ],
+  "pipeline": "Phase 3 picture-book panel: premade background plate (shell+furniture+Barnaby) + people/Echo-7 generated into scene fresh from premade character reference sprites, depicting chapter story moment; exported ONE flattened PNG; intermediates not kept; Gemini only places finished image",
+  "display": {
+   "file": "panels-layered/panel-ch19b-council-flashback.png",
+   "width": 1080,
+   "height": 1440,
+   "aspect": "3:4",
+   "fit": "cover",
+   "crop": "center-safe; keep full 3:4 frame, never crop characters at edges",
+   "screen": "story panel (chapter opening/closing hook)",
+   "set": "council-chamber"
+  },
+  "dialoguePairing": {
+   "speakers": [
+    "vex-cryo"
+   ],
+   "caption": "outside art (UI text below panel)",
+   "barnaby": "absent from this panel (not the reactor hall); at most its timing signal; never speaks",
+   "council": "Council never speaks: its words arrive as letter/memo text (no avatar, no dialogue line)"
+  },
+  "phase3": {
+   "file": "panels-layered/panel-ch19b-council-flashback.png",
+   "width": 1080,
+   "height": 1440,
+   "storyBeat": "Council vs Vex flashback (historical, told by Vex)",
+   "set": "council-chamber"
+  },
+  "productionRecordOnly": "Layers below are Muse's production record only. Gemini places the finished flattened panel image exactly per display metadata and never assembles, crops or recomposes layers. effects/* layers are baked into the finished image and have no separate file.",
+  "set": "council-chamber"
+ },
+ "panel-ch20-cactus-seniority": {
+  "chapter": "Ch.20",
+  "moment": "Cactus seniority: helmeted cactus on the intercom",
+  "backgroundShell": "backgrounds/cryo-bay-interior-shell",
+  "skyLaw": "interior",
+  "layers": [
+   {
+    "sprite": "furniture/cryo-pod",
+    "role": "furniture",
+    "variant": null,
+    "x": 561,
+    "y": 430,
+    "w": 588,
+    "h": 780,
+    "groundY": 1210,
+    "contactShadow": true
+   },
+   {
+    "sprite": "furniture/intercom-speaker",
+    "role": "furniture",
+    "variant": null,
+    "x": 70,
+    "y": 260,
+    "w": 221,
+    "h": 380,
+    "groundY": 640,
+    "contactShadow": true
+   },
+   {
+    "sprite": "furniture/intercom-speaker",
+    "role": "fixture",
+    "variant": null,
+    "x": 202,
+    "y": 300,
+    "w": 395,
+    "h": 680,
+    "groundY": 980,
+    "contactShadow": false
+   },
+   {
+    "sprite": "furniture/desk-cactus-unflowered",
+    "role": "prop",
+    "variant": null,
+    "x": 262,
+    "y": 260,
+    "w": 275,
+    "h": 300,
+    "groundY": 560,
+    "contactShadow": true
+   },
+   {
+    "sprite": "poses/vex-cryo-frosted",
+    "role": "character",
+    "variant": "soft",
+    "x": 732,
+    "y": 460,
+    "w": 297,
+    "h": 760,
+    "groundY": 1220,
+    "contactShadow": true
+   },
+   {
+    "sprite": "characters/lyra",
+    "role": "character",
+    "variant": null,
+    "x": -44,
+    "y": 450,
+    "w": 427,
+    "h": 840,
+    "groundY": 1290,
+    "contactShadow": true
+   },
+   {
+    "sprite": "characters/echo-7",
+    "role": "character",
+    "variant": null,
+    "x": 472,
+    "y": 760,
+    "w": 356,
+    "h": 520,
+    "groundY": 1280,
+    "contactShadow": true
+   }
+  ],
+  "pipeline": "Phase 3 picture-book panel: premade background plate (shell+furniture+Barnaby) + people/Echo-7 generated into scene fresh from premade character reference sprites, depicting chapter story moment; exported ONE flattened PNG; intermediates not kept; Gemini only places finished image",
+  "display": {
+   "file": "panels-layered/panel-ch20-cactus-seniority.png",
+   "width": 1080,
+   "height": 1440,
+   "aspect": "3:4",
+   "fit": "cover",
+   "crop": "center-safe; keep full 3:4 frame, never crop characters at edges",
+   "screen": "story panel (chapter opening/closing hook)",
+   "set": "cryo-bay"
+  },
+  "dialoguePairing": {
+   "speakers": [
+    "lyra",
+    "echo-7",
+    "vex-cryo"
+   ],
+   "caption": "outside art (UI text below panel)",
+   "barnaby": "absent from this panel (not the reactor hall); at most its timing signal; never speaks"
+  },
+  "phase3": {
+   "file": "panels-layered/panel-ch20-cactus-seniority.png",
+   "width": 1080,
+   "height": 1440,
+   "storyBeat": "Cactus seniority: helmeted cactus on the intercom",
+   "set": "cryo-bay"
+  },
+  "productionRecordOnly": "Layers below are Muse's production record only. Gemini places the finished flattened panel image exactly per display metadata and never assembles, crops or recomposes layers. effects/* layers are baked into the finished image and have no separate file.",
+  "set": "cryo-bay"
+ },
+ "panel-ch21-bending-gravity": {
+  "chapter": "Ch.21",
+  "moment": "Bending gravity: Singularity Array strains the governor",
+  "backgroundShell": "backgrounds/workshop-interior-shell",
+  "skyLaw": "interior (arch-band window)",
+  "layers": [
+   {
+    "sprite": "furniture/crates-barrel",
+    "role": "furniture",
+    "variant": null,
+    "x": -10,
+    "y": 820,
+    "w": 361,
+    "h": 360,
+    "groundY": 1180,
+    "contactShadow": true
+   },
+   {
+    "sprite": "furniture/gauge-console",
+    "role": "furniture",
+    "variant": null,
+    "x": 712,
+    "y": 690,
+    "w": 385,
+    "h": 430,
+    "groundY": 1120,
+    "contactShadow": true
+   },
+   {
+    "sprite": "effects/arch",
+    "role": "effects",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1440,
+    "bakedIn": true,
+    "note": "baked into finished panel image; no separate asset file; do not render separately"
+   },
+   {
+    "sprite": "barnaby/stage-5",
+    "role": "reactor-prop",
+    "variant": null,
+    "x": -52,
+    "y": 640,
+    "w": 504,
+    "h": 620,
+    "groundY": 1260,
+    "contactShadow": true,
+    "barnabyPlacement": {
+     "surface": "Foundry tap scene (reactor hall) only",
+     "position": "left foreground spot: x 2%-32% of scene width, bottom edge at 87% of scene height, height 30% of scene height, in front of the plain reactor-hall backdrop",
+     "tapArea": "exactly the same rectangle as the sprite (x 2%-32%, bottom 87%, height 30%); no other Barnaby tap target anywhere",
+     "pronoun": "it/its",
+     "role": "fixed main reactor prop, never a character/speaker/avatar/cast member"
+    }
+   },
+   {
+    "sprite": "generators/singularity-array",
+    "role": "machine",
+    "variant": null,
+    "x": 240,
+    "y": 580,
+    "w": 640,
+    "h": 640,
+    "groundY": 1220,
+    "contactShadow": true
+   },
+   {
+    "sprite": "poses/lyra-pointing",
+    "role": "character",
+    "variant": null,
+    "x": 568,
+    "y": 420,
+    "w": 565,
+    "h": 860,
+    "groundY": 1280,
+    "contactShadow": true
+   },
+   {
+    "sprite": "characters/echo-7",
+    "role": "character",
+    "variant": null,
+    "x": 830,
+    "y": 830,
+    "w": 309,
+    "h": 450,
+    "groundY": 1280,
+    "contactShadow": true
+   },
+   {
+    "sprite": "props/crowbar",
+    "role": "prop",
+    "variant": null,
+    "x": 549,
+    "y": 138,
+    "w": 422,
+    "h": 422,
+    "groundY": 560,
+    "contactShadow": false
+   }
+  ],
+  "pipeline": "Phase 3 picture-book panel: premade background plate (shell+furniture+Barnaby) + people/Echo-7 generated into scene fresh from premade character reference sprites, depicting chapter story moment; exported ONE flattened PNG; intermediates not kept; Gemini only places finished image",
+  "display": {
+   "file": "panels-layered/panel-ch21-bending-gravity.png",
+   "width": 1080,
+   "height": 1440,
+   "aspect": "3:4",
+   "fit": "cover",
+   "crop": "center-safe; keep full 3:4 frame, never crop characters at edges",
+   "screen": "story panel (chapter opening/closing hook)",
+   "set": "workshop"
+  },
+  "dialoguePairing": {
+   "speakers": [
+    "lyra",
+    "echo-7",
+    "vex-cryo"
+   ],
+   "caption": "outside art (UI text below panel)",
+   "barnaby": "never speaks; no dialogue; reactor prop in its one reactor-hall spot only"
+  },
+  "phase3": {
+   "file": "panels-layered/panel-ch21-bending-gravity.png",
+   "width": 1080,
+   "height": 1440,
+   "storyBeat": "Bending gravity: Singularity Array strains the governor",
+   "set": "workshop"
+  },
+  "productionRecordOnly": "Layers below are Muse's production record only. Gemini places the finished flattened panel image exactly per display metadata and never assembles, crops or recomposes layers. effects/* layers are baked into the finished image and have no separate file.",
+  "set": "workshop"
+ },
+ "panel-ch22-council-memo": {
+  "chapter": "Ch.22",
+  "moment": "Council memo by gravity mail; Gerald named, flagged",
+  "backgroundShell": "backgrounds/workshop-interior-shell",
+  "skyLaw": "interior (arch-band window)",
+  "layers": [
+   {
+    "sprite": "furniture/tool-shelves",
+    "role": "furniture",
+    "variant": null,
+    "x": 616,
+    "y": 130,
+    "w": 427,
+    "h": 430,
+    "groundY": 560,
+    "contactShadow": true
+   },
+   {
+    "sprite": "furniture/wall-gears",
+    "role": "furniture",
+    "variant": null,
+    "x": 28,
+    "y": 140,
+    "w": 375,
+    "h": 330,
+    "groundY": 470,
+    "contactShadow": true
+   },
+   {
+    "sprite": "furniture/workbench",
+    "role": "furniture",
+    "variant": null,
+    "x": 523,
+    "y": 810,
+    "w": 534,
+    "h": 430,
+    "groundY": 1240,
+    "contactShadow": true
+   },
+   {
+    "sprite": "furniture/desk-lamp",
+    "role": "furniture",
+    "variant": null,
+    "x": 884,
+    "y": 770,
+    "w": 161,
+    "h": 240,
+    "groundY": 1010,
+    "contactShadow": true
+   },
+   {
+    "sprite": "effects/arch",
+    "role": "effects",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1440,
+    "bakedIn": true,
+    "note": "baked into finished panel image; no separate asset file; do not render separately"
+   },
+   {
+    "sprite": "props/contract",
+    "role": "prop",
+    "variant": null,
+    "x": 289,
+    "y": 148,
+    "w": 502,
+    "h": 502,
+    "groundY": 650,
+    "contactShadow": false
+   },
+   {
+    "sprite": "characters/lyra",
+    "role": "character",
+    "variant": null,
+    "x": 116,
+    "y": 450,
+    "w": 427,
+    "h": 840,
+    "groundY": 1290,
+    "contactShadow": true
+   },
+   {
+    "sprite": "poses/echo-7-pointing",
+    "role": "character",
+    "variant": null,
+    "x": 562,
+    "y": 740,
+    "w": 416,
+    "h": 540,
+    "groundY": 1280,
+    "contactShadow": true
+   },
+   {
+    "sprite": "characters/gerald",
+    "role": "character",
+    "variant": null,
+    "x": 744,
+    "y": 680,
+    "w": 401,
+    "h": 560,
+    "groundY": 1240,
+    "contactShadow": true
+   },
+   {
+    "sprite": "effects/envelopes",
+    "role": "effects",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1440,
+    "bakedIn": true,
+    "note": "baked into finished panel image; no separate asset file; do not render separately"
+   }
+  ],
+  "pipeline": "Phase 3 picture-book panel: premade background plate (shell+furniture+Barnaby) + people/Echo-7 generated into scene fresh from premade character reference sprites, depicting chapter story moment; exported ONE flattened PNG; intermediates not kept; Gemini only places finished image",
+  "display": {
+   "file": "panels-layered/panel-ch22-council-memo.png",
+   "width": 1080,
+   "height": 1440,
+   "aspect": "3:4",
+   "fit": "cover",
+   "crop": "center-safe; keep full 3:4 frame, never crop characters at edges",
+   "screen": "story panel (chapter opening/closing hook)",
+   "set": "workshop"
+  },
+  "dialoguePairing": {
+   "speakers": [
+    "lyra",
+    "echo-7",
+    "vex-cryo"
+   ],
+   "caption": "outside art (UI text below panel)",
+   "barnaby": "absent from this panel (not the reactor hall); at most its timing signal; never speaks"
+  },
+  "phase3": {
+   "file": "panels-layered/panel-ch22-council-memo.png",
+   "width": 1080,
+   "height": 1440,
+   "storyBeat": "Council memo by gravity mail; Gerald named, flagged",
+   "set": "workshop"
+  },
+  "productionRecordOnly": "Layers below are Muse's production record only. Gemini places the finished flattened panel image exactly per display metadata and never assembles, crops or recomposes layers. effects/* layers are baked into the finished image and have no separate file.",
+  "set": "workshop"
+ },
+ "panel-ch23-lightning": {
+  "chapter": "Ch.23",
+  "moment": "Lightning curls Echo-7's antenna permanently",
+  "backgroundShell": "backgrounds/roof-arch-shell",
+  "skyLaw": "arch-band",
+  "layers": [
+   {
+    "sprite": "furniture/plant-pots",
+    "role": "furniture",
+    "variant": null,
+    "x": -27,
+    "y": 960,
+    "w": 354,
+    "h": 340,
+    "groundY": 1300,
+    "contactShadow": true
+   },
+   {
+    "sprite": "furniture/crates-barrel",
+    "role": "furniture",
+    "variant": null,
+    "x": 774,
+    "y": 950,
+    "w": 331,
+    "h": 330,
+    "groundY": 1280,
+    "contactShadow": true
+   },
+   {
+    "sprite": "effects/arch",
+    "role": "effects",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1440,
+    "bakedIn": true,
+    "note": "baked into finished panel image; no separate asset file; do not render separately"
+   },
+   {
+    "sprite": "characters/lyra",
+    "role": "character",
+    "variant": null,
+    "x": 196,
+    "y": 400,
+    "w": 447,
+    "h": 880,
+    "groundY": 1280,
+    "contactShadow": true
+   },
+   {
+    "sprite": "poses/echo-7-alarmed-curled",
+    "role": "character",
+    "variant": null,
+    "x": 430,
+    "y": 580,
+    "w": 600,
+    "h": 700,
+    "groundY": 1280,
+    "contactShadow": true
+   },
+   {
+    "sprite": "cores/tesla-pylon",
+    "role": "machine",
+    "variant": null,
+    "x": 710,
+    "y": 760,
+    "w": 480,
+    "h": 480,
+    "groundY": 1240,
+    "contactShadow": true
+   },
+   {
+    "sprite": "effects/lightning",
+    "role": "effects",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1440,
+    "bakedIn": true,
+    "note": "baked into finished panel image; no separate asset file; do not render separately"
+   }
+  ],
+  "pipeline": "Phase 3 picture-book panel: premade background plate (shell+furniture+Barnaby) + people/Echo-7 generated into scene fresh from premade character reference sprites, depicting chapter story moment; exported ONE flattened PNG; intermediates not kept; Gemini only places finished image",
+  "display": {
+   "file": "panels-layered/panel-ch23-lightning.png",
+   "width": 1080,
+   "height": 1440,
+   "aspect": "3:4",
+   "fit": "cover",
+   "crop": "center-safe; keep full 3:4 frame, never crop characters at edges",
+   "screen": "story panel (chapter opening/closing hook)",
+   "set": "roof-deck-arch"
+  },
+  "dialoguePairing": {
+   "speakers": [
+    "lyra",
+    "echo-7"
+   ],
+   "caption": "outside art (UI text below panel)",
+   "barnaby": "absent from this panel (not the reactor hall); at most its timing signal; never speaks"
+  },
+  "phase3": {
+   "file": "panels-layered/panel-ch23-lightning.png",
+   "width": 1080,
+   "height": 1440,
+   "storyBeat": "Lightning curls Echo-7's antenna permanently",
+   "set": "roof-deck-arch"
+  },
+  "productionRecordOnly": "Layers below are Muse's production record only. Gemini places the finished flattened panel image exactly per display metadata and never assembles, crops or recomposes layers. effects/* layers are baked into the finished image and have no separate file.",
+  "set": "roof-deck-arch"
+ },
+ "panel-ch24-rule-one": {
+  "chapter": "Ch.24",
+  "moment": "Rule Number One: manual as shield, Rule #2 in purple ink",
+  "backgroundShell": "backgrounds/vault-interior-shell",
+  "skyLaw": "interior (arch-band window)",
+  "layers": [
+   {
+    "sprite": "furniture/tool-shelves",
+    "role": "furniture",
+    "variant": null,
+    "x": 616,
+    "y": 130,
+    "w": 427,
+    "h": 430,
+    "groundY": 560,
+    "contactShadow": true
+   },
+   {
+    "sprite": "furniture/wall-gears",
+    "role": "furniture",
+    "variant": null,
+    "x": 28,
+    "y": 140,
+    "w": 375,
+    "h": 330,
+    "groundY": 470,
+    "contactShadow": true
+   },
+   {
+    "sprite": "furniture/workbench",
+    "role": "furniture",
+    "variant": null,
+    "x": 523,
+    "y": 810,
+    "w": 534,
+    "h": 430,
+    "groundY": 1240,
+    "contactShadow": true
+   },
+   {
+    "sprite": "furniture/desk-lamp",
+    "role": "furniture",
+    "variant": null,
+    "x": 884,
+    "y": 770,
+    "w": 161,
+    "h": 240,
+    "groundY": 1010,
+    "contactShadow": true
+   },
+   {
+    "sprite": "effects/arch",
+    "role": "effects",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1440,
+    "bakedIn": true,
+    "note": "baked into finished panel image; no separate asset file; do not render separately"
+   },
+   {
+    "sprite": "props/safety-manual",
+    "role": "prop",
+    "variant": null,
+    "x": 265,
+    "y": 180,
+    "w": 510,
+    "h": 510,
+    "groundY": 690,
+    "contactShadow": false
+   },
+   {
+    "sprite": "poses/echo-7-alarmed-curled",
+    "role": "character",
+    "variant": null,
+    "x": 543,
+    "y": 680,
+    "w": 514,
+    "h": 600,
+    "groundY": 1280,
+    "contactShadow": true
+   },
+   {
+    "sprite": "characters/lyra",
+    "role": "character",
+    "variant": null,
+    "x": 116,
+    "y": 450,
+    "w": 427,
+    "h": 840,
+    "groundY": 1290,
+    "contactShadow": true
+   }
+  ],
+  "pipeline": "Phase 3 picture-book panel: premade background plate (shell+furniture+Barnaby) + people/Echo-7 generated into scene fresh from premade character reference sprites, depicting chapter story moment; exported ONE flattened PNG; intermediates not kept; Gemini only places finished image",
+  "display": {
+   "file": "panels-layered/panel-ch24-rule-one.png",
+   "width": 1080,
+   "height": 1440,
+   "aspect": "3:4",
+   "fit": "cover",
+   "crop": "center-safe; keep full 3:4 frame, never crop characters at edges",
+   "screen": "story panel (chapter opening/closing hook)",
+   "set": "vault-interior"
+  },
+  "dialoguePairing": {
+   "speakers": [
+    "lyra",
+    "echo-7",
+    "vex-cryo"
+   ],
+   "caption": "outside art (UI text below panel)",
+   "barnaby": "absent from this panel (not the reactor hall); at most its timing signal; never speaks"
+  },
+  "phase3": {
+   "file": "panels-layered/panel-ch24-rule-one.png",
+   "width": 1080,
+   "height": 1440,
+   "storyBeat": "Rule Number One: manual as shield, Rule #2 in purple ink",
+   "set": "vault-interior"
+  },
+  "productionRecordOnly": "Layers below are Muse's production record only. Gemini places the finished flattened panel image exactly per display metadata and never assembles, crops or recomposes layers. effects/* layers are baked into the finished image and have no separate file.",
+  "set": "vault-interior"
+ },
+ "panel-ch25-distant-signals": {
+  "chapter": "Ch.25",
+  "moment": "Distant signals: Tower Four replies, prove it",
+  "backgroundShell": "backgrounds/sister-towers-valley-shell",
+  "skyLaw": "arch-band",
+  "layers": [
+   {
+    "sprite": "furniture/signal-dish",
+    "role": "furniture",
+    "variant": null,
+    "x": 766,
+    "y": 620,
+    "w": 269,
+    "h": 560,
+    "groundY": 1180,
+    "contactShadow": true
+   },
+   {
+    "sprite": "effects/arch",
+    "role": "effects",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1440,
+    "bakedIn": true,
+    "note": "baked into finished panel image; no separate asset file; do not render separately"
+   },
+   {
+    "sprite": "poses/lyra-pointing",
+    "role": "character",
+    "variant": null,
+    "x": 134,
+    "y": 440,
+    "w": 552,
+    "h": 840,
+    "groundY": 1280,
+    "contactShadow": true
+   },
+   {
+    "sprite": "poses/echo-7-alarmed-curled",
+    "role": "character",
+    "variant": null,
+    "x": 400,
+    "y": 720,
+    "w": 480,
+    "h": 560,
+    "groundY": 1280,
+    "contactShadow": true
+   },
+   {
+    "sprite": "poses/sister-tower-4-annoyed",
+    "role": "character",
+    "variant": null,
+    "x": 744,
+    "y": 420,
+    "w": 323,
+    "h": 820,
+    "groundY": 1240,
+    "contactShadow": true
+   },
+   {
+    "sprite": "effects/rings",
+    "role": "effects",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1440,
+    "bakedIn": true,
+    "note": "baked into finished panel image; no separate asset file; do not render separately"
+   }
+  ],
+  "pipeline": "Phase 3 picture-book panel: premade background plate (shell+furniture+Barnaby) + people/Echo-7 generated into scene fresh from premade character reference sprites, depicting chapter story moment; exported ONE flattened PNG; intermediates not kept; Gemini only places finished image",
+  "display": {
+   "file": "panels-layered/panel-ch25-distant-signals.png",
+   "width": 1080,
+   "height": 1440,
+   "aspect": "3:4",
+   "fit": "cover",
+   "crop": "center-safe; keep full 3:4 frame, never crop characters at edges",
+   "screen": "story panel (chapter opening/closing hook)",
+   "set": "sister-towers-valley"
+  },
+  "dialoguePairing": {
+   "speakers": [
+    "lyra",
+    "echo-7",
+    "sister-tower-4"
+   ],
+   "caption": "outside art (UI text below panel)",
+   "barnaby": "absent from this panel (not the reactor hall); at most its timing signal; never speaks"
+  },
+  "phase3": {
+   "file": "panels-layered/panel-ch25-distant-signals.png",
+   "width": 1080,
+   "height": 1440,
+   "storyBeat": "Distant signals: Tower Four replies, prove it",
+   "set": "sister-towers-valley"
+  },
+  "productionRecordOnly": "Layers below are Muse's production record only. Gemini places the finished flattened panel image exactly per display metadata and never assembles, crops or recomposes layers. effects/* layers are baked into the finished image and have no separate file.",
+  "set": "sister-towers-valley"
+ },
+ "panel-ch26-invoice": {
+  "chapter": "Ch.26",
+  "moment": "Late fees: 300-year invoice, Lyra pays in full",
+  "backgroundShell": "backgrounds/dispatch-room-shell",
+  "skyLaw": "arch-band",
+  "layers": [
+   {
+    "sprite": "furniture/signal-dish",
+    "role": "furniture",
+    "variant": null,
+    "x": 26,
+    "y": 600,
+    "w": 288,
+    "h": 600,
+    "groundY": 1200,
+    "contactShadow": true
+   },
+   {
+    "sprite": "furniture/crates-barrel",
+    "role": "furniture",
+    "variant": null,
+    "x": 770,
+    "y": 980,
+    "w": 321,
+    "h": 320,
+    "groundY": 1300,
+    "contactShadow": true
+   },
+   {
+    "sprite": "effects/arch",
+    "role": "effects",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1440,
+    "bakedIn": true,
+    "note": "baked into finished panel image; no separate asset file; do not render separately"
+   },
+   {
+    "sprite": "poses/sister-tower-4-annoyed",
+    "role": "character",
+    "variant": null,
+    "x": 643,
+    "y": 320,
+    "w": 354,
+    "h": 900,
+    "groundY": 1220,
+    "contactShadow": true
+   },
+   {
+    "sprite": "characters/lyra",
+    "role": "character",
+    "variant": null,
+    "x": 152,
+    "y": 470,
+    "w": 416,
+    "h": 820,
+    "groundY": 1290,
+    "contactShadow": true
+   },
+   {
+    "sprite": "poses/echo-7-alarmed-curled",
+    "role": "character",
+    "variant": null,
+    "x": 357,
+    "y": 760,
+    "w": 446,
+    "h": 520,
+    "groundY": 1280,
+    "contactShadow": true
+   },
+   {
+    "sprite": "effects/invoice",
+    "role": "effects",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1440,
+    "bakedIn": true,
+    "note": "baked into finished panel image; no separate asset file; do not render separately"
+   }
+  ],
+  "pipeline": "Phase 3 picture-book panel: premade background plate (shell+furniture+Barnaby) + people/Echo-7 generated into scene fresh from premade character reference sprites, depicting chapter story moment; exported ONE flattened PNG; intermediates not kept; Gemini only places finished image",
+  "display": {
+   "file": "panels-layered/panel-ch26-invoice.png",
+   "width": 1080,
+   "height": 1440,
+   "aspect": "3:4",
+   "fit": "cover",
+   "crop": "center-safe; keep full 3:4 frame, never crop characters at edges",
+   "screen": "story panel (chapter opening/closing hook)",
+   "set": "dispatch-room"
+  },
+  "dialoguePairing": {
+   "speakers": [
+    "lyra",
+    "echo-7",
+    "sister-tower-4"
+   ],
+   "caption": "outside art (UI text below panel)",
+   "barnaby": "absent from this panel (not the reactor hall); at most its timing signal; never speaks"
+  },
+  "phase3": {
+   "file": "panels-layered/panel-ch26-invoice.png",
+   "width": 1080,
+   "height": 1440,
+   "storyBeat": "Late fees: 300-year invoice, Lyra pays in full",
+   "set": "dispatch-room"
+  },
+  "productionRecordOnly": "Layers below are Muse's production record only. Gemini places the finished flattened panel image exactly per display metadata and never assembles, crops or recomposes layers. effects/* layers are baked into the finished image and have no separate file.",
+  "set": "dispatch-room"
+ },
+ "panel-ch27-blue-hole": {
+  "chapter": "Ch.27",
+  "moment": "Blue hole: radiant shaft, Lyra face-up in it",
+  "backgroundShell": "backgrounds/foundry-spire-blue-valley-shell",
+  "skyLaw": "blue-punch",
+  "layers": [
+   {
+    "sprite": "furniture/greenhouse-beds",
+    "role": "furniture",
+    "variant": null,
+    "x": 68,
+    "y": 950,
+    "w": 463,
+    "h": 380,
+    "groundY": 1330,
+    "contactShadow": true
+   },
+   {
+    "sprite": "furniture/plant-pots",
+    "role": "furniture",
+    "variant": null,
+    "x": 682,
+    "y": 920,
+    "w": 396,
+    "h": 380,
+    "groundY": 1300,
+    "contactShadow": true
+   },
+   {
+    "sprite": "effects/blue-hole",
+    "role": "effects",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1440,
+    "bakedIn": true,
+    "note": "baked into finished panel image; no separate asset file; do not render separately"
+   },
+   {
+    "sprite": "generators/nebula-harvester",
+    "role": "machine",
+    "variant": null,
+    "x": 630,
+    "y": 720,
+    "w": 500,
+    "h": 500,
+    "groundY": 1220,
+    "contactShadow": true
+   },
+   {
+    "sprite": "poses/lyra-looking-up",
+    "role": "character",
+    "variant": null,
+    "x": 275,
+    "y": 350,
+    "w": 490,
+    "h": 940,
+    "groundY": 1290,
+    "contactShadow": true
+   },
+   {
+    "sprite": "poses/echo-7-alarmed-curled",
+    "role": "character",
+    "variant": null,
+    "x": 528,
+    "y": 740,
+    "w": 463,
+    "h": 540,
+    "groundY": 1280,
+    "contactShadow": true
+   }
+  ],
+  "pipeline": "Phase 3 picture-book panel: premade background plate (shell+furniture+Barnaby) + people/Echo-7 generated into scene fresh from premade character reference sprites, depicting chapter story moment; exported ONE flattened PNG; intermediates not kept; Gemini only places finished image",
+  "display": {
+   "file": "panels-layered/panel-ch27-blue-hole.png",
+   "width": 1080,
+   "height": 1440,
+   "aspect": "3:4",
+   "fit": "cover",
+   "crop": "center-safe; keep full 3:4 frame, never crop characters at edges",
+   "screen": "story panel (chapter opening/closing hook)",
+   "set": "foundry-spire-blue-valley"
+  },
+  "dialoguePairing": {
+   "speakers": [
+    "lyra",
+    "echo-7"
+   ],
+   "caption": "outside art (UI text below panel)",
+   "barnaby": "absent from this panel (not the reactor hall); at most its timing signal; never speaks"
+  },
+  "phase3": {
+   "file": "panels-layered/panel-ch27-blue-hole.png",
+   "width": 1080,
+   "height": 1440,
+   "storyBeat": "Blue hole: radiant shaft, Lyra face-up in it",
+   "set": "foundry-spire-blue-valley"
+  },
+  "productionRecordOnly": "Layers below are Muse's production record only. Gemini places the finished flattened panel image exactly per display metadata and never assembles, crops or recomposes layers. effects/* layers are baked into the finished image and have no separate file.",
+  "set": "foundry-spire-blue-valley"
+ },
+ "panel-ch28-cryo-seal": {
+  "chapter": "Ch.28",
+  "moment": "Blue spreads; cryo pod seal pops, thawing Vex silhouette behind frost, face withheld",
+  "backgroundShell": "backgrounds/cryo-bay-interior-shell",
+  "skyLaw": "blue-spread outside / interior door",
+  "layers": [
+   {
+    "sprite": "furniture/cryo-pod",
+    "role": "furniture",
+    "variant": null,
+    "x": 561,
+    "y": 430,
+    "w": 588,
+    "h": 780,
+    "groundY": 1210,
+    "contactShadow": true
+   },
+   {
+    "sprite": "furniture/intercom-speaker",
+    "role": "furniture",
+    "variant": null,
+    "x": 70,
+    "y": 260,
+    "w": 221,
+    "h": 380,
+    "groundY": 640,
+    "contactShadow": true
+   },
+   {
+    "sprite": "effects/blue-spread",
+    "role": "effects",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1440,
+    "bakedIn": true,
+    "note": "baked into finished panel image; no separate asset file; do not render separately"
+   },
+   {
+    "sprite": "poses/lyra-working",
+    "role": "character",
+    "variant": null,
+    "x": 158,
+    "y": 440,
+    "w": 644,
+    "h": 840,
+    "groundY": 1280,
+    "contactShadow": true
+   },
+   {
+    "sprite": "poses/echo-7-alarmed-curled",
+    "role": "character",
+    "variant": null,
+    "x": 520,
+    "y": 720,
+    "w": 480,
+    "h": 560,
+    "groundY": 1280,
+    "contactShadow": true
+   },
+   {
+    "sprite": "effects/seal-glow",
+    "role": "effects",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1440,
+    "bakedIn": true,
+    "note": "baked into finished panel image; no separate asset file; do not render separately"
+   }
+  ],
+  "pipeline": "Phase 3 picture-book panel: premade background plate (shell+furniture+Barnaby) + people/Echo-7 generated into scene fresh from premade character reference sprites, depicting chapter story moment; exported ONE flattened PNG; intermediates not kept; Gemini only places finished image",
+  "display": {
+   "file": "panels-layered/panel-ch28-cryo-seal.png",
+   "width": 1080,
+   "height": 1440,
+   "aspect": "3:4",
+   "fit": "cover",
+   "crop": "center-safe; keep full 3:4 frame, never crop characters at edges",
+   "screen": "story panel (chapter opening/closing hook)",
+   "set": "cryo-bay"
+  },
+  "dialoguePairing": {
+   "speakers": [
+    "lyra",
+    "echo-7"
+   ],
+   "caption": "outside art (UI text below panel)",
+   "barnaby": "absent from this panel (not the reactor hall); at most its timing signal; never speaks"
+  },
+  "phase3": {
+   "file": "panels-layered/panel-ch28-cryo-seal.png",
+   "width": 1080,
+   "height": 1440,
+   "storyBeat": "Blue spreads; cryo pod seal pops, thawing Vex silhouette behind frost, face withheld",
+   "set": "cryo-bay"
+  },
+  "productionRecordOnly": "Layers below are Muse's production record only. Gemini places the finished flattened panel image exactly per display metadata and never assembles, crops or recomposes layers. effects/* layers are baked into the finished image and have no separate file.",
+  "set": "cryo-bay"
+ },
+ "panel-ch29-vex-joins": {
+  "locationPlate": "cryo-bay-interior",
+  "layers": [
+   {
+    "sprite": "characters/vex-in-person",
+    "x": 302,
+    "y": 347,
+    "w": 432,
+    "h": 1007
+   },
+   {
+    "sprite": "characters/lyra",
+    "x": -10,
+    "y": 462,
+    "w": 452,
+    "h": 892
+   },
+   {
+    "sprite": "characters/echo-7",
+    "x": 633,
+    "y": 807,
+    "w": 375,
+    "h": 547
+   }
+  ],
+  "pipeline": "Phase 3 picture-book panel: premade background plate (shell+furniture+Barnaby) + people/Echo-7 generated into scene fresh from premade character reference sprites, depicting chapter story moment; exported ONE flattened PNG; intermediates not kept; Gemini only places finished image",
+  "chapter": "Ch.29",
+  "moment": "Vex steps out of open cryo pod thawed and awake in pajamas and bunny slippers, hands on pod frame, antimatter vault behind",
+  "skyLaw": "interior",
+  "dialoguePairing": {
+   "speakers": [
+    "lyra",
+    "echo-7",
+    "vex-in-person"
+   ],
+   "caption": "outside art (UI text below panel)",
+   "barnaby": "absent from this panel (not the reactor hall); at most its timing signal; never speaks"
+  },
+  "backgroundShell": "backgrounds/cryo-bay-interior-shell",
+  "display": {
+   "file": "panels-layered/panel-ch29-vex-joins.png",
+   "width": 1080,
+   "height": 1440,
+   "aspect": "3:4",
+   "fit": "cover",
+   "crop": "center-safe; keep full 3:4 frame",
+   "screen": "story panel (chapter opening/closing hook)",
+   "set": "cryo-bay"
+  },
+  "phase3": {
+   "file": "panels-layered/panel-ch29-vex-joins.png",
+   "width": 1080,
+   "height": 1440,
+   "storyBeat": "Vex steps out of open cryo pod thawed and awake in pajamas and bunny slippers, hands on pod frame, antimatter vault behind",
+   "set": "cryo-bay"
+  },
+  "productionRecordOnly": "Layers below are Muse's production record only. Gemini places the finished flattened panel image exactly per display metadata and never assembles, crops or recomposes layers. effects/* layers are baked into the finished image and have no separate file.",
+  "set": "cryo-bay"
+ },
+ "panel-ch29b-blueprint": {
+  "chapter": "Ch.29b",
+  "moment": "Blueprint changed: slots shaped like people, empty centre",
+  "backgroundShell": "backgrounds/workshop-interior-shell",
+  "skyLaw": "interior (blue-spread window)",
+  "layers": [
+   {
+    "sprite": "furniture/tool-shelves",
+    "role": "furniture",
+    "variant": null,
+    "x": 616,
+    "y": 130,
+    "w": 427,
+    "h": 430,
+    "groundY": 560,
+    "contactShadow": true
+   },
+   {
+    "sprite": "furniture/wall-gears",
+    "role": "furniture",
+    "variant": null,
+    "x": 28,
+    "y": 140,
+    "w": 375,
+    "h": 330,
+    "groundY": 470,
+    "contactShadow": true
+   },
+   {
+    "sprite": "furniture/workbench",
+    "role": "furniture",
+    "variant": null,
+    "x": 523,
+    "y": 810,
+    "w": 534,
+    "h": 430,
+    "groundY": 1240,
+    "contactShadow": true
+   },
+   {
+    "sprite": "furniture/desk-lamp",
+    "role": "furniture",
+    "variant": null,
+    "x": 884,
+    "y": 770,
+    "w": 161,
+    "h": 240,
+    "groundY": 1010,
+    "contactShadow": true
+   },
+   {
+    "sprite": "effects/blue-spread",
+    "role": "effects",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1440,
+    "bakedIn": true,
+    "note": "baked into finished panel image; no separate asset file; do not render separately"
+   },
+   {
+    "sprite": "furniture/blueprint-table",
+    "role": "furniture",
+    "variant": null,
+    "x": 164,
+    "y": 540,
+    "w": 753,
+    "h": 700,
+    "groundY": 1240,
+    "contactShadow": true
+   },
+   {
+    "sprite": "poses/vex-gesturing",
+    "role": "character",
+    "variant": null,
+    "x": -123,
+    "y": 430,
+    "w": 706,
+    "h": 860,
+    "groundY": 1290,
+    "contactShadow": true
+   },
+   {
+    "sprite": "poses/lyra-pointing",
+    "role": "character",
+    "variant": null,
+    "x": 574,
+    "y": 450,
+    "w": 552,
+    "h": 840,
+    "groundY": 1290,
+    "contactShadow": true
+   },
+   {
+    "sprite": "poses/echo-7-alarmed-curled",
+    "role": "character",
+    "variant": null,
+    "x": 784,
+    "y": 820,
+    "w": 403,
+    "h": 470,
+    "groundY": 1290,
+    "contactShadow": true
+   }
+  ],
+  "pipeline": "Phase 3 picture-book panel: premade background plate (shell+furniture+Barnaby) + people/Echo-7 generated into scene fresh from premade character reference sprites, depicting chapter story moment; exported ONE flattened PNG; intermediates not kept; Gemini only places finished image",
+  "display": {
+   "file": "panels-layered/panel-ch29b-blueprint.png",
+   "width": 1080,
+   "height": 1440,
+   "aspect": "3:4",
+   "fit": "cover",
+   "crop": "center-safe; keep full 3:4 frame, never crop characters at edges",
+   "screen": "story panel (chapter opening/closing hook)",
+   "set": "workshop"
+  },
+  "dialoguePairing": {
+   "speakers": [
+    "lyra",
+    "echo-7",
+    "vex-in-person"
+   ],
+   "caption": "outside art (UI text below panel)",
+   "barnaby": "absent from this panel (not the reactor hall); at most its timing signal; never speaks"
+  },
+  "phase3": {
+   "file": "panels-layered/panel-ch29b-blueprint.png",
+   "width": 1080,
+   "height": 1440,
+   "storyBeat": "Blueprint changed: slots shaped like people, empty centre",
+   "set": "workshop"
+  },
+  "productionRecordOnly": "Layers below are Muse's production record only. Gemini places the finished flattened panel image exactly per display metadata and never assembles, crops or recomposes layers. effects/* layers are baked into the finished image and have no separate file.",
+  "set": "workshop"
+ },
+ "panel-ch30-slipper-tour": {
+  "chapter": "Ch.30",
+  "moment": "Bunny slipper tour: new note over the old ones",
+  "backgroundShell": "backgrounds/vault-interior-shell",
+  "skyLaw": "interior (blue-spread window)",
+  "layers": [
+   {
+    "sprite": "furniture/tool-shelves",
+    "role": "furniture",
+    "variant": null,
+    "x": 616,
+    "y": 130,
+    "w": 427,
+    "h": 430,
+    "groundY": 560,
+    "contactShadow": true
+   },
+   {
+    "sprite": "furniture/wall-gears",
+    "role": "furniture",
+    "variant": null,
+    "x": 28,
+    "y": 140,
+    "w": 375,
+    "h": 330,
+    "groundY": 470,
+    "contactShadow": true
+   },
+   {
+    "sprite": "furniture/workbench",
+    "role": "furniture",
+    "variant": null,
+    "x": 523,
+    "y": 810,
+    "w": 534,
+    "h": 430,
+    "groundY": 1240,
+    "contactShadow": true
+   },
+   {
+    "sprite": "furniture/desk-lamp",
+    "role": "furniture",
+    "variant": null,
+    "x": 884,
+    "y": 770,
+    "w": 161,
+    "h": 240,
+    "groundY": 1010,
+    "contactShadow": true
+   },
+   {
+    "sprite": "effects/blue-spread",
+    "role": "effects",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1440,
+    "bakedIn": true,
+    "note": "baked into finished panel image; no separate asset file; do not render separately"
+   },
+   {
+    "sprite": "poses/vex-gesturing",
+    "role": "character",
+    "variant": null,
+    "x": 100,
+    "y": 380,
+    "w": 739,
+    "h": 900,
+    "groundY": 1280,
+    "contactShadow": true
+   },
+   {
+    "sprite": "characters/lyra",
+    "role": "character",
+    "variant": null,
+    "x": 542,
+    "y": 420,
+    "w": 437,
+    "h": 860,
+    "groundY": 1280,
+    "contactShadow": true
+   },
+   {
+    "sprite": "poses/echo-7-alarmed-curled",
+    "role": "character",
+    "variant": null,
+    "x": 731,
+    "y": 780,
+    "w": 428,
+    "h": 500,
+    "groundY": 1280,
+    "contactShadow": true
+   },
+   {
+    "sprite": "characters/gerald",
+    "role": "character",
+    "variant": null,
+    "x": -34,
+    "y": 470,
+    "w": 308,
+    "h": 430,
+    "groundY": 900,
+    "contactShadow": true
+   },
+   {
+    "sprite": "props/do-not-lick-note",
+    "role": "prop",
+    "variant": null,
+    "x": 765,
+    "y": 240,
+    "w": 280,
+    "h": 280,
+    "groundY": 520,
+    "contactShadow": false
+   }
+  ],
+  "pipeline": "Phase 3 picture-book panel: premade background plate (shell+furniture+Barnaby) + people/Echo-7 generated into scene fresh from premade character reference sprites, depicting chapter story moment; exported ONE flattened PNG; intermediates not kept; Gemini only places finished image",
+  "display": {
+   "file": "panels-layered/panel-ch30-slipper-tour.png",
+   "width": 1080,
+   "height": 1440,
+   "aspect": "3:4",
+   "fit": "cover",
+   "crop": "center-safe; keep full 3:4 frame, never crop characters at edges",
+   "screen": "story panel (chapter opening/closing hook)",
+   "set": "vault-interior"
+  },
+  "dialoguePairing": {
+   "speakers": [
+    "lyra",
+    "echo-7",
+    "vex-in-person"
+   ],
+   "caption": "outside art (UI text below panel)",
+   "barnaby": "absent from this panel (not the reactor hall); at most its timing signal; never speaks"
+  },
+  "phase3": {
+   "file": "panels-layered/panel-ch30-slipper-tour.png",
+   "width": 1080,
+   "height": 1440,
+   "storyBeat": "Bunny slipper tour: new note over the old ones",
+   "set": "vault-interior"
+  },
+  "productionRecordOnly": "Layers below are Muse's production record only. Gemini places the finished flattened panel image exactly per display metadata and never assembles, crops or recomposes layers. effects/* layers are baked into the finished image and have no separate file.",
+  "set": "vault-interior"
+ },
+ "panel-ch31-stardust-tides": {
+  "chapter": "Ch.31",
+  "moment": "Stardust tides: Lyra kneels to Barnaby's level",
+  "backgroundShell": "backgrounds/reactor-hall-shell",
+  "skyLaw": "blue-spread",
+  "layers": [
+   {
+    "sprite": "furniture/plant-pots",
+    "role": "furniture",
+    "variant": null,
+    "x": -27,
+    "y": 960,
+    "w": 354,
+    "h": 340,
+    "groundY": 1300,
+    "contactShadow": true
+   },
+   {
+    "sprite": "furniture/crates-barrel",
+    "role": "furniture",
+    "variant": null,
+    "x": 774,
+    "y": 950,
+    "w": 331,
+    "h": 330,
+    "groundY": 1280,
+    "contactShadow": true
+   },
+   {
+    "sprite": "effects/blue-spread",
+    "role": "effects",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1440,
+    "bakedIn": true,
+    "note": "baked into finished panel image; no separate asset file; do not render separately"
+   },
+   {
+    "sprite": "generators/celestial-crown",
+    "role": "machine",
+    "variant": null,
+    "x": 480,
+    "y": 520,
+    "w": 560,
+    "h": 560,
+    "groundY": 1080,
+    "contactShadow": true
+   },
+   {
+    "sprite": "props/crown-circle",
+    "role": "prop",
+    "variant": null,
+    "x": 550,
+    "y": 100,
+    "w": 420,
+    "h": 420,
+    "groundY": 520,
+    "contactShadow": false
+   },
+   {
+    "sprite": "barnaby/stage-6",
+    "role": "reactor-prop",
+    "variant": null,
+    "x": 62,
+    "y": 610,
+    "w": 536,
+    "h": 660,
+    "groundY": 1270,
+    "contactShadow": true,
+    "barnabyPlacement": {
+     "surface": "Foundry tap scene (reactor hall) only",
+     "position": "left foreground spot: x 2%-32% of scene width, bottom edge at 87% of scene height, height 30% of scene height, in front of the plain reactor-hall backdrop",
+     "tapArea": "exactly the same rectangle as the sprite (x 2%-32%, bottom 87%, height 30%); no other Barnaby tap target anywhere",
+     "pronoun": "it/its",
+     "role": "fixed main reactor prop, never a character/speaker/avatar/cast member"
+    }
+   },
+   {
+    "sprite": "poses/lyra-kneeling",
+    "role": "character",
+    "variant": null,
+    "x": 269,
+    "y": 590,
+    "w": 582,
+    "h": 700,
+    "groundY": 1290,
+    "contactShadow": true
+   },
+   {
+    "sprite": "characters/vex-in-person",
+    "role": "character",
+    "variant": null,
+    "x": 724,
+    "y": 440,
+    "w": 361,
+    "h": 840,
+    "groundY": 1280,
+    "contactShadow": true
+   },
+   {
+    "sprite": "poses/echo-7-alarmed-curled",
+    "role": "character",
+    "variant": null,
+    "x": -84,
+    "y": 780,
+    "w": 428,
+    "h": 500,
+    "groundY": 1280,
+    "contactShadow": true
+   }
+  ],
+  "pipeline": "Phase 3 picture-book panel: premade background plate (shell+furniture+Barnaby) + people/Echo-7 generated into scene fresh from premade character reference sprites, depicting chapter story moment; exported ONE flattened PNG; intermediates not kept; Gemini only places finished image",
+  "display": {
+   "file": "panels-layered/panel-ch31-stardust-tides.png",
+   "width": 1080,
+   "height": 1440,
+   "aspect": "3:4",
+   "fit": "cover",
+   "crop": "center-safe; keep full 3:4 frame, never crop characters at edges",
+   "screen": "story panel (chapter opening/closing hook)",
+   "set": "reactor-hall"
+  },
+  "dialoguePairing": {
+   "speakers": [
+    "lyra",
+    "echo-7",
+    "vex-in-person"
+   ],
+   "caption": "outside art (UI text below panel)",
+   "barnaby": "never speaks; no dialogue; reactor prop in its one reactor-hall spot only"
+  },
+  "phase3": {
+   "file": "panels-layered/panel-ch31-stardust-tides.png",
+   "width": 1080,
+   "height": 1440,
+   "storyBeat": "Stardust tides: Lyra kneels to Barnaby's level",
+   "set": "reactor-hall"
+  },
+  "productionRecordOnly": "Layers below are Muse's production record only. Gemini places the finished flattened panel image exactly per display metadata and never assembles, crops or recomposes layers. effects/* layers are baked into the finished image and have no separate file.",
+  "set": "reactor-hall"
+ },
+ "panel-ch32-metronome": {
+  "chapter": "Ch.32",
+  "moment": "The Metronome: every tower pulsing in one tempo",
+  "backgroundShell": "backgrounds/dispatch-room-shell",
+  "skyLaw": "blue-spread",
+  "layers": [
+   {
+    "sprite": "furniture/signal-dish",
+    "role": "furniture",
+    "variant": null,
+    "x": 766,
+    "y": 620,
+    "w": 269,
+    "h": 560,
+    "groundY": 1180,
+    "contactShadow": true
+   },
+   {
+    "sprite": "effects/blue-spread",
+    "role": "effects",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1440,
+    "bakedIn": true,
+    "note": "baked into finished panel image; no separate asset file; do not render separately"
+   },
+   {
+    "sprite": "poses/sister-tower-4-annoyed",
+    "role": "character",
+    "variant": null,
+    "x": 691,
+    "y": 380,
+    "w": 338,
+    "h": 860,
+    "groundY": 1240,
+    "contactShadow": true
+   },
+   {
+    "sprite": "poses/lyra-pointing",
+    "role": "character",
+    "variant": null,
+    "x": 208,
+    "y": 490,
+    "w": 525,
+    "h": 800,
+    "groundY": 1290,
+    "contactShadow": true
+   },
+   {
+    "sprite": "poses/vex-gesturing",
+    "role": "character",
+    "variant": null,
+    "x": 312,
+    "y": 490,
+    "w": 657,
+    "h": 800,
+    "groundY": 1290,
+    "contactShadow": true
+   },
+   {
+    "sprite": "poses/echo-7-alarmed-curled",
+    "role": "character",
+    "variant": null,
+    "x": 136,
+    "y": 790,
+    "w": 428,
+    "h": 500,
+    "groundY": 1290,
+    "contactShadow": true
+   },
+   {
+    "sprite": "effects/rings",
+    "role": "effects",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1440,
+    "bakedIn": true,
+    "note": "baked into finished panel image; no separate asset file; do not render separately"
+   },
+   {
+    "sprite": "effects/rings",
+    "role": "effects",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1440,
+    "bakedIn": true,
+    "note": "baked into finished panel image; no separate asset file; do not render separately"
+   }
+  ],
+  "pipeline": "Phase 3 picture-book panel: premade background plate (shell+furniture+Barnaby) + people/Echo-7 generated into scene fresh from premade character reference sprites, depicting chapter story moment; exported ONE flattened PNG; intermediates not kept; Gemini only places finished image",
+  "display": {
+   "file": "panels-layered/panel-ch32-metronome.png",
+   "width": 1080,
+   "height": 1440,
+   "aspect": "3:4",
+   "fit": "cover",
+   "crop": "center-safe; keep full 3:4 frame, never crop characters at edges",
+   "screen": "story panel (chapter opening/closing hook)",
+   "set": "dispatch-room"
+  },
+  "dialoguePairing": {
+   "speakers": [
+    "lyra",
+    "echo-7",
+    "vex-in-person",
+    "sister-tower-4"
+   ],
+   "caption": "outside art (UI text below panel)",
+   "barnaby": "absent from this panel (not the reactor hall); at most its timing signal; never speaks"
+  },
+  "phase3": {
+   "file": "panels-layered/panel-ch32-metronome.png",
+   "width": 1080,
+   "height": 1440,
+   "storyBeat": "The Metronome: every tower pulsing in one tempo",
+   "set": "dispatch-room"
+  },
+  "productionRecordOnly": "Layers below are Muse's production record only. Gemini places the finished flattened panel image exactly per display metadata and never assembles, crops or recomposes layers. effects/* layers are baked into the finished image and have no separate file.",
+  "set": "dispatch-room"
+ },
+ "panel-ch33-soup-spoon": {
+  "chapter": "Ch.33",
+  "moment": "Soup spoon spat out by a pocket black hole",
+  "backgroundShell": "backgrounds/workshop-interior-shell",
+  "skyLaw": "interior (blue-spread window)",
+  "layers": [
+   {
+    "sprite": "furniture/tool-shelves",
+    "role": "furniture",
+    "variant": null,
+    "x": 616,
+    "y": 130,
+    "w": 427,
+    "h": 430,
+    "groundY": 560,
+    "contactShadow": true
+   },
+   {
+    "sprite": "furniture/wall-gears",
+    "role": "furniture",
+    "variant": null,
+    "x": 28,
+    "y": 140,
+    "w": 375,
+    "h": 330,
+    "groundY": 470,
+    "contactShadow": true
+   },
+   {
+    "sprite": "furniture/workbench",
+    "role": "furniture",
+    "variant": null,
+    "x": 523,
+    "y": 810,
+    "w": 534,
+    "h": 430,
+    "groundY": 1240,
+    "contactShadow": true
+   },
+   {
+    "sprite": "furniture/desk-lamp",
+    "role": "furniture",
+    "variant": null,
+    "x": 884,
+    "y": 770,
+    "w": 161,
+    "h": 240,
+    "groundY": 1010,
+    "contactShadow": true
+   },
+   {
+    "sprite": "effects/blue-spread",
+    "role": "effects",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1440,
+    "bakedIn": true,
+    "note": "baked into finished panel image; no separate asset file; do not render separately"
+   },
+   {
+    "sprite": "cores/black-hole-dynamo",
+    "role": "machine",
+    "variant": null,
+    "x": 20,
+    "y": 560,
+    "w": 560,
+    "h": 560,
+    "groundY": 1120,
+    "contactShadow": true
+   },
+   {
+    "sprite": "poses/vex-spoon",
+    "role": "character",
+    "variant": null,
+    "x": 404,
+    "y": 360,
+    "w": 471,
+    "h": 920,
+    "groundY": 1280,
+    "contactShadow": true
+   },
+   {
+    "sprite": "characters/lyra",
+    "role": "character",
+    "variant": null,
+    "x": 692,
+    "y": 440,
+    "w": 427,
+    "h": 840,
+    "groundY": 1280,
+    "contactShadow": true
+   },
+   {
+    "sprite": "poses/echo-7-alarmed-curled",
+    "role": "character",
+    "variant": null,
+    "x": 256,
+    "y": 790,
+    "w": 428,
+    "h": 500,
+    "groundY": 1290,
+    "contactShadow": true
+   }
+  ],
+  "pipeline": "Phase 3 picture-book panel: premade background plate (shell+furniture+Barnaby) + people/Echo-7 generated into scene fresh from premade character reference sprites, depicting chapter story moment; exported ONE flattened PNG; intermediates not kept; Gemini only places finished image",
+  "display": {
+   "file": "panels-layered/panel-ch33-soup-spoon.png",
+   "width": 1080,
+   "height": 1440,
+   "aspect": "3:4",
+   "fit": "cover",
+   "crop": "center-safe; keep full 3:4 frame, never crop characters at edges",
+   "screen": "story panel (chapter opening/closing hook)",
+   "set": "workshop"
+  },
+  "dialoguePairing": {
+   "speakers": [
+    "lyra",
+    "echo-7",
+    "vex-in-person"
+   ],
+   "caption": "outside art (UI text below panel)",
+   "barnaby": "absent from this panel (not the reactor hall); at most its timing signal; never speaks"
+  },
+  "phase3": {
+   "file": "panels-layered/panel-ch33-soup-spoon.png",
+   "width": 1080,
+   "height": 1440,
+   "storyBeat": "Soup spoon spat out by a pocket black hole",
+   "set": "workshop"
+  },
+  "productionRecordOnly": "Layers below are Muse's production record only. Gemini places the finished flattened panel image exactly per display metadata and never assembles, crops or recomposes layers. effects/* layers are baked into the finished image and have no separate file.",
+  "set": "workshop"
+ },
+ "panel-ch34-heart-slot": {
+  "chapter": "Ch.34",
+  "moment": "Heart slot knocks: rings from the empty slot",
+  "backgroundShell": "backgrounds/kitchen-evening-room-shell",
+  "skyLaw": "interior",
+  "layers": [
+   {
+    "sprite": "furniture/tool-shelves",
+    "role": "furniture",
+    "variant": null,
+    "x": 616,
+    "y": 130,
+    "w": 427,
+    "h": 430,
+    "groundY": 560,
+    "contactShadow": true
+   },
+   {
+    "sprite": "furniture/wall-gears",
+    "role": "furniture",
+    "variant": null,
+    "x": 28,
+    "y": 140,
+    "w": 375,
+    "h": 330,
+    "groundY": 470,
+    "contactShadow": true
+   },
+   {
+    "sprite": "furniture/workbench",
+    "role": "furniture",
+    "variant": null,
+    "x": 523,
+    "y": 810,
+    "w": 534,
+    "h": 430,
+    "groundY": 1240,
+    "contactShadow": true
+   },
+   {
+    "sprite": "furniture/desk-lamp",
+    "role": "furniture",
+    "variant": null,
+    "x": 884,
+    "y": 770,
+    "w": 161,
+    "h": 240,
+    "groundY": 1010,
+    "contactShadow": true
+   },
+   {
+    "sprite": "furniture/blueprint-table",
+    "role": "furniture",
+    "variant": null,
+    "x": 131,
+    "y": 500,
+    "w": 818,
+    "h": 760,
+    "groundY": 1260,
+    "contactShadow": true
+   },
+   {
+    "sprite": "poses/lyra-kneeling",
+    "role": "character",
+    "variant": null,
+    "x": 86,
+    "y": 630,
+    "w": 548,
+    "h": 660,
+    "groundY": 1290,
+    "contactShadow": true
+   },
+   {
+    "sprite": "poses/vex-gesturing",
+    "role": "character",
+    "variant": null,
+    "x": 494,
+    "y": 470,
+    "w": 673,
+    "h": 820,
+    "groundY": 1290,
+    "contactShadow": true
+   },
+   {
+    "sprite": "poses/echo-7-alarmed-curled",
+    "role": "character",
+    "variant": null,
+    "x": 784,
+    "y": 820,
+    "w": 403,
+    "h": 470,
+    "groundY": 1290,
+    "contactShadow": true
+   },
+   {
+    "sprite": "effects/rings",
+    "role": "effects",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1440,
+    "bakedIn": true,
+    "note": "baked into finished panel image; no separate asset file; do not render separately"
+   }
+  ],
+  "pipeline": "Phase 3 picture-book panel: premade background plate (shell+furniture+Barnaby) + people/Echo-7 generated into scene fresh from premade character reference sprites, depicting chapter story moment; exported ONE flattened PNG; intermediates not kept; Gemini only places finished image",
+  "display": {
+   "file": "panels-layered/panel-ch34-heart-slot.png",
+   "width": 1080,
+   "height": 1440,
+   "aspect": "3:4",
+   "fit": "cover",
+   "crop": "center-safe; keep full 3:4 frame, never crop characters at edges",
+   "screen": "story panel (chapter opening/closing hook)",
+   "set": "kitchen-evening-room"
+  },
+  "dialoguePairing": {
+   "speakers": [
+    "lyra",
+    "echo-7",
+    "vex-in-person"
+   ],
+   "caption": "outside art (UI text below panel)",
+   "barnaby": "absent from this panel (not the reactor hall); at most its timing signal; never speaks"
+  },
+  "phase3": {
+   "file": "panels-layered/panel-ch34-heart-slot.png",
+   "width": 1080,
+   "height": 1440,
+   "storyBeat": "Heart slot knocks: rings from the empty slot",
+   "set": "kitchen-evening-room"
+  },
+  "productionRecordOnly": "Layers below are Muse's production record only. Gemini places the finished flattened panel image exactly per display metadata and never assembles, crops or recomposes layers. effects/* layers are baked into the finished image and have no separate file.",
+  "set": "kitchen-evening-room"
+ },
+ "panel-ch35-redline": {
+  "chapter": "Ch.35",
+  "moment": "Full throttle: needle pinned past the last painted number",
+  "backgroundShell": "backgrounds/generator-hall-shell",
+  "skyLaw": "interior",
+  "layers": [
+   {
+    "sprite": "furniture/crates-barrel",
+    "role": "furniture",
+    "variant": null,
+    "x": -10,
+    "y": 820,
+    "w": 361,
+    "h": 360,
+    "groundY": 1180,
+    "contactShadow": true
+   },
+   {
+    "sprite": "furniture/gauge-console",
+    "role": "furniture",
+    "variant": null,
+    "x": 712,
+    "y": 690,
+    "w": 385,
+    "h": 430,
+    "groundY": 1120,
+    "contactShadow": true
+   },
+   {
+    "sprite": "furniture/gauge-console",
+    "role": "fixture",
+    "variant": null,
+    "x": 191,
+    "y": 440,
+    "w": 698,
+    "h": 780,
+    "groundY": 1220,
+    "contactShadow": true
+   },
+   {
+    "sprite": "barnaby/stage-6",
+    "role": "reactor-prop",
+    "variant": null,
+    "x": -56,
+    "y": 690,
+    "w": 471,
+    "h": 580,
+    "groundY": 1270,
+    "contactShadow": true,
+    "barnabyPlacement": {
+     "surface": "Foundry tap scene (reactor hall) only",
+     "position": "left foreground spot: x 2%-32% of scene width, bottom edge at 87% of scene height, height 30% of scene height, in front of the plain reactor-hall backdrop",
+     "tapArea": "exactly the same rectangle as the sprite (x 2%-32%, bottom 87%, height 30%); no other Barnaby tap target anywhere",
+     "pronoun": "it/its",
+     "role": "fixed main reactor prop, never a character/speaker/avatar/cast member"
+    }
+   },
+   {
+    "sprite": "poses/echo-7-alarmed-curled",
+    "role": "character",
+    "variant": null,
+    "x": 82,
+    "y": 700,
+    "w": 497,
+    "h": 580,
+    "groundY": 1280,
+    "contactShadow": true
+   },
+   {
+    "sprite": "poses/lyra-pointing",
+    "role": "character",
+    "variant": null,
+    "x": 548,
+    "y": 420,
+    "w": 565,
+    "h": 860,
+    "groundY": 1280,
+    "contactShadow": true
+   },
+   {
+    "sprite": "effects/glow",
+    "role": "effects",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1440,
+    "bakedIn": true,
+    "note": "baked into finished panel image; no separate asset file; do not render separately"
+   }
+  ],
+  "pipeline": "Phase 3 picture-book panel: premade background plate (shell+furniture+Barnaby) + people/Echo-7 generated into scene fresh from premade character reference sprites, depicting chapter story moment; exported ONE flattened PNG; intermediates not kept; Gemini only places finished image",
+  "display": {
+   "file": "panels-layered/panel-ch35-redline.png",
+   "width": 1080,
+   "height": 1440,
+   "aspect": "3:4",
+   "fit": "cover",
+   "crop": "center-safe; keep full 3:4 frame, never crop characters at edges",
+   "screen": "story panel (chapter opening/closing hook)",
+   "set": "generator-hall"
+  },
+  "dialoguePairing": {
+   "speakers": [
+    "lyra",
+    "echo-7",
+    "vex-in-person"
+   ],
+   "caption": "outside art (UI text below panel)",
+   "barnaby": "never speaks; no dialogue; reactor prop in its one reactor-hall spot only"
+  },
+  "phase3": {
+   "file": "panels-layered/panel-ch35-redline.png",
+   "width": 1080,
+   "height": 1440,
+   "storyBeat": "Full throttle: needle pinned past the last painted number",
+   "set": "generator-hall"
+  },
+  "productionRecordOnly": "Layers below are Muse's production record only. Gemini places the finished flattened panel image exactly per display metadata and never assembles, crops or recomposes layers. effects/* layers are baked into the finished image and have no separate file.",
+  "set": "generator-hall"
+ },
+ "panel-ch36-painted-star": {
+  "chapter": "Ch.36",
+  "moment": "Painted star on the gauge; soup mugs raised, nobody cheering",
+  "backgroundShell": "backgrounds/gauge-room-shell",
+  "skyLaw": "interior / blue-spread window",
+  "layers": [
+   {
+    "sprite": "furniture/tool-shelves",
+    "role": "furniture",
+    "variant": null,
+    "x": 616,
+    "y": 130,
+    "w": 427,
+    "h": 430,
+    "groundY": 560,
+    "contactShadow": true
+   },
+   {
+    "sprite": "furniture/wall-gears",
+    "role": "furniture",
+    "variant": null,
+    "x": 28,
+    "y": 140,
+    "w": 375,
+    "h": 330,
+    "groundY": 470,
+    "contactShadow": true
+   },
+   {
+    "sprite": "furniture/workbench",
+    "role": "furniture",
+    "variant": null,
+    "x": 523,
+    "y": 810,
+    "w": 534,
+    "h": 430,
+    "groundY": 1240,
+    "contactShadow": true
+   },
+   {
+    "sprite": "furniture/desk-lamp",
+    "role": "furniture",
+    "variant": null,
+    "x": 884,
+    "y": 770,
+    "w": 161,
+    "h": 240,
+    "groundY": 1010,
+    "contactShadow": true
+   },
+   {
+    "sprite": "effects/blue-spread",
+    "role": "effects",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1440,
+    "bakedIn": true,
+    "note": "baked into finished panel image; no separate asset file; do not render separately"
+   },
+   {
+    "sprite": "furniture/gauge-console",
+    "role": "fixture",
+    "variant": null,
+    "x": 108,
+    "y": 520,
+    "w": 644,
+    "h": 720,
+    "groundY": 1240,
+    "contactShadow": true
+   },
+   {
+    "sprite": "poses/vex-gesturing",
+    "role": "character",
+    "variant": null,
+    "x": 429,
+    "y": 400,
+    "w": 722,
+    "h": 880,
+    "groundY": 1280,
+    "contactShadow": true
+   },
+   {
+    "sprite": "poses/lyra-looking-up",
+    "role": "character",
+    "variant": null,
+    "x": -34,
+    "y": 470,
+    "w": 427,
+    "h": 820,
+    "groundY": 1290,
+    "contactShadow": true
+   },
+   {
+    "sprite": "poses/echo-7-alarmed-curled",
+    "role": "character",
+    "variant": null,
+    "x": 396,
+    "y": 790,
+    "w": 428,
+    "h": 500,
+    "groundY": 1290,
+    "contactShadow": true
+   },
+   {
+    "sprite": "props/soup-pot",
+    "role": "prop",
+    "variant": null,
+    "x": 160,
+    "y": 1050,
+    "w": 280,
+    "h": 280,
+    "groundY": 1330,
+    "contactShadow": true
+   },
+   {
+    "sprite": "effects/painted-star",
+    "role": "effects",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1440,
+    "bakedIn": true,
+    "note": "baked into finished panel image; no separate asset file; do not render separately"
+   }
+  ],
+  "pipeline": "Phase 3 picture-book panel: premade background plate (shell+furniture+Barnaby) + people/Echo-7 generated into scene fresh from premade character reference sprites, depicting chapter story moment; exported ONE flattened PNG; intermediates not kept; Gemini only places finished image",
+  "display": {
+   "file": "panels-layered/panel-ch36-painted-star.png",
+   "width": 1080,
+   "height": 1440,
+   "aspect": "3:4",
+   "fit": "cover",
+   "crop": "center-safe; keep full 3:4 frame, never crop characters at edges",
+   "screen": "story panel (chapter opening/closing hook)",
+   "set": "gauge-room"
+  },
+  "dialoguePairing": {
+   "speakers": [
+    "lyra",
+    "echo-7",
+    "vex-in-person"
+   ],
+   "caption": "outside art (UI text below panel)",
+   "barnaby": "absent from this panel (not the reactor hall); at most its timing signal; never speaks"
+  },
+  "phase3": {
+   "file": "panels-layered/panel-ch36-painted-star.png",
+   "width": 1080,
+   "height": 1440,
+   "storyBeat": "Painted star on the gauge; soup mugs raised, nobody cheering",
+   "set": "gauge-room"
+  },
+  "productionRecordOnly": "Layers below are Muse's production record only. Gemini places the finished flattened panel image exactly per display metadata and never assembles, crops or recomposes layers. effects/* layers are baked into the finished image and have no separate file.",
+  "set": "gauge-room"
+ },
+ "panel-ch37-crown-stars": {
+  "locationPlate": "roof-arch",
+  "layers": [
+   {
+    "sprite": "characters/lyra",
+    "x": 98,
+    "y": 462,
+    "w": 452,
+    "h": 892
+   },
+   {
+    "sprite": "characters/vex-in-person",
+    "x": 364,
+    "y": 433,
+    "w": 395,
+    "h": 921
+   },
+   {
+    "sprite": "characters/echo-7",
+    "x": 590,
+    "y": 807,
+    "w": 375,
+    "h": 547
+   }
+  ],
+  "pipeline": "Phase 3 picture-book panel: premade background plate (shell+furniture+Barnaby) + people/Echo-7 generated into scene fresh from premade character reference sprites, depicting chapter story moment; exported ONE flattened PNG; intermediates not kept; Gemini only places finished image",
+  "chapter": "Ch.37",
+  "moment": "Crown among the stars (Phase 1 plate-composed)",
+  "skyLaw": "clear-stars",
+  "dialoguePairing": {
+   "speakers": [
+    "lyra",
+    "echo-7",
+    "vex-in-person"
+   ],
+   "caption": "outside art (UI text below panel)",
+   "barnaby": "absent from this panel (not the reactor hall); at most its timing signal; never speaks"
+  },
+  "backgroundShell": "backgrounds/roof-arch-shell",
+  "display": {
+   "file": "panels-layered/panel-ch37-crown-stars.png",
+   "width": 1080,
+   "height": 1440,
+   "aspect": "3:4",
+   "fit": "cover",
+   "crop": "center-safe; keep full 3:4 frame",
+   "screen": "story panel (chapter opening/closing hook)",
+   "set": "roof-deck-arch"
+  },
+  "phase3": {
+   "file": "panels-layered/panel-ch37-crown-stars.png",
+   "width": 1080,
+   "height": 1440,
+   "storyBeat": "Crown among the stars (Phase 1 plate-composed)",
+   "set": "roof-deck-arch"
+  },
+  "productionRecordOnly": "Layers below are Muse's production record only. Gemini places the finished flattened panel image exactly per display metadata and never assembles, crops or recomposes layers. effects/* layers are baked into the finished image and have no separate file.",
+  "set": "roof-deck-arch"
+ },
+ "panel-ch37b-apology-sent": {
+  "chapter": "Ch.37b",
+  "moment": "Apology sent, no reply: Tower Four still annoyed",
+  "backgroundShell": "backgrounds/foundry-spire-lit-valley-shell",
+  "skyLaw": "clear-stars",
+  "layers": [
+   {
+    "sprite": "furniture/plant-pots",
+    "role": "furniture",
+    "variant": null,
+    "x": -37,
+    "y": 960,
+    "w": 354,
+    "h": 340,
+    "groundY": 1300,
+    "contactShadow": true
+   },
+   {
+    "sprite": "poses/sister-tower-4-annoyed",
+    "role": "character",
+    "variant": null,
+    "x": 654,
+    "y": 260,
+    "w": 393,
+    "h": 1000,
+    "groundY": 1260,
+    "contactShadow": true
+   },
+   {
+    "sprite": "characters/lyra",
+    "role": "character",
+    "variant": null,
+    "x": 212,
+    "y": 470,
+    "w": 416,
+    "h": 820,
+    "groundY": 1290,
+    "contactShadow": true
+   },
+   {
+    "sprite": "characters/vex-in-person",
+    "role": "character",
+    "variant": null,
+    "x": 424,
+    "y": 470,
+    "w": 353,
+    "h": 820,
+    "groundY": 1290,
+    "contactShadow": true
+   },
+   {
+    "sprite": "poses/echo-7-alarmed-curled",
+    "role": "character",
+    "variant": null,
+    "x": 114,
+    "y": 810,
+    "w": 411,
+    "h": 480,
+    "groundY": 1290,
+    "contactShadow": true
+   },
+   {
+    "sprite": "props/contract",
+    "role": "prop",
+    "variant": null,
+    "x": 446,
+    "y": 172,
+    "w": 388,
+    "h": 388,
+    "groundY": 560,
+    "contactShadow": false
+   }
+  ],
+  "pipeline": "Phase 3 picture-book panel: premade background plate (shell+furniture+Barnaby) + people/Echo-7 generated into scene fresh from premade character reference sprites, depicting chapter story moment; exported ONE flattened PNG; intermediates not kept; Gemini only places finished image",
+  "display": {
+   "file": "panels-layered/panel-ch37b-apology-sent.png",
+   "width": 1080,
+   "height": 1440,
+   "aspect": "3:4",
+   "fit": "cover",
+   "crop": "center-safe; keep full 3:4 frame, never crop characters at edges",
+   "screen": "story panel (chapter opening/closing hook)",
+   "set": "foundry-spire-lit-valley"
+  },
+  "dialoguePairing": {
+   "speakers": [
+    "lyra",
+    "echo-7",
+    "vex-in-person",
+    "sister-tower-4"
+   ],
+   "caption": "outside art (UI text below panel)",
+   "barnaby": "absent from this panel (not the reactor hall); at most its timing signal; never speaks"
+  },
+  "phase3": {
+   "file": "panels-layered/panel-ch37b-apology-sent.png",
+   "width": 1080,
+   "height": 1440,
+   "storyBeat": "Apology sent, no reply: Tower Four still annoyed",
+   "set": "foundry-spire-lit-valley"
+  },
+  "productionRecordOnly": "Layers below are Muse's production record only. Gemini places the finished flattened panel image exactly per display metadata and never assembles, crops or recomposes layers. effects/* layers are baked into the finished image and have no separate file.",
+  "set": "foundry-spire-lit-valley"
+ },
+ "panel-ch38-apology": {
+  "chapter": "Ch.38",
+  "moment": "Apology in person: Tower Four's gold smile",
+  "backgroundShell": "backgrounds/catwalk-shell",
+  "skyLaw": "clear-stars",
+  "layers": [
+   {
+    "sprite": "furniture/signal-dish",
+    "role": "furniture",
+    "variant": null,
+    "x": 26,
+    "y": 600,
+    "w": 288,
+    "h": 600,
+    "groundY": 1200,
+    "contactShadow": true
+   },
+   {
+    "sprite": "furniture/crates-barrel",
+    "role": "furniture",
+    "variant": null,
+    "x": 770,
+    "y": 980,
+    "w": 321,
+    "h": 320,
+    "groundY": 1300,
+    "contactShadow": true
+   },
+   {
+    "sprite": "effects/stars",
+    "role": "effects",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1440,
+    "bakedIn": true,
+    "note": "baked into finished panel image; no separate asset file; do not render separately"
+   },
+   {
+    "sprite": "poses/sister-tower-4-smiling",
+    "role": "character",
+    "variant": null,
+    "x": 621,
+    "y": 170,
+    "w": 468,
+    "h": 1080,
+    "groundY": 1250,
+    "contactShadow": true
+   },
+   {
+    "sprite": "poses/vex-gesturing",
+    "role": "character",
+    "variant": null,
+    "x": 100,
+    "y": 380,
+    "w": 739,
+    "h": 900,
+    "groundY": 1280,
+    "contactShadow": true
+   },
+   {
+    "sprite": "characters/lyra",
+    "role": "character",
+    "variant": null,
+    "x": 466,
+    "y": 440,
+    "w": 427,
+    "h": 840,
+    "groundY": 1280,
+    "contactShadow": true
+   },
+   {
+    "sprite": "poses/echo-7-alarmed-curled",
+    "role": "character",
+    "variant": null,
+    "x": 77,
+    "y": 760,
+    "w": 446,
+    "h": 520,
+    "groundY": 1280,
+    "contactShadow": true
+   },
+   {
+    "sprite": "characters/gerald",
+    "role": "character",
+    "variant": null,
+    "x": -30,
+    "y": 500,
+    "w": 301,
+    "h": 420,
+    "groundY": 920,
+    "contactShadow": true
+   },
+   {
+    "sprite": "effects/rings",
+    "role": "effects",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1440,
+    "bakedIn": true,
+    "note": "baked into finished panel image; no separate asset file; do not render separately"
+   }
+  ],
+  "pipeline": "Phase 3 picture-book panel: premade background plate (shell+furniture+Barnaby) + people/Echo-7 generated into scene fresh from premade character reference sprites, depicting chapter story moment; exported ONE flattened PNG; intermediates not kept; Gemini only places finished image",
+  "display": {
+   "file": "panels-layered/panel-ch38-apology.png",
+   "width": 1080,
+   "height": 1440,
+   "aspect": "3:4",
+   "fit": "cover",
+   "crop": "center-safe; keep full 3:4 frame, never crop characters at edges",
+   "screen": "story panel (chapter opening/closing hook)",
+   "set": "catwalk"
+  },
+  "dialoguePairing": {
+   "speakers": [
+    "lyra",
+    "echo-7",
+    "vex-in-person",
+    "sister-tower-4"
+   ],
+   "caption": "outside art (UI text below panel)",
+   "barnaby": "absent from this panel (not the reactor hall); at most its timing signal; never speaks"
+  },
+  "phase3": {
+   "file": "panels-layered/panel-ch38-apology.png",
+   "width": 1080,
+   "height": 1440,
+   "storyBeat": "Apology in person: Tower Four's gold smile",
+   "set": "catwalk"
+  },
+  "productionRecordOnly": "Layers below are Muse's production record only. Gemini places the finished flattened panel image exactly per display metadata and never assembles, crops or recomposes layers. effects/* layers are baked into the finished image and have no separate file.",
+  "set": "catwalk"
+ },
+ "panel-ch39-heart-slot-hatch": {
+  "chapter": "Ch.39",
+  "moment": "The Heart Slot: forge the twentieth shell together",
+  "backgroundShell": "backgrounds/reactor-hall-shell",
+  "skyLaw": "clear-stars / interior hatch",
+  "layers": [
+   {
+    "sprite": "furniture/crates-barrel",
+    "role": "furniture",
+    "variant": null,
+    "x": -10,
+    "y": 820,
+    "w": 361,
+    "h": 360,
+    "groundY": 1180,
+    "contactShadow": true
+   },
+   {
+    "sprite": "furniture/gauge-console",
+    "role": "furniture",
+    "variant": null,
+    "x": 712,
+    "y": 690,
+    "w": 385,
+    "h": 430,
+    "groundY": 1120,
+    "contactShadow": true
+   },
+   {
+    "sprite": "effects/stars",
+    "role": "effects",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1440,
+    "bakedIn": true,
+    "note": "baked into finished panel image; no separate asset file; do not render separately"
+   },
+   {
+    "sprite": "cores/nebula-heart",
+    "role": "machine",
+    "variant": null,
+    "x": 250,
+    "y": 500,
+    "w": 620,
+    "h": 620,
+    "groundY": 1120,
+    "contactShadow": true
+   },
+   {
+    "sprite": "barnaby/stage-7",
+    "role": "reactor-prop",
+    "variant": null,
+    "x": -60,
+    "y": 630,
+    "w": 520,
+    "h": 640,
+    "groundY": 1270,
+    "contactShadow": true,
+    "barnabyPlacement": {
+     "surface": "Foundry tap scene (reactor hall) only",
+     "position": "left foreground spot: x 2%-32% of scene width, bottom edge at 87% of scene height, height 30% of scene height, in front of the plain reactor-hall backdrop",
+     "tapArea": "exactly the same rectangle as the sprite (x 2%-32%, bottom 87%, height 30%); no other Barnaby tap target anywhere",
+     "pronoun": "it/its",
+     "role": "fixed main reactor prop, never a character/speaker/avatar/cast member"
+    }
+   },
+   {
+    "sprite": "poses/lyra-working",
+    "role": "character",
+    "variant": null,
+    "x": 76,
+    "y": 470,
+    "w": 628,
+    "h": 820,
+    "groundY": 1290,
+    "contactShadow": true
+   },
+   {
+    "sprite": "poses/vex-gesturing",
+    "role": "character",
+    "variant": null,
+    "x": 437,
+    "y": 430,
+    "w": 706,
+    "h": 860,
+    "groundY": 1290,
+    "contactShadow": true
+   },
+   {
+    "sprite": "poses/echo-7-alarmed-curled",
+    "role": "character",
+    "variant": null,
+    "x": 736,
+    "y": 790,
+    "w": 428,
+    "h": 500,
+    "groundY": 1290,
+    "contactShadow": true
+   },
+   {
+    "sprite": "effects/rings",
+    "role": "effects",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1440,
+    "bakedIn": true,
+    "note": "baked into finished panel image; no separate asset file; do not render separately"
+   }
+  ],
+  "pipeline": "Phase 3 picture-book panel: premade background plate (shell+furniture+Barnaby) + people/Echo-7 generated into scene fresh from premade character reference sprites, depicting chapter story moment; exported ONE flattened PNG; intermediates not kept; Gemini only places finished image",
+  "display": {
+   "file": "panels-layered/panel-ch39-heart-slot-hatch.png",
+   "width": 1080,
+   "height": 1440,
+   "aspect": "3:4",
+   "fit": "cover",
+   "crop": "center-safe; keep full 3:4 frame, never crop characters at edges",
+   "screen": "story panel (chapter opening/closing hook)",
+   "set": "reactor-hall"
+  },
+  "dialoguePairing": {
+   "speakers": [
+    "lyra",
+    "echo-7",
+    "vex-in-person"
+   ],
+   "caption": "outside art (UI text below panel)",
+   "barnaby": "never speaks; no dialogue; reactor prop in its one reactor-hall spot only"
+  },
+  "phase3": {
+   "file": "panels-layered/panel-ch39-heart-slot-hatch.png",
+   "width": 1080,
+   "height": 1440,
+   "storyBeat": "The Heart Slot: forge the twentieth shell together",
+   "set": "reactor-hall"
+  },
+  "productionRecordOnly": "Layers below are Muse's production record only. Gemini places the finished flattened panel image exactly per display metadata and never assembles, crops or recomposes layers. effects/* layers are baked into the finished image and have no separate file.",
+  "set": "reactor-hall"
+ },
+ "panel-ch39b-lever": {
+  "chapter": "Ch.39b",
+  "moment": "Lever flashback: young Vex chooses (historical, lime overload)",
+  "backgroundShell": "backgrounds/historical-controls-shell",
+  "skyLaw": "historical (lime overload)",
+  "layers": [
+   {
+    "sprite": "furniture/crates-barrel",
+    "role": "furniture",
+    "variant": null,
+    "x": -10,
+    "y": 820,
+    "w": 361,
+    "h": 360,
+    "groundY": 1180,
+    "contactShadow": true
+   },
+   {
+    "sprite": "furniture/gauge-console",
+    "role": "furniture",
+    "variant": null,
+    "x": 712,
+    "y": 690,
+    "w": 385,
+    "h": 430,
+    "groundY": 1120,
+    "contactShadow": true
+   },
+   {
+    "sprite": "furniture/gauge-console",
+    "role": "fixture",
+    "variant": null,
+    "x": 307,
+    "y": 540,
+    "w": 626,
+    "h": 700,
+    "groundY": 1240,
+    "contactShadow": true
+   },
+   {
+    "sprite": "characters/vex-cassette",
+    "role": "character",
+    "variant": "silhouette",
+    "x": 158,
+    "y": 360,
+    "w": 403,
+    "h": 920,
+    "groundY": 1280,
+    "contactShadow": true
+   },
+   {
+    "sprite": "characters/council",
+    "role": "character",
+    "variant": "dim",
+    "x": 667,
+    "y": 480,
+    "w": 476,
+    "h": 760,
+    "groundY": 1240,
+    "contactShadow": true
+   },
+   {
+    "sprite": "effects/glow",
+    "role": "effects",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1440,
+    "bakedIn": true,
+    "note": "baked into finished panel image; no separate asset file; do not render separately"
+   },
+   {
+    "sprite": "effects/darken",
+    "role": "effects",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1440,
+    "bakedIn": true,
+    "note": "baked into finished panel image; no separate asset file; do not render separately"
+   }
+  ],
+  "pipeline": "Phase 3 picture-book panel: premade background plate (shell+furniture+Barnaby) + people/Echo-7 generated into scene fresh from premade character reference sprites, depicting chapter story moment; exported ONE flattened PNG; intermediates not kept; Gemini only places finished image",
+  "display": {
+   "file": "panels-layered/panel-ch39b-lever.png",
+   "width": 1080,
+   "height": 1440,
+   "aspect": "3:4",
+   "fit": "cover",
+   "crop": "center-safe; keep full 3:4 frame, never crop characters at edges",
+   "screen": "story panel (chapter opening/closing hook)",
+   "set": "historical-controls"
+  },
+  "dialoguePairing": {
+   "speakers": [
+    "vex-in-person"
+   ],
+   "caption": "outside art (UI text below panel)",
+   "barnaby": "absent from this panel (not the reactor hall); at most its timing signal; never speaks",
+   "council": "Council never speaks: its words arrive as letter/memo text (no avatar, no dialogue line)"
+  },
+  "phase3": {
+   "file": "panels-layered/panel-ch39b-lever.png",
+   "width": 1080,
+   "height": 1440,
+   "storyBeat": "Lever flashback: young Vex chooses (historical, lime overload)",
+   "set": "historical-controls"
+  },
+  "productionRecordOnly": "Layers below are Muse's production record only. Gemini places the finished flattened panel image exactly per display metadata and never assembles, crops or recomposes layers. effects/* layers are baked into the finished image and have no separate file.",
+  "set": "historical-controls"
+ },
+ "panel-ch40-sovereign": {
+  "locationPlate": "foundry-spire-lit-valley",
+  "layers": [
+   {
+    "sprite": "characters/lyra",
+    "x": 90,
+    "y": 519,
+    "w": 424,
+    "h": 835
+   },
+   {
+    "sprite": "characters/vex-in-person",
+    "x": 332,
+    "y": 490,
+    "w": 371,
+    "h": 864
+   },
+   {
+    "sprite": "characters/echo-7",
+    "x": 535,
+    "y": 836,
+    "w": 355,
+    "h": 518
+   },
+   {
+    "sprite": "characters/desk-cactus",
+    "x": -25,
+    "y": 951,
+    "w": 310,
+    "h": 403
+   }
+  ],
+  "pipeline": "Phase 3 picture-book panel: premade background plate (shell+furniture+Barnaby) + people/Echo-7 generated into scene fresh from premade character reference sprites, depicting chapter story moment; exported ONE flattened PNG; intermediates not kept; Gemini only places finished image",
+  "chapter": "Ch.40",
+  "moment": "Sovereign finale (Phase 1 plate-composed)",
+  "skyLaw": "clear-stars",
+  "dialoguePairing": {
+   "speakers": [
+    "lyra",
+    "echo-7",
+    "vex-in-person",
+    "sister-tower-4"
+   ],
+   "caption": "outside art (UI text below panel)",
+   "barnaby": "absent from this panel (not the reactor hall); at most its timing signal; never speaks"
+  },
+  "backgroundShell": "backgrounds/crown-sky-circle-shell",
+  "display": {
+   "file": "panels-layered/panel-ch40-sovereign.png",
+   "width": 1080,
+   "height": 1440,
+   "aspect": "3:4",
+   "fit": "cover",
+   "crop": "center-safe; keep full 3:4 frame",
+   "screen": "story panel (chapter opening/closing hook)",
+   "set": "crown-sky-circle"
+  },
+  "phase3": {
+   "file": "panels-layered/panel-ch40-sovereign.png",
+   "width": 1080,
+   "height": 1440,
+   "storyBeat": "Sovereign finale (Phase 1 plate-composed)",
+   "set": "crown-sky-circle"
+  },
+  "productionRecordOnly": "Layers below are Muse's production record only. Gemini places the finished flattened panel image exactly per display metadata and never assembles, crops or recomposes layers. effects/* layers are baked into the finished image and have no separate file.",
+  "set": "crown-sky-circle"
+ },
+ "panel-ch40b-knock-back": {
+  "chapter": "Ch.40b",
+  "moment": "Knock-back: Barnaby knocks twice, Lyra knocks back first",
+  "backgroundShell": "backgrounds/reactor-hall-shell",
+  "skyLaw": "interior (clear-stars window)",
+  "layers": [
+   {
+    "sprite": "furniture/crates-barrel",
+    "role": "furniture",
+    "variant": null,
+    "x": -10,
+    "y": 820,
+    "w": 361,
+    "h": 360,
+    "groundY": 1180,
+    "contactShadow": true
+   },
+   {
+    "sprite": "furniture/gauge-console",
+    "role": "furniture",
+    "variant": null,
+    "x": 712,
+    "y": 690,
+    "w": 385,
+    "h": 430,
+    "groundY": 1120,
+    "contactShadow": true
+   },
+   {
+    "sprite": "effects/stars",
+    "role": "effects",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1440,
+    "bakedIn": true,
+    "note": "baked into finished panel image; no separate asset file; do not render separately"
+   },
+   {
+    "sprite": "characters/vex-in-person",
+    "role": "character",
+    "variant": "soft",
+    "x": 716,
+    "y": 500,
+    "w": 327,
+    "h": 760,
+    "groundY": 1260,
+    "contactShadow": true
+   },
+   {
+    "sprite": "poses/echo-7-alarmed-curled",
+    "role": "character",
+    "variant": "soft",
+    "x": 506,
+    "y": 780,
+    "w": 428,
+    "h": 500,
+    "groundY": 1280,
+    "contactShadow": true
+   },
+   {
+    "sprite": "barnaby/stage-8",
+    "role": "reactor-prop",
+    "variant": null,
+    "x": 43,
+    "y": 500,
+    "w": 634,
+    "h": 780,
+    "groundY": 1280,
+    "contactShadow": true,
+    "barnabyPlacement": {
+     "surface": "Foundry tap scene (reactor hall) only",
+     "position": "left foreground spot: x 2%-32% of scene width, bottom edge at 87% of scene height, height 30% of scene height, in front of the plain reactor-hall backdrop",
+     "tapArea": "exactly the same rectangle as the sprite (x 2%-32%, bottom 87%, height 30%); no other Barnaby tap target anywhere",
+     "pronoun": "it/its",
+     "role": "fixed main reactor prop, never a character/speaker/avatar/cast member"
+    }
+   },
+   {
+    "sprite": "poses/lyra-kneeling",
+    "role": "character",
+    "variant": null,
+    "x": 341,
+    "y": 580,
+    "w": 598,
+    "h": 720,
+    "groundY": 1300,
+    "contactShadow": true
+   },
+   {
+    "sprite": "effects/rings",
+    "role": "effects",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1440,
+    "bakedIn": true,
+    "note": "baked into finished panel image; no separate asset file; do not render separately"
+   },
+   {
+    "sprite": "effects/glow",
+    "role": "effects",
+    "x": 0,
+    "y": 0,
+    "w": 1080,
+    "h": 1440,
+    "bakedIn": true,
+    "note": "baked into finished panel image; no separate asset file; do not render separately"
+   }
+  ],
+  "pipeline": "Phase 3 picture-book panel: premade background plate (shell+furniture+Barnaby) + people/Echo-7 generated into scene fresh from premade character reference sprites, depicting chapter story moment; exported ONE flattened PNG; intermediates not kept; Gemini only places finished image",
+  "display": {
+   "file": "panels-layered/panel-ch40b-knock-back.png",
+   "width": 1080,
+   "height": 1440,
+   "aspect": "3:4",
+   "fit": "cover",
+   "crop": "center-safe; keep full 3:4 frame, never crop characters at edges",
+   "screen": "story panel (chapter opening/closing hook)",
+   "set": "reactor-hall"
+  },
+  "dialoguePairing": {
+   "speakers": [
+    "lyra",
+    "echo-7",
+    "vex-in-person"
+   ],
+   "caption": "outside art (UI text below panel)",
+   "barnaby": "never speaks; no dialogue; reactor prop in its one reactor-hall spot only"
+  },
+  "phase3": {
+   "file": "panels-layered/panel-ch40b-knock-back.png",
+   "width": 1080,
+   "height": 1440,
+   "storyBeat": "Knock-back: Barnaby knocks twice, Lyra knocks back first",
+   "set": "reactor-hall"
+  },
+  "productionRecordOnly": "Layers below are Muse's production record only. Gemini places the finished flattened panel image exactly per display metadata and never assembles, crops or recomposes layers. effects/* layers are baked into the finished image and have no separate file.",
+  "set": "reactor-hall"
+ },
+ "setBible": "SET-BIBLE.md (41 named sets) panel-to-set assignment binding; no-forced-reuse law (Tyler Dec 18 04:30)"
+}

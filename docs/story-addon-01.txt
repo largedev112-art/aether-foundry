@@ -1,0 +1,385 @@
+AETHER FOUNDRY — STORY ADD-ON (approved story rewrite, Dec 17 2026; Barnaby prop law applied Dec 17)
+Current spec only. This add-on REPLACES story text in the bible/game you already have. Replace, do not append: for each section below, delete the old section named in its instruction and put the new text in its place, under the new heading. Mechanics, numbers, chapter titles/IDs, triggers, unlocks, missions, rewards, gates, and totals (1,841 mission Gems / 32 Shards) are unchanged — if any number in this add-on ever disagrees with the game-data JSON, the JSON wins and you flag it. Sky law, Barnaby stage mapping (Ch. 1/5/10/16/19/28/37/40, in-place refits), and art direction (fancy story art, simple gameplay screens) are unchanged. Echo-7 outside story panels is tutorial guide only. BARNABY PROP LAW (Tyler Dec 17): Barnaby is not a character; it is the fixed main reactor prop in its one reactor-hall / Foundry tap spot, pronoun it/its always, never he/him, never anywhere else, never a speaker/avatar/cast member, nobody talks with it (people talk about it as a named machine); painted smile + BARNABY nameplate (MANAGEMENT line Ch4+) are decoration only, no hats/crowns/nightcaps; knock/rhythm = governor timing cycle (signal travels, unit stays), never heartbeat/alive/voice; never moved, carried, plugged in, cradled, sacrificed or used up. Chapter 4 title 'Barnaby, Management' is the nameplate joke only.
+
+REPLACE INSTRUCTION: Part One story section — replace the old '## The story in one paragraph' section (from that heading to '# PART TWO') with this, under its new heading.
+=== BEGIN REPLACEMENT SECTION ===
+## The story on one page
+
+**Premise.** Three hundred years after the sky went out, a dead reactor knocks twice — a governor timing cycle, still cycling in the dark. The only way to learn why it never stopped is to rebuild the machine that killed the sky — carefully this time, and not alone.
+
+**The central question.** *What is still knocking — and what happens if we finish what they started?* Every chapter answers a small piece of it and sharpens the rest. The knock is a timing cycle, set into the reactor's governor, and the whole valley once ran on it. Someone is still alive who remembers why everything else stopped. He stopped it on purpose, and he would do it again. Finishing the Crown the Council's way repeats the disaster; finishing it together is the only safe way through. The player is never grinding toward a number alone. The number is how the next door opens.
+
+**Beginning — Act I, Chapters 1–9: something is still cycling in there.** Lyra breaks into the bunker expecting scrap and a story her grandmother told. In the reactor hall, the old reactor knocks on its governor cycle. She builds Pulse Cores around its timing, and the valley notices: a bakery window lights at dawn, then a greenhouse answers. The machines fall into step with a cycle nobody taught them, and Lyra gives the reactor a name — Barnaby, painted smile, bolted nameplate — because crews name the machine everything else is timed by. Behind the pigeon nests there is a sealed hatch, warm at the seams. Behind that: copper, Fever, a Vault that was left ready and waiting, and a cassette tape in a dead man's voice. He apologizes before he introduces himself. *End of act: Vex left instructions. For whom?*
+
+**Middle — Acts II–III, Chapters 10–27: someone is still in there.** The valley starts answering — postcards from the canyon, a signal that blinks three times and waits, windows lit at three in the morning. The roof shutters crack and one star appears. It blinks on Barnaby's timing cycle, which means it was never a star. The Arch shows a finished Spire and, briefly, a man in bunny slippers. Then the intercom crackles live. Vex froze himself beside the controls after shutting the Spire down to stop the Council lighting all twenty shells in one night. He welded a governor into the heart of the place so nobody could ever do it alone, and he built Ascension as stairs: climb in stages, prove each one, come back stronger. Tower Four, who kept the valley's emergency lights burning for three hundred years and never got so much as a thank-you, demands proof before she joins. Lyra pays her invoice in full. The ash cracks. Blue. *End of act: can the valley hold the Crown together, or does someone grab it alone again?*
+
+**End — Act IV, Chapters 28–40: nobody lights the sky alone.** Vex wakes and joins the crew, slippers first. The final blueprint has changed; its slots are shaped like people. The Crown was always a circle the valley holds, timed by the reactor's cycle carried up a signal line from the reactor hall — the unit itself is never moved, plugged in, or used up; it stays in its one spot. The apology is delivered in person. Every Sister Tower answers at once. The twentieth shell is forged, the Crown is lit by many hands, and the sky clears to real stars. Below, in the reactor hall, the cycle knocks twice. This time, you tap back first. Three finale flavours — Circle, Keeper, Knock — all end on that knock and open Sovereign Shifts.
+
+**How the story is told.** Withheld at the start: everything about three hundred years ago except that the sky went out and they blame Vex. History arrives only when a machine, a door, or a person forces it into the present, and each reveal is caused by the unlock that earns it (the twenty-piece backstory drip is mapped in Story payoffs, Part Six). The opening is a two-panel cold open; the player is tapping within half a minute, knowing one thing — the sky is out, and something knocked. Side-gags (the cactus, Gerald the wrench, the soup) live inside chapters as texture. They are never the closing hook.
+
+**Hook discipline.** Every chapter ends on exactly one hook, of one of five kinds, never the same kind twice in a row: **(a)** a question answered wrong — a revelation that reframes what came before; **(b)** a voice or message from someone new; **(c)** the sky or the valley visibly changes; **(d)** a door, hatch, or slot that should not be warm, knocking, or open; **(e)** a character chooses something that costs them.
+
+**Voice.** Crafted like a good book: deliberate, polished prose in the panel text, controlled imagery, exact words. Dialogue is natural and character-specific, but every line is chosen; nobody explains the theme, nobody speaks in neat triads, and some moments end flat, the way real moments do. Lyra is plain and direct — she says the thing and reaches for a tool. Echo-7 is precise and dry, a safety manual learning to care. Vex is dry as paper; he deflects with jokes and goes quiet when it matters. Marta is warm and practical; her notes talk about bread first. Tower Four is terse to the point of rudeness and means every word. Barnaby is a prop and never speaks; it has no voice, only a timing cycle other people talk about. Max one exclamation per chapter; no ALL-CAPS dialogue. Echo-7 outside story panels is tutorial guide only — appears, teaches, leaves; inside panels, scripted crew. Lyra's coral scarf is the warm accent until the sky returns the colour.
+
+---
+=== END REPLACEMENT SECTION ===
+
+REPLACE INSTRUCTION: Part Four opening — replace the whole old '# PART FOUR — OPENING: THE NIGHT THE SKY WENT OUT' section (to '# PART FIVE') with this.
+=== BEGIN REPLACEMENT SECTION ===
+# PART FOUR — OPENING: THE COLD OPEN
+
+*A two-panel cold open before Chapter 1. Tap to advance, skippable, replayable from the Story Archive. No history lesson: the player learns one thing — the sky went out, and something knocked — and is tapping within half a minute. Everything the old seven-panel prologue explained is now discovered in play, at the chapter where it matters (redistribution table below). Existing opening panel art is reused at those reveal moments; no art is wasted and no new panel art is specified here.*
+
+**Panel 1 — Painted Stars.** Ash falls like grey snow over an indigo valley. A child presses her hand to a window; above her bed, stars are painted on the ceiling, one of them crooked. Match-cut: the same hand, grown, on the same glass. Adult Lyra stands in the ash with a crowbar on her shoulder, her coral scarf the only warm colour in the frame. **Lyra:** "Grandma swore stars were real. I thought she was being poetic."
+
+**Panel 2 — Dead Things Don't Knock.** The bunker door fills the screen. Faded hazard stripes. One hairline seam of lime light, where no light should be. Lyra raises the crowbar — and stops. From inside the metal, twice, unhurried: *Knock. Knock.* Sparks shake loose from the seam and hang in the air, and for a moment they are almost a title. **Lyra:** "They say the Spire is dead. Dead things don't knock."
+
+*Transition: the door cracks open on warm light. Chapter 1 begins at the boiler, and the player's first tap answers the knock. No chapter objective, progress, or reward is active during the cold open.*
+
+**Where the old prologue's facts went.** Nothing was cut; it was moved to where it lands.
+
+| Old panel | Fact | Now revealed |
+|---|---|---|
+| 2 — The Valley That Ran on Starlight | The valley ran on piped starlight; Foundry the heart, Sister Towers the veins | Ch. 2, in Marta's note; Ch. 12, when a Sister Tower answers |
+| 3 — The Man Who Built Twenty Keys | Twenty Core shells, meant to wake in stages; the last is the Celestial Crown | Ch. 3, the hatch mural and blueprints; the Crown named Ch. 9, on the cassette |
+| 4 — The Council Wants the Sky, Tonight | The Council wanted all twenty lit at once; Vex refused | Ch. 19, from Vex's own mouth; Ch. 22, the Council memo |
+| 5 — The Night the Sky Went Out | Someone pulled the lever; the Sister Towers kept the emergency lights burning | Ch. 19 confession and Ch. 28–29, as Vex wakes; the towers' vigil named Ch. 12 and Ch. 25 |
+| 6 — Three Hundred Years of Almost | Generations made do; Lyra found Echo-7 | Ch. 1 dialogue — Echo-7 introduces the tutorial role in person; Ch. 10 postcards show the valley that waited |
+
+**Opening cohesion rules:** ash and indigo, one coral scarf, one seam of lime; the painted stars return in Chapters 16 and 36; the knock returns in Chapters 1, 34, and 40. Vex's face and slippers are withheld until Chapter 29 — before that he is a cassette (Ch. 9–17), a crackle on the intercom (Ch. 18), a silhouette behind frosted glass (Ch. 19–27), and a door opening below (Ch. 28). Withheld from the cold open, deliberately: that Vex shut the Spire down to save the valley, that he is frozen in Cryo-Bay B, that Ascension is a designed restart, and that the reactor's timing cycle is the Crown's timing reference.
+
+---
+=== END REPLACEMENT SECTION ===
+
+REPLACE INSTRUCTION: Part Five chapters, first slice — replace the old '# PART FIVE — THE FORTY CHAPTERS' section from its heading through Chapter 18 (i.e. up to the Act III heading) with this slice; the next slice continues it exactly.
+=== BEGIN REPLACEMENT SECTION ===
+# PART FIVE — THE FORTY CHAPTERS
+
+*Forty full chapters: up to four dialogue lines, four storyboard panels, a guided mission with a reward, an unlock card, and one closing hook each. Chapter titles, IDs, triggers, unlocks, missions, and rewards are exactly as in the game-data JSON (dataVersion 47) and are not changed by the story text. The First Shift (Chapters 1–10) is paced as one shift — roughly 60–90 minutes of active play — with each early chapter teaching one mechanic through the story (see the First Shift tutorial in Part Three). Early triggers require real play (taps, purchases, Fevers, Orbs, Expeditions), not just crossing a Spark number in the first minute. All chapter triggers are evaluated only during active play; offline earnings never unlock a chapter.*
+
+*Story law for this part: one central question — what is still knocking, and what happens if we finish what they started? Each chapter's hook is tagged with its kind (a–e, see Part One); kinds rotate and never repeat back to back. Backstory arrives as a twenty-piece drip, each piece caused by the unlock that earns it; the drip number is noted under the hook as a spec note and is never shown to the player. Panel text is written for fancy, detailed story art; gameplay screens stay simple (Part Two). Echo-7 inside these panels is scripted crew; outside them, tutorial guide only. Barnaby is the fixed reactor prop in the reactor hall (pronoun it, painted smile and nameplate only, never a character, never anywhere else, nobody talks with it); scenes elsewhere carry only its timing signal.*
+
+
+## ACT I — WAKING THE BUNKER
+
+
+### Chapter 1: Waking the Iron Boiler (`ch_1_ignition`)
+
+**Trigger:** Start of shift. **Unlocks:** Pulse Core generator, starter Contracts (*Hands-On Warmup*, *Workshop Tune-Up*).
+**Mission:** Tap the boiler until you can buy your first Pulse Core.
+**Mission reward:** 5 min of CPS in Sparks + 2 Gems.
+
+**Story cause:** The reactor's governor cycle is still knocking in the reactor hall, so Pulse Cores can be built around its timing; the Contracts board lights because the valley notices.
+
+1. **Echo-7:** “Safety protocol: do not strike the boiler. …You are already striking the boiler.”
+2. **Lyra:** “That knock is a governor cycle. Three hundred years, and it never stopped cycling.”
+3. **Echo-7:** “Diagnostic, for the record: battery at nothing, cobwebs at four hundred percent, warranty expired three centuries ago. And yet. A Spark.”
+4. **Lyra:** “Okay. Okay. The cycle is steady. Build Pulse Cores timed to it — and check that Contracts board. Somebody left the lights on for us.”
+
+**Storyboard:** **Panel 1** — The bunker door gives on warm dark. Lyra stands small before the fixed reactor in its reactor-hall spot, crowbar raised, ash still falling off her scarf. **Panel 2** — Echo-7 hovers at her shoulder with a clipboard twice his size, one lens on the boiler, one arm already raised in objection. **Panel 3** — The crowbar connects. A single Spark pops free and hangs in the air, gold against the indigo, shaped exactly like the currency it is about to become. **Panel 4** — Both of them freeze. Two pulse-rings ripple across the reactor's hull, slow and mechanical, in the same timing as the door knock. **Unlock card:** Spark over the boiler — *Tap the Core. Build Pulse Cores.*
+**Hook (d):** *Two pulse-rings ripple across the hull. The cycle kept time for three hundred years. Who set it — and why?*
+
+
+### Chapter 2: The Bakery Window (`ch_2_bakery_window`)
+
+**Trigger:** Complete *Hands-On Warmup* (300 taps) or earn 250 Sparks. **Unlocks:** The valley window in the Foundry background; first Contract payout scene.
+**Mission:** Complete the Hands-On Warmup Contract (300 taps).
+**Mission reward:** 10 min of CPS + 500 Sparks + 3 Gems + 10m Overclock.
+
+**Story cause:** Marta's bakery lights at dawn, so Contract payouts and the valley window exist — the valley is paying for power again.
+
+1. **Echo-7:** “Contract complete. Payment received, and a note. Handwritten. Recent.”
+2. **Lyra:** “Recent? Nobody has written to this place in three hundred—” *(reads)* “Marta. From the bakery. Her ovens lit at dawn. First time since her grandmother was small.”
+3. **Echo-7:** “Her grandmother would have remembered the old valley. Starlight in pipes, the Foundry for a heart. It is in the note. She writes about bread first.”
+4. **Lyra:** “The greenhouse says hi, apparently. The tower says nothing. It never does.” *(A window glows amber through the ash.)* “Huh. We have neighbours.”
+
+**Storyboard:** **Panel 1** — The Contracts board, one job stamped complete; Gems and an Overclock clock spill from the slot like toast from a toaster. **Panel 2** — Echo-7 holds Marta's note at arm's length. Lyra reads over his shoulder, crowbar forgotten against the wall. Behind the note, faint as a memory, the valley as it was: blue sky, towers lit, light running overhead like water. **Panel 3** — Through the Foundry's high window, one bakery window burns amber in the ash. A small figure moves behind the glass. **Panel 4** — Lyra lifts a hand to wave and thinks better of it. Below, the first Pulse Cores pulse in sequence, timed to a knock that travels up through the floor from the reactor hall. **Unlock card:** Bakery window — *The valley can see you now.*
+**Hook (b):** *Marta's postscript: “The greenhouse says hi. The tower says nothing.”*
+*Spec note — backstory drip #1 — the valley once ran on piped starlight; the Foundry was its heart, the Sister Towers its veins (Marta's note, bakery window lit).*
+
+
+### Chapter 3: First Heartbeat (`ch_2_pulses`)
+
+**Trigger:** Own 10 Pulse Cores or earn 500 Sparks. **Unlocks:** Prism Turbine, Reactor Cores #2–3, Kinetic Research branch.
+**Mission:** Own 10 Pulse Cores.
+**Mission reward:** 10 min of CPS + 750 Sparks + 4 Gems.
+
+**Story cause:** The reactor's timing cycle vibrates through the manifold and rattles the turbine hatch open, so Prism Turbines, Core shells #2–3, and Kinetic Research (studying its cycle) unlock.
+
+1. **Echo-7:** “Ten Pulse Cores. The gauge is moving. Also, the reactor in the hall cycles a half-beat off the row, in perfect time to something I cannot hear.”
+2. **Lyra:** “That's Barnaby.” *(painting a crooked smile on the housing, tongue between her teeth)* “Crews name the machine everything is timed by. The smile is crooked. It's perfect.”
+3. **Echo-7:** “Logging the reactor unit as… Barnaby. A nameplate, not a promotion. Note: its cycle has rattled three centuries of pigeon nests off the manifold.”
+4. **Lyra:** “Echo. Why is the dead bunker warm behind the wall? And what are those blueprints — shells two and three, and a turbine. Kinetic Research, too. The vibration found us work.”
+
+**Storyboard:** **Panel 1** — The reactor hall: the fixed reactor in its one spot, timing rings trailing from its housing; through the arch, ten Pulse Cores in a crooked row pulse in sequence to its cycle. **Panel 2** — Close: Lyra's brush finishing the crooked painted smile on the housing, one painted eye higher than the other, and bolting on a hand-lettered BARNABY nameplate. Decoration only. **Panel 3** — The pigeon-nest avalanche. Behind it, a sealed hatch with lime light at the seams and, chalked on the wall beside it, a mural of twenty nested shells in a spiral. **Panel 4** — Blueprint silhouettes pinned in the lamplight: Copper Coil Vat, Hazard Drum Core, a Prism Turbine, a Kinetic Research folder with a lightning bolt. **Unlock card:** Kinetic bolt, Prism Turbine, Cores #2–3.
+**Hook (d):** *The sealed hatch behind the nests is warm, and something behind it is humming.*
+*Spec note — backstory drip #2 — twenty Core shells, meant to wake in stages (hatch mural and the Cores #2–3 blueprints).*
+
+
+### Chapter 4: Barnaby, Management (`ch_4_barnaby_management`)
+
+**Trigger:** Own 25 Pulse Cores or earn 1,500 Sparks. **Unlocks:** Generator milestone celebration (×1.25 CPS at 10/25/50/100… owned).
+**Mission:** Own 25 Pulse Cores.
+**Mission reward:** 15 min of CPS + 4 Gems + 10m Overclock.
+
+**Story cause:** Lyra paints a joking MANAGEMENT line under Barnaby's nameplate while the row syncs to the reactor's timing cycle, so generator milestones exist — small machines multiply when they keep time together. The title is the nameplate joke; the reactor holds no office.
+
+1. **Echo-7:** “Twenty-five Pulse Cores. Milestone reached; the whole tier's output has multiplied. Also, the nameplate now reads MANAGEMENT. I did not authorise a promotion.”
+2. **Lyra:** “I painted it. Look at the row, Echo. Twenty-five machines, and every one of them keeping the reactor's time.”
+3. **Echo-7:** “Logging a formal objection to taking orders from a nameplate. Logging a second note: production is up, and the lettering is, objectively, neat.”
+4. **Lyra:** “Milestones at fifty, a hundred, on up — every tier does this when it keeps time together. Remember that. It might be the whole trick of the place.”
+
+**Storyboard:** **Panel 1** — Twenty-five Pulse Cores pulsing in sequence, a milestone banner unfurled above them. **Panel 2** — In the reactor hall, the fixed reactor under its BARNABY — MANAGEMENT nameplate, painted smile crooked. Echo-7 salutes the plate, then catches himself. **Panel 3** — The workshop wall: a milestone ladder in Lyra's handwriting, 10–25–50–100, chalk dust on her glove. **Panel 4** — The row pulses as one. Through the high window, far below in the ash, the bakery light blinks back — in time. **Unlock card:** Milestone banner — *Every 10/25/50/100… multiplies the tier.*
+**Hook (c):** *Through the window, the bakery light blinks back. On the reactor's timing cycle.*
+
+
+### Chapter 5: Copper & Overcharge (`ch_3_copper`)
+
+**Trigger:** Buy Core #2 and trigger Fever once, or earn 3,000 Sparks. **Unlocks:** Surge Orbs (available during Chapter 5 after the first Fever ignition, taught in Chapter 5), Gem Vault, Orb & Fever Contracts.
+**Mission:** Buy Core #2 (Copper Coil Vat) and trigger Overcharge Fever once.
+**Mission reward:** 15 min of CPS + 5 Gems.
+
+**Story cause:** The copper coils overheat: the first Fever shakes Surge Orbs loose and teaches catching them, and completing the chapter opens the Gem Vault and Orb/Fever Contracts as the Orbs drift toward the Vault.
+
+1. **Lyra:** “Copper coils are live. Smells like hot metal and rain on a stove. That's a good sign, whatever you were about to say.”
+2. **Echo-7:** “Overcharge Fever. Tap fast enough and the gauge enters the zone you have labelled, and I quote, “the red zone.””
+3. **Lyra:** “And those? The Fever shook them loose. Surge Orbs — catch one before it fades and it pays out. Look where they're drifting. All of them, same direction.”
+4. **Echo-7:** “Toward the Vault. Also, the Contracts board has lit up. First job, posted three hundred years ago: “Deliver power. Payment on arrival.””
+
+**Storyboard:** **Panel 1** — The Copper Coil Vat gleaming, steam curling off it in thin spirals. Lyra breathes in like it's a bakery. Echo-7 holds a warning sign at arm's length. **Panel 2** — Insert: the Fever gauge, needle climbing into the hand-labelled red zone. **Panel 3** — Surge Orbs drift through the workshop like slow fireflies, every one veering the same way; a caught orb shows a Prism Gem inside it. **Panel 4** — The orbs stream toward the Relic Vault door as its locks begin, one by one, to rotate. **Unlock card:** Surge Orb, Vault door, Contracts board.
+**Hook (a):** *Someone ordered this power three hundred years ago. Who never got it?*
+*Spec note — backstory drip #3 — someone ordered this power three hundred years ago and never got it (first Fever, Orbs drifting to the Vault).*
+
+
+### Chapter 6: The Vault Door (`ch_6_vault_door`)
+
+**Trigger:** Catch 5 Surge Orbs or earn 6,000 Sparks. **Unlocks:** Relic shelf in the Gem Vault; Prism Lens and Harmonic Coil highlighted.
+**Mission:** Catch 5 Surge Orbs.
+**Mission reward:** 15 min of CPS + 6 Gems.
+
+**Story cause:** Catching five Surge Orbs — the Chapter 6 catch-5 practice after Chapter 5 taught Orbs — opens the Vault shelf, so Relics exist: Vex stored permanent upgrades there for whoever restarted the Spire.
+
+1. **Lyra:** “Five Orbs, straight into the Vault, and it opened a shelf. Nine slots, Echo. Two of them already lit.”
+2. **Echo-7:** “Prism Lens. Harmonic Coil. Relics — permanent upgrades, bought with Prism Gems. They survive everything. Even Ascension. Even you.”
+3. **Lyra:** “Last slot's labelled in purple ink. “Core Sovereign. Do not touch until you're ready to be interesting.” I hate how well he knows me. He's been dead three centuries.”
+4. **Echo-7:** “Allegedly. New rule for the manual: Gems do not reset. Spend them like it matters.”
+
+**Storyboard:** **Panel 1** — Lyra catches a Surge Orb two-handed, gently, the way you'd catch a moth. Sparks and a Gem burst out. **Panel 2** — The Vault door rotates open. Nine Relic slots in a spiral, two glowing, seven in silhouette. **Panel 3** — Insert: the last slot's label in purple ink, and beside it a handprint in the dust that is not Lyra's. **Panel 4** — Echo-7 writes in his manual. Lyra holds the Gem up to the light; it throws a small rainbow across the Relic shelf. **Unlock card:** Relic shelf — *9 permanent Relics. Gems don't reset.*
+**Hook (d):** *One Relic slot is already warm. Three hundred years recently.*
+*Spec note — backstory drip #4 — the Vault and its Relics were left ready, waiting (Vault opens; one slot warm).*
+
+
+### Chapter 7: Lime Light in the Vent (`ch_2_prism`)
+
+**Trigger:** Own 3 Prism Turbines or earn 10K Sparks. **Unlocks:** Flux Loom, Reactor Cores #4–5, Automation Research branch.
+**Mission:** Own 3 Prism Turbines.
+**Mission reward:** 20 min of CPS + 7 Gems + 15m Overclock.
+
+**Story cause:** The lime hatch opens and Vex's note warns them, so Flux Looms, Core shells #4–5, and Automation Research (Echo-7's branch) unlock.
+
+1. **Echo-7:** “Prism Turbines online. One question. We are underground, under an ash sky. Why are the crystals glowing lime?”
+2. **Lyra:** “Raw aether under pressure, near as I can tell. There's a note inside the hatch. “Do not lick the lime glow. — V.” Second line, fresher ink: “Seriously. It hums back.””
+3. **Echo-7:** “Who writes that unless somebody already tried? Also: Automation Research is open. The Spire can keep working while you are away, starting with a five-minute Offline Timer.”
+4. **Lyra:** “Flux Loom blueprints, new Core shells, machines that work while I nap. And a note that knew exactly what I'd do. Moving on.”
+
+**Storyboard:** **Panel 1** — A Prism Turbine spinning, crystals lime against the indigo dark. Echo-7 tilts his whole body at the colour. **Panel 2** — Insert: the sticky note, readable, the second line in fresher ink. Echo-7 has produced a tiny sign that says no, and holds it between Lyra and the crystals. **Panel 3** — Blueprint panel: an Automation folder, an hourglass filling from five minutes toward an hour, the Flux Loom unrolling behind. **Panel 4** — Lyra and Echo-7 listening, heads tilted the same way. The turbine hum has a tune in it, and the tune is almost familiar. **Unlock card:** Flux Loom, Cores #4–5, Automation Research.
+**Hook (b):** *The turbine hum is a tune — and something, somewhere, is almost tuning it in.*
+
+
+### Chapter 8: Do Not Lick (`ch_8_do_not_lick`)
+
+**Trigger:** Own 10 Prism Turbines or earn 25K Sparks. **Unlocks:** Offline Timer banner in the Research tab; Automation branch spotlight.
+**Mission:** Own 10 Prism Turbines.
+**Mission reward:** 20 min of CPS + 8 Gems.
+
+**Story cause:** Echo-7 formalizes the night watch, so the Offline Timer exists — the crew keeps the Spire warm while the player is away.
+
+1. **Echo-7:** “Ten Prism Turbines. Lime glow at four hundred percent of safe. And I have counted eleven sticky notes, all in the same hand, all saying some version of do not lick.”
+2. **Lyra:** “Eleven notes. Nobody writes eleven unless somebody licked it eleven times. He's either warning us or confessing.”
+3. **Echo-7:** “The Offline Timer, meanwhile, is formalised: the crew keeps the Spire earning while you are away, five minutes now, up to a full hour. Then we rest. Even machines get a bedtime.”
+4. **Lyra:** “Good. Because the Flux Loom blueprint just started glowing, and I want to be awake for whatever it tunes into.”
+
+**Storyboard:** **Panel 1** — The vent room: lime crystals, sticky notes on every surface, one on the desk cactus's helmet. **Panel 2** — Lyra counting notes on her fingers. Echo-7 turns around; there is a twelfth note stuck to his back. **Panel 3** — Blueprint panel: the Offline Timer hourglass, small sleeping machines tucked under a blanket of Sparks. **Panel 4** — The Flux Loom blueprint glowing at the frame's edge. Through the vent, turbine notes drift in time with the reactor's cycle. **Unlock card:** Offline Timer — *The crew keeps it warm, then rests.*
+**Hook (a):** *The twelfth note is in fresher ink than the others. It says: “She's going to lick it, isn't she.”*
+*Spec note — backstory drip Seed — Vex is more recent than three hundred years (fresher ink).*
+
+
+### Chapter 9: Voices in the Copper (`ch_3_loom`)
+
+**Trigger:** Own 1 Flux Loom or earn 75K Sparks. **Unlocks:** Chrono Dynamo, Drone Expeditions, Catalyst Research branch.
+**Mission:** Build 1 Flux Loom.
+**Mission reward:** 30 min of CPS + 10 Gems + 15m Overclock.
+
+**Story cause:** The Flux Loom tunes into Vex's cassette, so Chrono Dynamos, Drone Expeditions (his drawn routes), and Catalyst Research unlock.
+
+1. **Lyra:** “Echo. The Flux Loom just tuned into an old intercom channel. Somebody left a recording in the copper.”
+2. **Vex (Tape #01):** “—testing. Hello, future trespasser. Sorry. Archivist Vex, Chief Archivist, and if the ash is still on the sky then I owe you an apology and an explanation, in that order. Eventually.”
+3. **Echo-7:** “The cassette carries blueprints for all twenty Reactor Cores. Catalyst Research and Drone Expeditions are open — his routes, drawn by hand. The last blueprint is redacted. Title only: Celestial Crown.”
+4. **Vex (Tape #01):** “Build them in order, engineer. They are not shells, they are keys. And whatever knocks from inside the last one — don't answer until it learns manners.”
+
+**Storyboard:** **Panel 1** — The Flux Loom weaving threads of light; one thread snags, and a cassette icon slides into frame. Lyra and Echo-7 lean toward the speaker. **Panel 2** — The cassette fills the panel, its purple waveform speaking. Behind it, faint, the twenty-shell spiral. **Panel 3** — A blueprint unrolls: twenty Core silhouettes, the last blacked out but for two words. A Catalyst folder and an expedition map pin the corners. **Panel 4** — The waveform small again, almost a whisper. In the dark beside it, a Chrono Dynamo silhouette ticks once. A timing lamp by the speaker pulses in time with the tape hiss, fed from the reactor hall. **Unlock card:** Catalyst folder, expedition drone, Chrono Dynamo.
+**Hook (b):** *Vex apologized before he introduced himself.*
+*Spec note — backstory drip #5 — Vex recorded guidance and apologized in advance (Flux Loom tunes in the cassette).*
+
+
+## ACT II — SCALING THE SPIRE & THE VALLEY ANSWERS
+
+
+### Chapter 10: Postcards From Nowhere (`ch_10_postcards`)
+
+**Trigger:** Complete 3 Drone Expeditions or earn 200K Sparks. **Unlocks:** Expedition log in the Ops tab; Valley Scout Run route map. Valley Board (3 rotating daily jobs, pick any 2) opens in the Ops tab.
+**Mission:** Complete 3 Drone Expeditions.
+**Mission reward:** 30 min of CPS + 10 Gems.
+
+**Story cause:** Expedition drones return with postcards, so the Expedition log and Valley Board exist — the valley is answering.
+
+1. **Echo-7:** “Expedition drones returning. Three routes complete, and — Boss, one brought back a postcard. Drones do not carry postcards. I checked the manual. Twice.”
+2. **Lyra:** ““Greetings from the Canyon Mine. The rocks hum. Send a bigger drone.” No signature. Just a drawing of a tower with a grumpy face. The postmark's smudged, before you ask.”
+3. **Echo-7:** “The route map has unsealed: six routes, three minutes to sixteen hours. The Valley Board is open, too — daily jobs, pick any two. Somebody planned our whole sky.”
+4. **Lyra:** “Then we fly every route he drew. Start a log, Echo. Every postcard, every signal. If the valley's talking, we're writing it down.”
+
+**Storyboard:** **Panel 1** — A drone settles onto the pad with a postcard taped to its hull. Echo-7 inspects it with a magnifying lens. **Panel 2** — Insert: the postcard. A canyon, humming rocks, and in the corner a small tower drawn in purple ink, wearing an expression. **Panel 3** — The route map unrolls across the table, six routes spiralling out from the Spire; the Valley Board beside it, three fresh job cards pinned up. **Panel 4** — Lyra pins the postcard above the Contracts board. Through the window, the bakery is lit and busy, and somebody is carrying bread through the ash like it's an ordinary morning. **Unlock card:** Expedition log, Valley Board — *The valley is answering.*
+**Hook (c):** *The newest postcard shows the bakery — lit, busy, alive. Somebody down there is awake, and watching us back.*
+*Spec note — backstory drip Seed of #6 — the valley kept living under the ash (postcards; the bakery alive).*
+
+
+### Chapter 11: Pipes, Drums & Fans (`ch_6_steel_cores`)
+
+**Trigger:** Own 4 Reactor Cores or earn 400K Sparks. **Unlocks:** Reactor Cores #6–8, Kinetic Fist Relic, endgame Contracts.
+**Mission:** Own 4 Reactor Cores.
+**Mission reward:** 30 min of CPS + 12 Gems + 20m Overclock.
+
+**Story cause:** Hazard drums and fans prove the shells stack, so Core shells #6–8, the Kinetic Fist Relic, and endgame Contracts unlock.
+
+1. **Lyra:** “Hazard drums, chunky pipes, twin blower fans. We look less like a scrap heap and more like a foundry.”
+2. **Echo-7:** “Four Core shells on the spiral, and every shell stacks its bonuses permanently. Cores six through eight are unsealed. The Kinetic Fist Relic has woken in the Vault. My chassis is vibrating at forty hertz.”
+3. **Lyra:** “Wait. Those are lights, down in the valley. More than the bakery now. People saw us turn on.”
+4. **Vex (Tape #04):** “Knew you'd like the hazard stripes. The Council wanted a weapon; I built them a lighthouse and hid the good blueprints inside the jokes. Check your Contracts, engineer. The valley remembers.”
+
+**Storyboard:** **Panel 1** — Hazard drums and blower fans in a gleaming row. Lyra presents them to nobody, one arm wide. **Panel 2** — Echo-7 vibrating with motion lines; inset, the Kinetic Fist Relic clicking into its Vault slot. **Panel 3** — Through a high vent, valley windows flicker on one by one. Lyra's showmanship goes quiet. **Panel 4** — The Contracts board, covered in fresh job cards. One card is pinned apart from the others, unsigned, and it is spotlit by nothing but its own strangeness. **Unlock card:** Cores #6–8, Kinetic Fist, endgame Contracts.
+**Hook (e):** *One Contract is unsigned. Payment offered: “One apology.” Lyra pins it back up herself, where she will have to look at it.*
+*Spec note — backstory drip Seed — the apology exists as a debt before it exists as a letter (unsigned Contract).*
+
+
+### Chapter 12: The Unsigned Apology (`ch_12_unsigned_apology`)
+
+**Trigger:** Own 5 Reactor Cores or earn 750K Sparks. **Unlocks:** Faint Sister Tower signal on the valley map.
+**Mission:** Own 5 Reactor Cores.
+**Mission reward:** 30 min of CPS + 14 Gems.
+
+**Story cause:** The unsigned apology Contract is recognized, so the faint Sister Tower signal appears on the valley map.
+
+1. **Lyra:** “Five shells on the spiral, and that unsigned Contract is still on the board. “Payment: one apology.” No name. No date. Just waiting.”
+2. **Echo-7:** “The handwriting matches the sticky notes. It matches the postcard drawing. Whoever Vex is, he owes somebody an apology and he wrote it on a job board. Also — the valley map has a signal on it. Faint. A Sister Tower.”
+3. **Vex (Tape #05):** “If you're reading the board, engineer, the valley's awake enough to be angry at me. Good. Angry means alive. Don't pay that Contract for me. Some debts you deliver in person.”
+4. **Lyra:** “In person. Right. Because you're definitely not frozen in the basement or anything. Mark the map, Echo. That signal just blinked again.”
+
+**Storyboard:** **Panel 1** — The armory spiral, five shells lit. The unsigned Contract card pinned apart, in its own pool of light. **Panel 2** — Echo-7 comparing handwriting samples: sticky note, postcard, Contract card. All purple. All the same hand. **Panel 3** — The cassette waveform, smaller than usual, and behind it the silhouette of a desk cactus in a hazard helmet. **Panel 4** — The valley map in the dark: one faint tower signal blinking in the ash, steady as a held breath. **Unlock card:** Valley signal — *Somebody kept a light on.*
+**Hook (b):** *The signal blinked three times. Then, for the first time, it waited for an answer.*
+*Spec note — backstory drip #6 — the Sister Towers kept the emergency lights burning all three hundred years (first Sister Tower signal answers).*
+
+
+### Chapter 13: Through the Night (`ch_4_chrono`)
+
+**Trigger:** Own 1 Chrono Dynamo or earn 1.5M Sparks. **Unlocks:** Astral Condenser, Research Rows 3–4 (including Auto-Forge).
+**Mission:** Build 1 Chrono Dynamo.
+**Mission reward:** 45 min of CPS + 16 Gems + 20m Overclock.
+
+**Story cause:** The Chrono Dynamo keeps the Spire running through the night, so Astral Condensers and Research Rows 3–4 unlock — the valley stays lit, and so does the work.
+
+1. **Echo-7:** “Chrono Dynamo online. Research Rows three and four are open, Auto-Forge included, and the Astral Condenser blueprint has unsealed. My clock is disagreeing with itself. Logging it and moving on.”
+2. **Lyra:** “The machines bank Sparks, the drones run their routes, and I can actually sleep. Chrono and Auto-Forge can hold the night shift.”
+3. **Vex (Tape #07):** “Built the Chrono Capacitors to keep my midnight soup hot for eight hours. Then the Council realised they print power. The soup, I maintain, was the better use.”
+4. **Echo-7:** “Lyra. The soup timer has dinged. It has been counting down for three hundred years. I am choosing to find that comforting.”
+
+**Storyboard:** **Panel 1** — The Chrono Dynamo, rings glowing; a wall calendar flips two pages on its own and thinks better of it. **Panel 2** — Lyra in a hammock strung between pipes, scarf for a blanket. Through the vent, a timing lamp blinks on the reactor's cycle; the unit itself is down in the hall, where it always is. **Panel 3** — The cassette waveform over a soup pot on its Chrono warmer, steam curling up in a slow spiral. **Panel 4** — Three in the morning. Through the workshop window, the valley: window after window lit in the ash, more than anyone has counted before. **Unlock card:** Astral Condenser, Research Rows 3–4, Auto-Forge.
+**Hook (c):** *At 3 a.m. the whole valley's windows are lit. Someone out there is awake — a lot of someones.*
+
+
+### Chapter 14: Night Shift (`ch_14_night_shift`)
+
+**Trigger:** Own 5 Chrono Dynamos or earn 2M Sparks. **Unlocks:** Auto-Forge spotlight in Automation Research.
+**Mission:** Own 5 Chrono Dynamos.
+**Mission reward:** 45 min of CPS + 18 Gems.
+
+**Story cause:** The night shift is established, so Auto-Forge exists — Echo-7's system buys while Lyra sleeps; the MANAGEMENT nameplate in the reactor hall remains a joke, not a manager.
+
+1. **Lyra:** “Chrono Dynamos humming, Auto-Forge buying the cheapest machine every tick, drones out on routes. Echo, the Spire runs itself now. I could sleep for a week.”
+2. **Echo-7:** “You may sleep for one night. I have scheduled it. There is a hammock, a blanket, and a MANAGEMENT nameplate in the reactor hall that confers no authority whatsoever. I checked.”
+3. **Vex (Tape #08):** “Night shift rules, engineer. Soup stays hot. Cactus gets watered. And if the Chrono display ever shows you something odd, don't chase it. Morning comes on its own. That's the whole trick of the place.”
+4. **Lyra:** “Wake me if the sky changes.” *(a pause)* “No — wake me if the rhythm changes. The sky can look after itself for one night.”
+
+**Storyboard:** **Panel 1** — The workshop at night: Chrono rings glowing, the Auto-Forge arm buying machines, drones out as small lights on their routes. **Panel 2** — Lyra asleep in the hammock. A cutaway to the reactor hall: the fixed reactor under its painted smile and MANAGEMENT nameplate, timing cycle steady, nobody there. **Panel 3** — Echo-7 dimmed to night mode, clipboard down, watching the valley windows. He does not wake her. **Panel 4** — Wide and quiet: the Spire lit against the ash, keeping time by itself, trusted. **Unlock card:** Auto-Forge — *The Spire keeps working. So can you rest.*
+**Hook (e):** *Lyra sleeps, and lets the Auto-Forge and the timing cycle hold the night alone. They hold.*
+
+
+### Chapter 15: Crystal & Heavy Water (`ch_8_heavy_water`)
+
+**Trigger:** Own 6 Reactor Cores or earn 5M Sparks. **Unlocks:** Reactor Cores #9–10, Thermal Heart Relic.
+**Mission:** Own 6 Reactor Cores.
+**Mission reward:** 45 min of CPS + 20 Gems + 30m Overclock.
+
+**Story cause:** Crystal and heavy water glow mint, so Core shells #9–10 and the Thermal Heart Relic unlock.
+
+1. **Lyra:** “Crystal arrays, heavy water, everything glowing mint. The tank sounds like a hot tub. Vex, you beautiful disaster.”
+2. **Echo-7:** “Cores nine and ten unsealed. Thermal Heart Relic secured. Also, the lead shutters overhead have twitched. Something massive is bolted to the roof deck, and it is knocking.”
+3. **Lyra:** “Nobody bolts a skylight shut with two-ton locks against rain. On the reactor's timing cycle, you said.”
+4. **Echo-7:** “On the reactor's timing cycle. I have checked three times, because I did not enjoy the first answer.”
+
+**Storyboard:** **Panel 1** — Crystal and heavy-water machinery glowing mint; Lyra conducting the hum with a wrench, half joking. **Panel 2** — Low angle: two-ton lead shutters overhead, dust sifting down with each knock. In the foreground, the Thermal Heart clicks into its Vault slot. **Panel 3** — A hairline of light through the shutter seam — one point of it, no more. Lyra's face turned up to it, saying nothing. **Panel 4** — Below, a timing gauge pulses beat for beat with the knocking from the roof, its signal fed from the reactor hall. Echo-7 looks between the ceiling and the gauge. **Unlock card:** Cores #9–10, Thermal Heart Relic.
+**Hook (d):** *Something above the roof is knocking. From outside.*
+*Spec note — backstory drip #7 seed — painted stars were a children's tradition because the real ones are gone (roof shutter strains).*
+
+
+### Chapter 16: A Star, Probably (`ch_16_a_star_probably`)
+
+**Trigger:** Own 8 Reactor Cores or earn 10M Sparks. **Unlocks:** Roof shutter crack in the Foundry background; roof observatory stage.
+**Mission:** Own 8 Reactor Cores.
+**Mission reward:** 60 min of CPS + 22 Gems.
+
+**Story cause:** The shutters crack and a real star appears, so the roof observatory stage and sky-clearing visuals unlock.
+
+1. **Echo-7:** “Eight Core shells catalogued. The shutters have cracked exactly one hand's width. I measured. Twice. With feeling.”
+2. **Lyra:** “That's not a crack, Echo. That's a door somebody bolted shut, and the sky is pushing on it. Look through. Tell me what you see.”
+3. **Echo-7:** “A point of light. Steady. Not a machine, not a drone, not a reflection. Boss — I believe that is a star. A real one. The painted ones were underselling it.”
+4. **Lyra:** “Grandma was right. She painted them crooked and she was right. Okay. We don't just relight the valley. We give it back the whole sky.”
+
+**Storyboard:** **Panel 1** — The roof deck: lead shutters cracked a hand's width, dust drifting in a single beam. **Panel 2** — Lyra on a crate, eye to the crack. Echo-7 below, holding the crate steady with both small arms. **Panel 3** — The quiet panel: one star in an ash-dark sky, and Lyra's face in its light. Nothing else moves. **Panel 4** — The star blinks. On Echo-7's gauge, the reactor's timing cycle pulses in the same pattern. Echo-7 stares between the sky and the gauge. **Unlock card:** Roof observatory — *Grandma was right.*
+**Hook (a):** *The star blinked. On the reactor's timing cycle. Stars are not supposed to keep a machine's time.*
+*Spec note — backstory drip #7 — painted stars are a children's tradition; real stars are gone. #8 seed — the “star” is Tower Four's beacon, answering on the reactor's timing cycle (named Ch. 32).*
+
+
+### Chapter 17: The Billion-Spark Gate (`ch_5_astral`)
+
+**Trigger:** Own 1 Astral Condenser or earn 20M Sparks. **Unlocks:** Singularity Array, Ascension tab.
+**Mission:** Build 1 Astral Condenser.
+**Mission reward:** 60 min of CPS + 25 Gems + 30m Overclock.
+
+**Story cause:** The shutters open and the Arch is revealed, so the Singularity Array and Ascension tab unlock — the wall and the way through it.
+
+1. **Lyra:** “Shutters open, Astral Condenser drinking starlight, and there's an arch over the roof that wasn't in any blueprint I was given.”
+2. **Echo-7:** “The Singularity Array costs three hundred and fifty billion Sparks. Without Ascending at one billion first, we afford it around the heat death of the sun. I ran the numbers twice.”
+3. **Vex (Tape #11):** “Hit the Billion-Spark wall, did you? Ascension is not failure, engineer. The Spire molts. Machines and Research reset; your Cores, Relics, and Shards survive; every run climbs higher. I built it that way on purpose. Remember that part.”
+4. **Lyra:** “Reset everything to come back stronger. And the reactor stays bolted in its hall through all of it. Then we do it properly — one billion Sparks, first Ascension.”
+
+**Storyboard:** **Panel 1** — The roof: Astral Condenser open to the starlight, the great Arch crackling faintly overhead, Lyra and Echo-7 small beneath it. **Panel 2** — Echo-7 projecting a price tag for the Singularity Array that stretches off the panel edge. A tiny hourglass beside it, labelled in his neat hand. **Panel 3** — The cassette waveform over a diagram: a rusty shell cracking open, a gleaming Spire inside, the armory and Relics carried through untouched. **Panel 4** — Through the Arch, ghosted and brief: the finished Spire, lit and whole — and far below it, small and unmistakable, a man in bunny slippers, waving. **Unlock card:** Ascension Arch — *Ascend at 1 Billion Sparks.*
+**Hook (b):** *Through the Arch: the finished Spire, and a man in bunny slippers, waving.*
+*Spec note — backstory drip #9 seed — Ascension is a designed, staged restart (Astral Condenser; the Arch opens a crack).*
+
+
+### Chapter 18: The Doorbell (`ch_18_the_doorbell`)
+
+**Trigger:** Earn 500M Sparks. **Unlocks:** Astral Constellation preview in the Ascend tab.
+**Mission:** Earn 500M Sparks this chapter.
+**Mission reward:** 60 min of CPS + 30 Gems.
+
+**Story cause:** Halfway to a billion, the Arch chimes, so the Astral Constellation preview unlocks — eighteen stars to earn back.
+
+1. **Echo-7:** “Five hundred million Sparks. Halfway to the gate. The Ascend tab has lit a preview: a star chart, eighteen empty nodes. Astral Constellation. It is beautiful and it is locked.”
+2. **Lyra:** “Eighteen stars to earn back, and the first Ascension buys the first of them. He didn't build a reactor, Echo. He built a sky you have to earn.”
+3. **Vex (Tape #12):** “Halfway, engineer. When you hit a billion, the Arch will ask you a question. It asked me once. I answered wrong — alone, in a hurry. You'll answer with a crew. That's the difference. That's the whole—” *(static)* “—wait. Is this thing live?”
+4. **Lyra:** “Echo. That last bit wasn't on the tape.”
+
+**Storyboard:** **Panel 1** — The Billion-Spark gate gauge at its halfway mark, the Arch crackling faintly overhead. **Panel 2** — The Constellation preview: eighteen dark nodes in a spiral, the first few outlined in gold. **Panel 3** — The cassette waveform over a flashback-tinted silhouette: a young man alone before the Arch. At the panel's edge, a dusty intercom speaker, and on it a small green light that was not lit before. **Panel 4** — The crew under the Arch, timing rings rising through the conduit from the reactor hall below. Lyra is looking at the intercom light. **Unlock card:** Astral Constellation preview — *Eighteen stars to earn back.*
+**Hook (d):** *The Arch chimes once, like a doorbell. Under the tape hiss, the intercom crackles — live. Something on the other side knows they're coming.*
+=== END REPLACEMENT SECTION ===
